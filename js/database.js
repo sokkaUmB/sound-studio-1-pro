@@ -1,6 +1,6 @@
 ﻿// js/database.js - Surgically Calibrated PEQ Database for Nothing X
-// Catalogo ampliato: Pietre miliari mondiali + Top streaming per genere (Pop, Rock, Metal, Hip-Hop, Jazz, Electronic, Classical, Latin, Afrobeats)
-// Totale Artisti: 436 | Totale Album in Studio: 2592 | Profili PEQ Calibrati: 3028
+// Catalogo ampliato: Pietre miliari mondiali + Musica italiana (Cantautori, Rock, Rap, Trap, Dance, Colonne Sonore) + Elettronica, Jazz, Metal, Pop
+// Totale Artisti: 503 | Totale Album in Studio: 3105 | Profili PEQ Calibrati: 3608
 const MUSIC_DATABASE = {
   metal: {
     label: "Metal",
@@ -27165,6 +27165,3081 @@ const MUSIC_DATABASE = {
             }
           }
         }
+      },
+      italian_rock: {
+        label: "Italian Rock & Alternative",
+        eq: {
+          name: "Ita Rock Master",
+          notes: "Punch e dinamica rock, chitarre ruggenti e impatto rullante",
+          bands: [
+            { freq: 50, gain: 2, q: 1.2 },
+            { freq: 130, gain: 2, q: 1.1 },
+            { freq: 280, gain: 0, q: 1.2 },
+            { freq: 750, gain: 1, q: 1.1 },
+            { freq: 2200, gain: 2, q: 1.3 },
+            { freq: 4200, gain: 1, q: 1.2 },
+            { freq: 8500, gain: 2, q: 1.2 },
+            { freq: 14500, gain: 1, q: 1.0 }
+          ]
+        },
+        artists: {
+          ligabue: {
+            label: "Ligabue",
+            eq: {
+              name: "Ligabue Rock",
+              notes: "Firma rock emiliano d'autore: solidita tellurica su cassa e basso a 52Hz e 135Hz, controllo delle medie inscatolate a 680Hz, apertura a 2300Hz per il graffio vocale di Luciano e brillantezza aerea sui piatti a 13500Hz.",
+              bands: [
+                { freq: 52, gain: 2.5, q: 1.2 },
+                { freq: 135, gain: 1.5, q: 1.1 },
+                { freq: 280, gain: 0.5, q: 1.0 },
+                { freq: 680, gain: -1.5, q: 1.3 },
+                { freq: 2300, gain: 2, q: 1.2 },
+                { freq: 4500, gain: 1.5, q: 1.3 },
+                { freq: 8500, gain: 1, q: 1.1 },
+                { freq: 13500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              ligabue_1990: {
+                label: "Ligabue (1990)",
+                eq: {
+                  name: "Ligabue 1990",
+                  notes: "Esordio ruvido e sanguigno con Balliamo sul mondo: punch asciutto a 58Hz, calore analogico sui bassi a 140Hz, chitarre ritmiche dirette a 2200Hz ed attenuazione del sibilo vintage a 12500Hz.",
+                  bands: [
+                    { freq: 58, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 620, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 7800, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              lambrusco_coltelli: {
+                label: "Lambrusco coltelli rose e popcorn (1991)",
+                eq: {
+                  name: "Lambrusco 1991",
+                  notes: "Rock ruspante con swing emiliano: rinforzo ritmico a 50Hz, calore al basso a 145Hz, chitarre semi-acustiche definite a 700Hz e voce roca valorizzata a 2400Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 145, gain: 1.5, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.0 },
+                    { freq: 13000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              sopravvissuti: {
+                label: "Sopravvissuti e sopravviventi (1993)",
+                eq: {
+                  name: "Sopravvissuti93",
+                  notes: "Capolavoro rock cupo e viscerale: sub controllati a 48Hz, corpo al basso a 130Hz, pulizia a 550Hz e chitarre sature in primo piano a 2600Hz per enfatizzare l'angoscia e la tensione.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4800, gain: 2, q: 1.4 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 13200, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              a_che_ora: {
+                label: "A che ora e la fine del mondo (1994)",
+                eq: {
+                  name: "Fine Del Mondo94",
+                  notes: "Energia grunge e cover esplosive: spinta alla cassa a 55Hz, medi veloci a 1800Hz e 4000Hz per il drive di chitarra elettrica, con controllo delle risonanze a 750Hz.",
+                  bands: [
+                    { freq: 55, gain: 3, q: 1.3 },
+                    { freq: 135, gain: 1, q: 1.1 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 750, gain: -2, q: 1.3 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 4000, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              buon_compleanno_elvis: {
+                label: "Buon compleanno Elvis (1995)",
+                eq: {
+                  name: "Elvis 1995",
+                  notes: "Master iconico con Certe notti: kick profondo a 45Hz, basso denso a 125Hz, chitarre di Mel Previte e Poggipollini scolpite a 2400Hz e aria vellutata a 14000Hz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              miss_mondo: {
+                label: "Miss Mondo (1999)",
+                eq: {
+                  name: "Miss Mondo 1999",
+                  notes: "Rock radiofonico di fine millennio con archi e loop: solidita sui 50Hz, calore alle chitarre a 320Hz, voce ariosa a 2200Hz e dettaglio sui piatti a 9000Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fuori_come_va: {
+                label: "Fuori come va (2002)",
+                eq: {
+                  name: "Fuori Come Va 02",
+                  notes: "Sound limpido e brillante con Ti sento e Questa e la mia vita: punch incisivo a 54Hz, corpo a 150Hz, taglio anti-rimbombo a 650Hz ed elevata chiarezza vocale a 2800Hz.",
+                  bands: [
+                    { freq: 54, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 1.5, q: 1.1 },
+                    { freq: 310, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.2 },
+                    { freq: 2800, gain: 2.5, q: 1.2 },
+                    { freq: 4800, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              nome_e_cognome: {
+                label: "Nome e cognome (2005)",
+                eq: {
+                  name: "Nome Cognome 05",
+                  notes: "Rock maturo e ricco di armoniche con Il giorno dei giorni: estensione sub a 46Hz, groove di basso potente a 120Hz, snare snap a 3500Hz e grande respiro stereofonico.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              arrivederci_mostro: {
+                label: "Arrivederci mostro (2010)",
+                eq: {
+                  name: "Arrivederci 2010",
+                  notes: "Produzione di Corrado Rustici con chitarre compresse e synth moderni: basso compatto a 52Hz e 140Hz, pulizia a 800Hz e vivacita sulle chitarre a 3200Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 330, gain: 0, q: 1.0 },
+                    { freq: 800, gain: -1.5, q: 1.3 },
+                    { freq: 2200, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13600, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              mondovisione: {
+                label: "Mondovisione (2013)",
+                eq: {
+                  name: "Mondovisione 13",
+                  notes: "Rock da stadio con Il sale della terra: spinta dinamica a 45Hz, kick deciso a 110Hz, linearita a 600Hz e voce presente a 2500Hz per tagliare i muri di chitarre.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 110, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              made_in_italy: {
+                label: "Made in Italy (2016)",
+                eq: {
+                  name: "Made In Italy 16",
+                  notes: "Concept album teatrale con fiati e ritmica serrata: bassi rotondi a 50Hz, calore a 160Hz, apertura naturale a 1800Hz e dettaglio raffinato sulla sezione fiati a 8200Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 160, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 720, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              start: {
+                label: "Start (2019)",
+                eq: {
+                  name: "Start 2019",
+                  notes: "Produzione moderna di Federico Nardelli: kick elettronico/acustico rapido a 56Hz, sub bass puliti a 125Hz, controllo a 500Hz e voce cristallina a 2600Hz.",
+                  bands: [
+                    { freq: 56, gain: 2, q: 1.2 },
+                    { freq: 125, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 500, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              dedicato_a_noi: {
+                label: "Dedicato a noi (2023)",
+                eq: {
+                  name: "Dedicato A Noi23",
+                  notes: "Ritorno al rock di gruppo analogico: solidita di cassa a 48Hz, corpo al basso a 135Hz, chitarre d'impatto a 2200Hz e spazialita naturale aperta a 13500Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          subsonica: {
+            label: "Subsonica",
+            eq: {
+              name: "Subsonica Groove",
+              notes: "Firma electro-rock torinese: sub bass tellurico a 44Hz, punch al rullante e basso a 115Hz, pulizia fango a 350Hz, sintetizzatori graffianti a 3200Hz e percussioni aeree a 14500Hz.",
+              bands: [
+                { freq: 44, gain: 3, q: 1.3 },
+                { freq: 115, gain: 2, q: 1.2 },
+                { freq: 280, gain: -1, q: 1.2 },
+                { freq: 650, gain: 0.5, q: 1.0 },
+                { freq: 2200, gain: 1.5, q: 1.2 },
+                { freq: 3200, gain: 2, q: 1.3 },
+                { freq: 8500, gain: 2, q: 1.2 },
+                { freq: 14500, gain: 2.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              subsonica_1997: {
+                label: "Subsonica (1997)",
+                eq: {
+                  name: "Subsonica 1997",
+                  notes: "Esordio trip-hop e jungle underground con Istantanee: sub bass caldi a 42Hz, breakbeat definiti a 140Hz, synth analogici a 2400Hz e voce filtrata di Samuel limpida a 13000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.3 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 290, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              microchip_emozionale: {
+                label: "Microchip emozionale (1999)",
+                eq: {
+                  name: "Microchip 1999",
+                  notes: "Pietra miliare electro-rock con Tutti i miei sbagli: sub potentissimi a 40Hz, kick drum'n'bass a 110Hz, synth taglienti a 3400Hz ed estensione hi-hat a 15000Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.3 },
+                    { freq: 110, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: -1.5, q: 1.3 },
+                    { freq: 650, gain: 0.5, q: 1.0 },
+                    { freq: 2100, gain: 1.5, q: 1.2 },
+                    { freq: 3400, gain: 2.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              amorematico: {
+                label: "Amorematico (2002)",
+                eq: {
+                  name: "Amorematico 2002",
+                  notes: "Incursioni funk e house con Nuvole rapide: cassa solida a 46Hz, slap bass a 130Hz, pulizia a 450Hz, presenza del cantato a 2500Hz e percussioni brillanti.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 450, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              terrestre: {
+                label: "Terrestre (2005)",
+                eq: {
+                  name: "Terrestre 2005",
+                  notes: "Svolta rock aggressiva con chitarre distorte e batterie acustiche: solidita a 50Hz, rullante rock a 150Hz, taglio anti-mascheramento a 700Hz e chitarre ruvide a 2800Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.3 },
+                    { freq: 2800, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8400, gain: 1, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              l_eclissi: {
+                label: "L'eclissi (2007)",
+                eq: {
+                  name: "L'eclissi 2007",
+                  notes: "Atmosfere dark e new wave con Il centro della pioggia: bassi profondi a 42Hz, ritmiche elettroniche secche a 120Hz, synth glaciali a 3600Hz e rifinitura su piatti a 14000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.3 },
+                    { freq: 120, gain: 1.5, q: 1.1 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 650, gain: 0.5, q: 1.0 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 3600, gain: 2.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              eden: {
+                label: "Eden (2011)",
+                eq: {
+                  name: "Eden 2011",
+                  notes: "Influenze dubstep e bass music con Istrice: sub potenti a 38Hz, drop corposi a 105Hz, controllo risonanza a 500Hz e voce nitida a 2200Hz con aria morbida a 13500Hz.",
+                  bands: [
+                    { freq: 38, gain: 3.5, q: 1.3 },
+                    { freq: 105, gain: 2, q: 1.2 },
+                    { freq: 290, gain: -1, q: 1.2 },
+                    { freq: 500, gain: -1, q: 1.1 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              una_nave_in_una_foresta: {
+                label: "Una nave in una foresta (2014)",
+                eq: {
+                  name: "Una Nave 2014",
+                  notes: "Dance pop elettronico elegante con Di domenica: kick dritto a 52Hz, bassline sintetica a 125Hz, controllo a 700Hz e synth scintillanti a 4000Hz ed oltre.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.2 },
+                    { freq: 2100, gain: 1.5, q: 1.2 },
+                    { freq: 4000, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              otto_8: {
+                label: "8 (2018)",
+                eq: {
+                  name: "Subsonica 8 2018",
+                  notes: "Ritorno alle radici con Bottiglie rotte: sub a 44Hz, ritmica analogica a 115Hz, chitarre e synth bilanciati a 2600Hz e dinamica contemporanea rifinita.",
+                  bands: [
+                    { freq: 44, gain: 3, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2600, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              realta_aumentata: {
+                label: "Realta aumentata (2024)",
+                eq: {
+                  name: "Realta Aument24",
+                  notes: "Produzione all'avanguardia con Pugno di sabbia: bassi profondi e veloci a 40Hz, kick a 120Hz, precisione chirurgica sui medi a 2400Hz ed estremi acuti ad altissima definizione.",
+                  bands: [
+                    { freq: 40, gain: 3, q: 1.3 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 600, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          verdena: {
+            label: "Verdena",
+            eq: {
+              name: "Verdena Fuzz",
+              notes: "Firma alt-rock e fuzz psichedelico: impatto granitico di basso distorto a 55Hz e 140Hz, controllo del rimbombo a 650Hz, pareti di chitarre valvolari sature a 2400Hz e 3400Hz con piatti aperti a 13000Hz.",
+              bands: [
+                { freq: 55, gain: 2.5, q: 1.2 },
+                { freq: 140, gain: 2, q: 1.1 },
+                { freq: 320, gain: 0.5, q: 1.0 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 2200, gain: 2, q: 1.2 },
+                { freq: 3400, gain: 2.5, q: 1.3 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 13000, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              verdena_1999: {
+                label: "Verdena (1999)",
+                eq: {
+                  name: "Verdena 1999",
+                  notes: "Esordio grunge italiano con Valvonauta: rullante secco e kick a 60Hz, basso Big Muff a 150Hz, sferzate di chitarra a 2600Hz e voce ruvida di Alberto Ferrari.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.2 },
+                    { freq: 150, gain: 2.5, q: 1.2 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 3, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 7800, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              solo_un_grande_sasso: {
+                label: "Solo un grande sasso (2001)",
+                eq: {
+                  name: "Grande Sasso 01",
+                  notes: "Psichedelia analogica con Manuel Agnelli: suoni caldi di nastro, calore a 50Hz e 135Hz, corpo al Mellotron a 400Hz, chitarre arpeggiate e sfasate a 2400Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 330, gain: 1, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              il_suicidio_dei_samurai: {
+                label: "Il suicidio dei samurai (2004)",
+                eq: {
+                  name: "Suicidio Samurai",
+                  notes: "Hard rock abrasivo e stoner con Luna: cassa pesante a 52Hz, basso distorto a 125Hz, medio-alte violente a 3000Hz per le pareti Marshall e rullante esplosivo.",
+                  bands: [
+                    { freq: 52, gain: 3, q: 1.3 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -2, q: 1.3 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 3000, gain: 3, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              requiem: {
+                label: "Requiem (2007)",
+                eq: {
+                  name: "Requiem 2007",
+                  notes: "Sperimentazione oscura con Angie e Muori delay: cassa tellurica a 48Hz, pianoforte trattato a 350Hz, saturazione valvolare a 2500Hz e piatti taglienti.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 350, gain: 1, q: 1.1 },
+                    { freq: 700, gain: -1.5, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4800, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              wow: {
+                label: "Wow (2011)",
+                eq: {
+                  name: "Wow 2011",
+                  notes: "Doppio album enciclopedico e colorato: basse avvolgenti a 46Hz, pianoforte Rhodes e chitarre acustiche a 300Hz, voci stratificate a 2200Hz ed aria a 14000Hz.",
+                  bands: [
+                    { freq: 46, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 1.5, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              endkadenz_vol_1: {
+                label: "Endkadenz Vol 1 (2015)",
+                eq: {
+                  name: "Endkadenz Vol 1",
+                  notes: "Ritmi poliritmici e fuzz analogico: cassa secca e punchy a 55Hz, percussioni e basso a 140Hz, synth monofonici a 1800Hz e chitarre acide a 3200Hz.",
+                  bands: [
+                    { freq: 55, gain: 3, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 2.5, q: 1.3 },
+                    { freq: 8400, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              endkadenz_vol_2: {
+                label: "Endkadenz Vol 2 (2015)",
+                eq: {
+                  name: "Endkadenz Vol 2",
+                  notes: "Continuazione acida con Colle Blu: calore a 50Hz, fluidita del basso a 130Hz, risonanze controllate a 700Hz, chitarre arpeggiate a 2600Hz e riverberi aperti a 14000Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.2 },
+                    { freq: 2600, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              volevo_magia: {
+                label: "Volevo Magia (2022)",
+                eq: {
+                  name: "Volevo Magia 22",
+                  notes: "Suono vivo in presa diretta senza riverberi artificiali: batteria acustica potente a 58Hz e 145Hz, chitarre furiose a 2400Hz e piatti naturali a 12500Hz.",
+                  bands: [
+                    { freq: 58, gain: 3, q: 1.3 },
+                    { freq: 145, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -1.5, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          afterhours: {
+            label: "Afterhours",
+            eq: {
+              name: "Afterhours Alt",
+              notes: "Firma alt-rock e noise d'autore: punch a 52Hz, calore tellurico al basso a 135Hz, controllo risonanze caotiche a 700Hz, voce graffiata e teatrale di Agnelli a 2500Hz e violino noise a 8500Hz.",
+              bands: [
+                { freq: 52, gain: 2.5, q: 1.2 },
+                { freq: 135, gain: 1.5, q: 1.1 },
+                { freq: 290, gain: 0, q: 1.0 },
+                { freq: 700, gain: -1.5, q: 1.3 },
+                { freq: 2500, gain: 2.5, q: 1.2 },
+                { freq: 4500, gain: 1.5, q: 1.3 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              durante_il_sonno: {
+                label: "Durante il sonno (1990)",
+                eq: {
+                  name: "Durante Il Sonno",
+                  notes: "Esordio in inglese e garage new wave: ritmica veloce a 60Hz, basso asciutto a 140Hz, chitarre jangle a 2200Hz ed attenuazione del rumore di fondo vintage a 12500Hz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0, q: 1.0 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 0.5, q: 0.9 }
+                  ]
+                }
+              },
+              germi: {
+                label: "Germi (1995)",
+                eq: {
+                  name: "Germi 1995",
+                  notes: "Svolta in lingua italiana ed esplosione punk con Dentro Marilyn: rullante teso a 150Hz, chitarre affilate a 2800Hz, voce urlata e tagliente e kick a 55Hz.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2800, gain: 3, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              hai_paura_del_buio: {
+                label: "Hai paura del buio (1997)",
+                eq: {
+                  name: "Paura Del Buio97",
+                  notes: "Pietra miliare alt-rock: bassi tellurici a 48Hz, calore al violino noise a 350Hz, chitarre graffianti a 2400Hz e dinamica drammatica con apertura ad 8500Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1, q: 1.1 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              non_e_per_sempre: {
+                label: "Non e per sempre (1999)",
+                eq: {
+                  name: "Non E Per Sempre",
+                  notes: "Armonie sinfoniche e melodie malinconiche con Bianca: calore a 52Hz e 140Hz, corpo agli archi a 360Hz, voce vellutata e intima a 2200Hz con aria limpida a 14000Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 360, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              quello_che_non_ce: {
+                label: "Quello che non c'e (2002)",
+                eq: {
+                  name: "QuelloCheNonCe",
+                  notes: "Sound notturno, minimale e introspettivo: profondita sub a 45Hz, morbidezza al contrabbasso/basso a 120Hz, pianoforte caldo a 320Hz e voce sussurrata a 2000Hz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13600, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ballate_per_piccole_iene: {
+                label: "Ballate per piccole iene (2005)",
+                eq: {
+                  name: "Piccole Iene 05",
+                  notes: "Produzione di Greg Dulli tra stoner e dark soul: bassi enormi a 44Hz, groove viscerale a 115Hz, pulizia a 650Hz, chitarre abrasive a 2600Hz e rullante schiacciato.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.3 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8400, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              i_milanesi_ammazzano_il_sabato: {
+                label: "I milanesi ammazzano il sabato (2008)",
+                eq: {
+                  name: "Milanesi Sabato",
+                  notes: "Fiati avant-garde e ritmica nevrotica: punch secco a 54Hz, corpo a 140Hz, trombe e clarinetti a 1800Hz e voce graffiata e sarcastica a 2400Hz e 3200Hz.",
+                  bands: [
+                    { freq: 54, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 2, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              padania: {
+                label: "Padania (2012)",
+                eq: {
+                  name: "Padania 2012",
+                  notes: "Krautrock ed elettronica complessa: sub bass profondi a 42Hz, ritmiche ipnotiche a 125Hz, archi dissonanti a 3200Hz e contrasti sonori ad altissima fedelta.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.3 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 2.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              folfiri_o_folfox: {
+                label: "Folfiri o Folfox (2016)",
+                eq: {
+                  name: "Folfiri Folfox",
+                  notes: "Doppio album drammatico ed intimo: cassa solida a 46Hz, pianoforte cupo a 280Hz, chitarre laceranti a 2500Hz e voce dolente valorizzata a 4000Hz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 1, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          cccp_csi: {
+            label: "CCCP - CSI",
+            eq: {
+              name: "CCCP CSI Master",
+              notes: "Firma punk filosovietico e rock d'autore etnico: ritmica marziale a 55Hz, basso tellurico di Maroccolo a 130Hz, controllo risonanze a 720Hz, declamato mistico di Ferretti a 2200Hz e chitarre di Zamboni a 3500Hz.",
+              bands: [
+                { freq: 55, gain: 2.5, q: 1.2 },
+                { freq: 130, gain: 2, q: 1.1 },
+                { freq: 310, gain: 0.5, q: 1.0 },
+                { freq: 720, gain: -1.5, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 3500, gain: 2, q: 1.3 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 13000, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              affinita_divergenze: {
+                label: "1964-1985 Affinita-divergenze (1986)",
+                eq: {
+                  name: "Affinita 1986",
+                  notes: "Manifesto punk filosovietico con Spara Jurij: drum machine metallica a 60Hz, basso asciutto a 145Hz, chitarre raspose e voce liturgica pungente a 2400Hz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.1 },
+                    { freq: 145, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 750, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 3, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1, q: 1.0 },
+                    { freq: 12500, gain: 0.5, q: 0.9 }
+                  ]
+                }
+              },
+              socialismo_e_barbarie: {
+                label: "Socialismo e barbarie (1987)",
+                eq: {
+                  name: "Socialismo 1987",
+                  notes: "Contaminazioni mediorientali e post-punk con A ja ljublju SSSR: percussioni a 52Hz, synth e fiati a 1800Hz, voce solenne a 2200Hz ed atmosfera tagliente.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              canzoni_preghiere_danze: {
+                label: "Canzoni preghiere danze (1989)",
+                eq: {
+                  name: "Canzoni Preg 89",
+                  notes: "Elettronica anni 80 e canti sacri con Madre: kick sintetico a 48Hz, sequenze a 120Hz, arricchimento vocale a 2100Hz e percussioni brillanti a 8800Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              epica_etica_etnica_pathos: {
+                label: "Epica Etica Etnica Pathos (1990)",
+                eq: {
+                  name: "Epica Etica 1990",
+                  notes: "Capolavoro acustico e spirituale a Villa Pirondini: sub naturali a 45Hz, calore analogico a 140Hz e 320Hz, chitarre acustiche e violini ariosi a 8500Hz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ko_de_mondo: {
+                label: "Ko de mondo (1994)",
+                eq: {
+                  name: "Ko De Mondo 1994",
+                  notes: "Nascita dei CSI con A tratti: basso monumentale di Maroccolo a 46Hz e 120Hz, chitarre ambientali a 2400Hz e voce solenne perfettamente a fuoco.",
+                  bands: [
+                    { freq: 46, gain: 3.5, q: 1.3 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              linea_gotica: {
+                label: "Linea Gotica (1996)",
+                eq: {
+                  name: "Linea Gotica 96",
+                  notes: "Intimismo austero dedicato alla Resistenza: contrabbasso e pianoforte caldi a 50Hz e 300Hz, chitarre sussurrate a 2000Hz ed atmosfera d'ascolto raccolta.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 1.5, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 1, q: 1.3 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              tabula_rasa_elettrificata: {
+                label: "Tabula Rasa Elettrificata (1997)",
+                eq: {
+                  name: "Tabula Rasa 1997",
+                  notes: "Rock tellurico e sferzante da primo posto in classifica: cassa tellurica a 44Hz, basso ringhiante a 115Hz, chitarre a muro a 2800Hz e rullante fragoroso.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.3 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2800, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          baustelle: {
+            label: "Baustelle",
+            eq: {
+              name: "Baustelle Pop",
+              notes: "Firma pop orchestrale barocco e cinematografico: punch analogico a 50Hz, calore agli archi e Moog a 140Hz e 320Hz, voci eleganti Bianconi/Bastreghi a 2400Hz e ariosita a 14000Hz.",
+              bands: [
+                { freq: 50, gain: 2.5, q: 1.2 },
+                { freq: 140, gain: 1.5, q: 1.1 },
+                { freq: 320, gain: 1, q: 1.0 },
+                { freq: 650, gain: -1, q: 1.2 },
+                { freq: 2400, gain: 2, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.3 },
+                { freq: 8800, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              sussidiario_illustrato: {
+                label: "Sussidiario illustrato della giovinezza (2000)",
+                eq: {
+                  name: "Sussidiario 2000",
+                  notes: "Esordio cult lo-fi pop: solidita a 55Hz, ottoni e Moog caldi a 150Hz, taglio anti-inscatolamento a 700Hz, chitarre acustiche e voci intrecciate limpide a 2200Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.3 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              la_moda_del_lento: {
+                label: "La moda del lento (2003)",
+                eq: {
+                  name: "Moda Del Lento",
+                  notes: "Eleganza synth-pop ed electropop con arpeggiatori: bassi sintetici rotondi a 44Hz, beat elettronici a 120Hz, vocoder a 1800Hz e synth ariosi a 14500Hz.",
+                  bands: [
+                    { freq: 44, gain: 3, q: 1.3 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              la_malavita: {
+                label: "La malavita (2005)",
+                eq: {
+                  name: "La Malavita 2005",
+                  notes: "Colonne sonore morriconiane e rock d'autore: punch orchestrale a 50Hz, calore agli archi a 140Hz, chitarre fuzz anni 70 a 2600Hz e spazialita widescreen.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 330, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              amen: {
+                label: "Amen (2008)",
+                eq: {
+                  name: "Amen 2008",
+                  notes: "Capolavoro barocco con Charlie fa surf: cassa profonda a 46Hz, coro gospel e fiati caldi a 350Hz, voce ironica a 2400Hz e percussioni scintillanti a 9000Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              i_mistici_dell_occidente: {
+                label: "I mistici dell'occidente (2010)",
+                eq: {
+                  name: "Mistici Occident",
+                  notes: "Suono analogico e folk rock con Gli spietati: cassa piena a 52Hz, chitarre 12 corde a 160Hz, pulizia a 600Hz e brillantezza sulle melodie vocali a 2600Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 160, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1.5, q: 1.2 },
+                    { freq: 2600, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13600, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fantasma: {
+                label: "Fantasma (2013)",
+                eq: {
+                  name: "Fantasma 2013",
+                  notes: "Orchestra filarmonica di Praga senza batterie pop: sub profondi dei timpani a 42Hz, calore a contrabbassi e violoncelli a 180Hz, chiarezza lignea a 2000Hz ed aria a 15000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.2 },
+                    { freq: 180, gain: 2, q: 1.1 },
+                    { freq: 340, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -0.5, q: 1.1 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 9200, gain: 2.5, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 1.0 }
+                  ]
+                }
+              },
+              l_amore_e_la_violenza: {
+                label: "L'amore e la violenza (2017)",
+                eq: {
+                  name: "Amore Violenza 1",
+                  notes: "Synth pop colorato anni 70/80: cassa rotonda a 48Hz, bassline sintetiche a 115Hz, Mellotron e Juno a 2200Hz con percussioni elettroniche luminose a 14000Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 115, gain: 2, q: 1.1 },
+                    { freq: 270, gain: -0.5, q: 1.1 },
+                    { freq: 600, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              l_amore_e_la_violenza_vol_2: {
+                label: "L'amore e la violenza Vol 2 (2018)",
+                eq: {
+                  name: "Amore Violenza 2",
+                  notes: "Ballad cinematografiche e colonne sonore: calore a 50Hz e 135Hz, pianoforte a coda a 320Hz, voci dolci a 2400Hz ed atmosfera vellutata e ariosa.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.1 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              elvis: {
+                label: "Elvis (2023)",
+                eq: {
+                  name: "Elvis 2023",
+                  notes: "Rock and roll viscerale con organo Hammond e chitarre blues sature: kick naturale a 55Hz, basso valvolare a 140Hz, rullante a 2400Hz e piatti aperti a 13000Hz.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8400, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          calcutta: {
+            label: "Calcutta",
+            eq: {
+              name: "Calcutta Indie",
+              notes: "Firma indie-pop generazionale: solidita a 48Hz, calore lo-fi a 140Hz e 320Hz, controllo risonanze a 700Hz, voce intima ed emotiva di Edoardo a 2200Hz ed apertura sognante a 13500Hz.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.2 },
+                { freq: 140, gain: 1.5, q: 1.1 },
+                { freq: 320, gain: 1, q: 1.0 },
+                { freq: 700, gain: -1.5, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4000, gain: 1.5, q: 1.3 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              forse: {
+                label: "Forse (2012)",
+                eq: {
+                  name: "Forse 2012",
+                  notes: "Esordio folk acustico e confidenziale: corpo alla chitarra a 150Hz e 350Hz, kick leggero a 60Hz, voce ravvicinata a 2400Hz ed attenuazione del fruscio a 12000Hz.",
+                  bands: [
+                    { freq: 60, gain: 1.5, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 7800, gain: 1, q: 1.0 },
+                    { freq: 12000, gain: 0.5, q: 0.9 }
+                  ]
+                }
+              },
+              mainstream: {
+                label: "Mainstream (2015)",
+                eq: {
+                  name: "Mainstream 2015",
+                  notes: "Manifesto dell'itpop con Cosa mi manchi a fare: cassa secca a 52Hz, synth Juno a 130Hz, pulizia a 650Hz, timbro vocale nostalgico a 2200Hz e percussioni limpide.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              evergreen: {
+                label: "Evergreen (2018)",
+                eq: {
+                  name: "Evergreen 2018",
+                  notes: "Arrangiamenti orchestrali anni 60/70 con Paracetamolo: kick rotondo a 48Hz, basso morbido a 120Hz, sezione archi a 1800Hz e voce presente a 2500Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 1, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              relax: {
+                label: "Relax (2023)",
+                eq: {
+                  name: "Relax 2023",
+                  notes: "Produzione sofisticata con influenze funk/R&B: bassi 808 morbidi a 44Hz, groove vellutato a 115Hz, synth caldi a 2000Hz ed estrema aria a 14500Hz.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          gazzelle: {
+            label: "Gazzelle",
+            eq: {
+              name: "Gazzelle Synth",
+              notes: "Firma synth-pop e itpop malinconico: cassa punchy a 50Hz, calore alle ritmiche 80s a 130Hz, controllo medio-basso a 650Hz, voce confidenziale a 2300Hz e synth scintillanti a 14000Hz.",
+              bands: [
+                { freq: 50, gain: 2.5, q: 1.2 },
+                { freq: 130, gain: 2, q: 1.1 },
+                { freq: 290, gain: 0, q: 1.0 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 2300, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.3 },
+                { freq: 8800, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              superbattito: {
+                label: "Superbattito (2017)",
+                eq: {
+                  name: "Superbattito 17",
+                  notes: "Esordio synth-pop sognante con Non sei tu: drum machine retrò a 54Hz, basso pulsante a 135Hz, voce riverberata nitida a 2200Hz ed aria a 13500Hz.",
+                  bands: [
+                    { freq: 54, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              punk: {
+                label: "Punk (2018)",
+                eq: {
+                  name: "Punk 2018",
+                  notes: "Chitarre acustiche e pop-rock urbano con Sopra: cassa solida a 50Hz, calore al basso a 140Hz, chitarre arpeggiate a 1800Hz e voce frontale a 2400Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ok: {
+                label: "OK (2021)",
+                eq: {
+                  name: "OK 2021",
+                  notes: "Produzione energica e crossover con Destri: kick 808 potente a 46Hz, chitarre distorte a 2600Hz, controllo fango a 600Hz e cori aperti a 14200Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.3 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 270, gain: -0.5, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              dentro: {
+                label: "Dentro (2023)",
+                eq: {
+                  name: "Dentro 2023",
+                  notes: "Ballad pianistiche ed acustiche intime con Flavio: calore del pianoforte a 50Hz e 320Hz, archi avvolgenti a 1500Hz e voce toccante a 2200Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          motta: {
+            label: "Motta",
+            eq: {
+              name: "Motta Master",
+              notes: "Firma dark folk-rock d'autore: percussioni poliritmiche e cassa a 52Hz, violoncelli e contrabbasso a 140Hz, pulizia a 680Hz, voce graffiata e teatrale a 2400Hz ed archi ariosi a 13500Hz.",
+              bands: [
+                { freq: 52, gain: 2.5, q: 1.2 },
+                { freq: 140, gain: 2, q: 1.1 },
+                { freq: 320, gain: 0.5, q: 1.0 },
+                { freq: 680, gain: -1.5, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.3 },
+                { freq: 8600, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              la_fine_dei_vent_anni: {
+                label: "La fine dei vent'anni (2016)",
+                eq: {
+                  name: "Fine Ventanni 16",
+                  notes: "Targa Tenco d'esordio: dinamica tellurica a 50Hz, calore analogico a 150Hz, fiati e percussioni etniche a 1800Hz e voce viscerale in primo piano a 2500Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              vivere_o_morire: {
+                label: "Vivere o morire (2018)",
+                eq: {
+                  name: "Vivere Morire 18",
+                  notes: "Arrangiamenti orchestrali di Mauro Pagani: profondita sub a 46Hz, archi sinfonici caldi a 130Hz e 350Hz, voce toccante a 2200Hz con aria vellutata a 14000Hz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              semplifica: {
+                label: "Semplifica (2021)",
+                eq: {
+                  name: "Semplifica 2021",
+                  notes: "Minimalismo elettrico ed essenziale: cassa asciutta a 55Hz, linea di basso solida a 125Hz, synth vintage a 2000Hz e percussioni nitide a 9000Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              la_musica_e_finita: {
+                label: "La musica e finita (2023)",
+                eq: {
+                  name: "Musica Finita 23",
+                  notes: "Rock energico ed elettronico con Titoli di coda: kick aggressivo a 48Hz, bass synth a 115Hz, chitarre fuzz a 2600Hz e voce urgente a 4200Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 2, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          gianna_nannini: {
+            label: "Gianna Nannini",
+            eq: {
+              name: "Nannini Rock",
+              notes: "Firma regina del rock italiano: cassa solida a 50Hz, basso energico a 135Hz, controllo del fango a 650Hz, timbro vocale ruvido e potente valorizzato a 2600Hz e piatti aperti a 13800Hz.",
+              bands: [
+                { freq: 50, gain: 2.5, q: 1.2 },
+                { freq: 135, gain: 1.5, q: 1.1 },
+                { freq: 300, gain: 0, q: 1.0 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 2600, gain: 2.5, q: 1.2 },
+                { freq: 4500, gain: 1.5, q: 1.3 },
+                { freq: 8600, gain: 1.5, q: 1.1 },
+                { freq: 13800, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              gianna_nannini_1976: {
+                label: "Gianna Nannini (1976)",
+                eq: {
+                  name: "Nannini 1976",
+                  notes: "Esordio cantautorale pianistico: calore a 55Hz e 150Hz, corpo al pianoforte a 320Hz, voce giovanile limpida a 2200Hz ed attenuazione del sibilo vintage a 12500Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 0.5, q: 0.9 }
+                  ]
+                }
+              },
+              una_radura: {
+                label: "Una radura (1977)",
+                eq: {
+                  name: "Una Radura 1977",
+                  notes: "Collaborazione prog con la PFM: bassi rotondi a 52Hz, calore a 140Hz, tastiere e archi a 300Hz e voce espressiva a 2400Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              california: {
+                label: "California (1979)",
+                eq: {
+                  name: "California 1979",
+                  notes: "Svolta rock con America: cassa energica a 50Hz, chitarre sature a 2500Hz, rullante new wave a 145Hz e grinta vocale esplosiva.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 145, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 3, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              g_n: {
+                label: "G.N. (1981)",
+                eq: {
+                  name: "G.N. 1981",
+                  notes: "Inizio produzione elettronica con Conny Plank con Vieni ragazzo: kick a 48Hz, synth tedeschi a 120Hz e 3200Hz, voce incisiva a 2200Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3200, gain: 2.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              latin_lover: {
+                label: "Latin Lover (1982)",
+                eq: {
+                  name: "Latin Lover 1982",
+                  notes: "Capolavoro electro-rock mitteleuropeo: synth analogici a 45Hz, bassline serrata a 115Hz, voce magnetica a 2400Hz e percussioni glaciali a 14500Hz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 600, gain: 0.5, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              puzzle: {
+                label: "Puzzle (1984)",
+                eq: {
+                  name: "Puzzle 1984",
+                  notes: "Trionfo pop-rock con Fotoromanza: punch trascinante a 52Hz, synth bass a 130Hz, pulizia a 650Hz e ritornelli vocali maestosi a 2600Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              profumo: {
+                label: "Profumo (1986)",
+                eq: {
+                  name: "Profumo 1986",
+                  notes: "Successo europeo con Bello e impossibile: fiati potenti a 1600Hz, cassa energica a 50Hz, groove solido a 125Hz e voce roca scultorea a 2400Hz e 3400Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 1600, gain: 1.5, q: 1.2 },
+                    { freq: 3400, gain: 2.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              malafemmina: {
+                label: "Malafemmina (1988)",
+                eq: {
+                  name: "Malafemmina 1988",
+                  notes: "Rock melodico d'impatto con Hey bionda: cassa definita a 52Hz, rullante a 140Hz, chitarre aperte a 2400Hz e cori ricchi a 8800Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              scandalo: {
+                label: "Scandalo (1990)",
+                eq: {
+                  name: "Scandalo 1990",
+                  notes: "Produzione rock scura di Dave M. Allen: bassi pesanti a 46Hz, chitarre graffianti a 2800Hz, rullante potente a 135Hz e voce penetrante.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2800, gain: 2.5, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              x_forza_e_x_amore: {
+                label: "X forza e X amore (1993)",
+                eq: {
+                  name: "X Forza X Amore",
+                  notes: "Folk-rock sanguigno con Radio baccano: percussioni etniche a 55Hz, fisarmoniche e chitarre a 350Hz, calore vocale a 2200Hz.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 145, gain: 1.5, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              dispetto: {
+                label: "Dispetto (1995)",
+                eq: {
+                  name: "Dispetto 1995",
+                  notes: "Capolavoro con Meravigliosa creatura: cassa profonda a 48Hz, archi avvolgenti a 140Hz e 320Hz, interpretazione vocale sublime a 2400Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              cuore: {
+                label: "Cuore (1998)",
+                eq: {
+                  name: "Cuore 1998",
+                  notes: "Rock maturo e radiofonico con Centomila: solidita tellurica a 50Hz, calore al basso a 130Hz, chitarre moderne a 2600Hz e voce presente a 4200Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              aria: {
+                label: "Aria (2002)",
+                eq: {
+                  name: "Aria 2002",
+                  notes: "Contaminazioni trip hop ed elettroniche: sub profondi a 42Hz, ritmiche elettroniche a 115Hz, voce filtrata a 2200Hz e spazialita aerea a 14500Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              perle: {
+                label: "Perle (2004)",
+                eq: {
+                  name: "Perle 2004",
+                  notes: "Acustico raffinato con quartetto d'archi e pianoforte: calore naturale a 55Hz e 150Hz, corpo a 350Hz, voce intimista e cristallina a 2200Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              grazie: {
+                label: "Grazie (2006)",
+                eq: {
+                  name: "Grazie 2006",
+                  notes: "Superhit con Sei nell'anima: cassa profonda a 48Hz, archi cinematici a 130Hz e 360Hz, voce trionfale ed emozionante a 2500Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 360, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              giannadream: {
+                label: "Giannadream (2009)",
+                eq: {
+                  name: "Giannadream 2009",
+                  notes: "Pop-rock luminoso con Salvami: kick potente a 50Hz, chitarre ritmiche a 140Hz, pulizia a 680Hz e ritornelli aperti a 2600Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              io_e_te: {
+                label: "Io e te (2011)",
+                eq: {
+                  name: "Io E Te 2011",
+                  notes: "Registrato agli Abbey Road con la London Session Orchestra: basse sinfoniche a 45Hz, archi sontuosi a 130Hz e voce monumentale a 2400Hz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 330, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              inno: {
+                label: "Inno (2013)",
+                eq: {
+                  name: "Inno 2013",
+                  notes: "Ballad d'autore ed archi maestosi: solidita a 48Hz, calore a 140Hz, medi controllati a 600Hz e voce chiara e solenne a 2300Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              hitalia: {
+                label: "Hitalia (2014)",
+                eq: {
+                  name: "Hitalia 2014",
+                  notes: "Cover rock energiche dei classici italiani: cassa d'impatto a 52Hz, chitarre crunch a 145Hz e 2600Hz, rullante brillante a 4200Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 145, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              amore_gigante: {
+                label: "Amore gigante (2017)",
+                eq: {
+                  name: "Amore Gigante 17",
+                  notes: "Sintetizzatori e dance-rock con Fenomenale: kick moderno a 46Hz, bassline sintetica a 120Hz, voce dinamica a 2400Hz ed alti frizzanti a 14500Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.3 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              la_differenza: {
+                label: "La differenza (2019)",
+                eq: {
+                  name: "La Differenza 19",
+                  notes: "Registrato a Nashville su nastro analogico: calore blues a 52Hz e 150Hz, chitarre acustiche e dobro a 300Hz, voce graffiata e naturale a 2200Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 1, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              sei_nell_anima: {
+                label: "Sei nell'anima (2024)",
+                eq: {
+                  name: "Sei Nell'Anima24",
+                  notes: "Radici black e soul-rock con Silenzio: bassi rotondi a 45Hz, pianoforte gospel a 130Hz, voce graffiata scolpita a 2500Hz ed estremi acuti vellutati.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          piero_pelu: {
+            label: "Piero Pelu",
+            eq: {
+              name: "Pelu Rock Sig",
+              notes: "Firma tribal rock e crossover energico: percussioni tribali e cassa a 54Hz, basso valvolare ringhiante a 135Hz, pulizia a 650Hz, timbro vocale gutturale a 2400Hz e piatti aperti a 13500Hz.",
+              bands: [
+                { freq: 54, gain: 2.5, q: 1.2 },
+                { freq: 135, gain: 2, q: 1.1 },
+                { freq: 310, gain: 0, q: 1.0 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.2 },
+                { freq: 4400, gain: 1.5, q: 1.3 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              ne_buoni_ne_cattivi: {
+                label: "Ne buoni ne cattivi (2000)",
+                eq: {
+                  name: "Ne Buoni Ne Catt",
+                  notes: "Debutto solista esplosivo con Toro loco: percussioni latine a 52Hz, slap bass a 130Hz, chitarre crossover a 2500Hz e voce energica in primo piano.",
+                  bands: [
+                    { freq: 52, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              uds_luomo_della_strada: {
+                label: "UDS L'uomo della strada (2002)",
+                eq: {
+                  name: "UDS Strada 2002",
+                  notes: "Contaminazioni nu-metal ed elettroniche con Rinfusa: sub bass a 44Hz, drop pesanti a 115Hz, chitarre ribassate a 2600Hz e voce tagliente.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.3 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 2, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              soggetti_smarriti: {
+                label: "Soggetti smarriti (2004)",
+                eq: {
+                  name: "Soggetti Smarrit",
+                  notes: "Rock melodico e intimo con Prendimi cosi: punch a 50Hz, calore al basso a 140Hz, chitarre arpeggiate a 1800Hz e voce calda a 2200Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              in_faccia: {
+                label: "In faccia (2006)",
+                eq: {
+                  name: "In Faccia 2006",
+                  notes: "Hard rock in trio registrato in presa diretta con Tribale: batteria secca a 58Hz, basso distorto a 150Hz, chitarre senza fronzoli a 2400Hz.",
+                  bands: [
+                    { freq: 58, gain: 2.5, q: 1.2 },
+                    { freq: 150, gain: 2.5, q: 1.2 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              fenomeni: {
+                label: "Fenomeni (2008)",
+                eq: {
+                  name: "Fenomeni 2008",
+                  notes: "Synth-rock ed elettronica contaminata: cassa compatta a 48Hz, sequenze a 120Hz, chitarre aggressive a 2800Hz e voce presente a 4000Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2800, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              desaparecido: {
+                label: "Desaparecido (2024)",
+                eq: {
+                  name: "Desaparecido 24",
+                  notes: "Ritorno alle radici mediterranean rock con Novichok: punch dinamico a 52Hz, basso acustico/elettrico a 135Hz, voce teatrale a 2500Hz e rifinitura a 13500Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          pooh: {
+            label: "Pooh",
+            eq: {
+              name: "Pooh Classic",
+              notes: "Firma pop-rock e prog sinfonico italiano: solidita a 50Hz, calore agli arrangiamenti orchestrali e basso di Red a 140Hz e 320Hz, impasto a 4 voci celestiale a 2400Hz e assoli di chitarra di Dodi a 8500Hz.",
+              bands: [
+                { freq: 50, gain: 2.5, q: 1.2 },
+                { freq: 140, gain: 1.5, q: 1.1 },
+                { freq: 320, gain: 1, q: 1.0 },
+                { freq: 650, gain: -1, q: 1.2 },
+                { freq: 2400, gain: 2, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.3 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 13800, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              per_quelli_come_noi: {
+                label: "Per quelli come noi (1966)",
+                eq: {
+                  name: "Quelli Come Noi",
+                  notes: "Beat italiano delle origini con Brennero 66: kick asciutto a 65Hz, basso a 150Hz, chitarre jangle a 2200Hz e cori beatlesiani aperti.",
+                  bands: [
+                    { freq: 65, gain: 1.5, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1, q: 1.3 },
+                    { freq: 7500, gain: 1, q: 1.0 },
+                    { freq: 12000, gain: 0.5, q: 0.9 }
+                  ]
+                }
+              },
+              contrasto: {
+                label: "Contrasto (1968)",
+                eq: {
+                  name: "Contrasto 1968",
+                  notes: "Psichedelia e pop anni 60 con Piccola Katy: calore a 60Hz, basso morbido a 140Hz, archi vintage a 2000Hz ed atmosfera d'epoca.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 0.5, q: 0.9 }
+                  ]
+                }
+              },
+              memorie: {
+                label: "Memorie (1969)",
+                eq: {
+                  name: "Memorie 1969",
+                  notes: "Concept album intimo e melanconico: calore alle chitarre acustiche a 150Hz e 350Hz, pianoforte caldo e voci corali a 2400Hz.",
+                  bands: [
+                    { freq: 58, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 12800, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              opera_prima: {
+                label: "Opera prima (1971)",
+                eq: {
+                  name: "Opera Prima 1971",
+                  notes: "Primo capolavoro sinfonico con Pensiero e Tanta voglia di lei: orchestra sontuosa a 50Hz e 140Hz, voci limpidissime a 2500Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 340, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              alessandra: {
+                label: "Alessandra (1972)",
+                eq: {
+                  name: "Alessandra 1972",
+                  notes: "Pop sinfonico con Noi due nel mondo e nell'anima: cassa profonda a 52Hz, archi morbidi a 320Hz e chitarra di Dodi a 8500Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              parsifal: {
+                label: "Parsifal (1973)",
+                eq: {
+                  name: "Parsifal 1973",
+                  notes: "Capolavoro assoluto del progressive rock italiano: suite orchestrale maestosa a 45Hz, chitarra leggendaria a 2800Hz e batteria dinamica di D'Orazio.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 330, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2800, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              un_po_del_nostro_tempo_migliore: {
+                label: "Un po' del nostro tempo migliore (1975)",
+                eq: {
+                  name: "Tempo Migliore75",
+                  notes: "Prog acustico raffinato: flauti, chitarre classiche a 150Hz e 350Hz, pianoforte a coda e voci intime a 2200Hz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              forse_ancora_poesia: {
+                label: "Forse ancora poesia (1975)",
+                eq: {
+                  name: "Ancora Poesia 75",
+                  notes: "Orchestrazioni maestose dell'orchestra di Lucariello: sub a 48Hz, corpo agli archi a 140Hz e polifonia a 4 voci definita a 2400Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              poohlover: {
+                label: "Poohlover (1976)",
+                eq: {
+                  name: "Poohlover 1976",
+                  notes: "Svolta autoproduzione con Pierre e Linda: Minimoog a 125Hz, chitarre rock a 2600Hz e ritmica presente a 50Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rotolando_respirando: {
+                label: "Rotolando respirando (1977)",
+                eq: {
+                  name: "Rotolando Resp77",
+                  notes: "Sound internazionale inciso al castello di Carimate con Dammi solo un minuto: cassa solida a 50Hz, basso a 140Hz e chitarra a 2400Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              boom: {
+                label: "Boom (1978)",
+                eq: {
+                  name: "Boom 1978",
+                  notes: "Pop-rock solare ed energico con Pronto, buongiorno e la ciao: kick a 54Hz, basso vivace a 135Hz e cori aperti a 3000Hz.",
+                  bands: [
+                    { freq: 54, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              viva: {
+                label: "Viva (1979)",
+                eq: {
+                  name: "Viva 1979",
+                  notes: "Trionfo commerciale con Io sono vivo e Notte a sorpresa: Polymoog e rototoms a 52Hz e 120Hz, assolo di chitarra scintillante a 8500Hz.",
+                  bands: [
+                    { freq: 52, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              stop: {
+                label: "Stop (1980)",
+                eq: {
+                  name: "Stop 1980",
+                  notes: "Pop-rock elettronico di inizio decennio con Cantero per te: cassa rotonda a 50Hz, synth polifonici a 130Hz e voci limpide a 2200Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              buona_fortuna: {
+                label: "Buona fortuna (1981)",
+                eq: {
+                  name: "Buona Fortuna 81",
+                  notes: "Inno pop-rock con Chi fermera la musica: riff di tastiere leggendario a 2400Hz, cassa energica a 52Hz e basso potente di Canzian a 135Hz.",
+                  bands: [
+                    { freq: 52, gain: 3, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 2, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              tropico_del_nord: {
+                label: "Tropico del nord (1983)",
+                eq: {
+                  name: "Tropico Nord 83",
+                  notes: "Primo CD italiano, registrato ai Montserrat Studios: punch cristallino a 48Hz, marimba e percussioni caraibiche a 3200Hz ed aria a 14500Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 125, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3200, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              aloha: {
+                label: "Aloha (1984)",
+                eq: {
+                  name: "Aloha 1984",
+                  notes: "Registrato a Sydney con Fairlight CMI con La mia donna: cassa campionata a 50Hz, synth a 120Hz e cori ampi a 2600Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              asia_non_asia: {
+                label: "Asia non Asia (1985)",
+                eq: {
+                  name: "Asia Non Asia 85",
+                  notes: "World music e synth-pop con Se nasco un'altra volta: sequenze a 46Hz, percussioni etniche a 1800Hz e chitarra di Dodi a 8500Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              giorni_infiniti: {
+                label: "Giorni infiniti (1986)",
+                eq: {
+                  name: "Giorni Infiniti",
+                  notes: "Ventennale inciso in diretta su vinile bianco: ottoni caldi a 1400Hz, cassa solida a 52Hz e chitarre cristalline a 2400Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              il_colore_dei_pensieri: {
+                label: "Il colore dei pensieri (1987)",
+                eq: {
+                  name: "Color Pensieri87",
+                  notes: "Produzione raffinata con Per te domani: kick a 50Hz, batterie Roland/Simmons a 130Hz, tastiere di Facchinetti morbide e calde a 2000Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              oasi: {
+                label: "Oasi (1988)",
+                eq: {
+                  name: "Oasi 1988",
+                  notes: "Temi ecologici e atmosfere sognanti con Senza frontiere: sub a 48Hz, Fairlight III a 125Hz, voce solenne a 2300Hz ed aria a 14000Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              uomini_soli: {
+                label: "Uomini soli (1990)",
+                eq: {
+                  name: "Uomini Soli 1990",
+                  notes: "Vittoria a Sanremo e capolavoro melodico: cassa orchestrale a 50Hz, pianoforte maestoso a 320Hz, assolo di chitarra straziante a 2500Hz e 8500Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              il_cielo_e_blu_sopra_le_nuvole: {
+                label: "Il cielo e blu sopra le nuvole (1992)",
+                eq: {
+                  name: "Cielo E Blu 1992",
+                  notes: "Ritorno al rock energico con Stare senza di te: chitarre crunch a 2600Hz, cassa solida a 52Hz e basso vigoroso a 140Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13600, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              musica_dentro: {
+                label: "Musica dentro (1994)",
+                eq: {
+                  name: "Musica Dentro 94",
+                  notes: "Disco suonato totalmente live in studio senza click né campionatori: dinamica pura, kick a 55Hz, rullante a 150Hz e chitarre valvolari.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13200, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              amici_x_sempre: {
+                label: "Amici x sempre (1996)",
+                eq: {
+                  name: "Amici x Sempre96",
+                  notes: "Trentennale con la superhit Amici per sempre: cassa punchy a 50Hz, calore a 130Hz, coro a 4 voci imponente a 2400Hz e piatti aperti a 14000Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              un_posto_felice: {
+                label: "Un posto felice (1999)",
+                eq: {
+                  name: "Posto Felice 99",
+                  notes: "Ballad melodiche con Se balla da sola: cassa calda a 50Hz, corpo al pianoforte a 320Hz, voci dolci a 2200Hz ed atmosfera d'ascolto rilassante.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              cento_di_queste_vite: {
+                label: "Cento di queste vite (2000)",
+                eq: {
+                  name: "Cento Vite 2000",
+                  notes: "Ingresso nel nuovo millennio con Stai con me: cassa decisa a 52Hz, basso limpido a 125Hz, chitarre acustiche ed elettriche bilanciate a 2600Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pinocchio: {
+                label: "Pinocchio (2002)",
+                eq: {
+                  name: "Pinocchio 2002",
+                  notes: "Musical sinfonico e teatrale: sub orchestrali a 46Hz, archi maestosi a 140Hz e 350Hz, timbri teatrali definiti a 2400Hz ed aria a 14500Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -0.5, q: 1.1 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              beat_regeneration: {
+                label: "Beat ReGeneration (2008)",
+                eq: {
+                  name: "Beat ReGen 2008",
+                  notes: "Cover beat anni 60 rilette con grinta moderna con La casa del sole: kick corposo a 52Hz, chitarre fuzz a 2500Hz e voci energiche.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13600, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              dove_comincia_il_sole: {
+                label: "Dove comincia il sole (2010)",
+                eq: {
+                  name: "Comincia Il Sole",
+                  notes: "Ritorno al progressive rock con Steve Ferrone alla batteria: sub tellurici a 44Hz, rullante monumentale a 125Hz, chitarre virtuose a 2800Hz e 9000Hz.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.3 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2800, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          edoardo_bennato: {
+            label: "Edoardo Bennato",
+            eq: {
+              name: "Bennato Rock",
+              notes: "Firma folk-blues e rock dissacrante: percussioni a tamburo a pedale e cassa a 54Hz, corpo e calore al basso a 140Hz, chitarra a 12 corde brillante a 320Hz, controllo a 680Hz, voce graffiata e kazoo/armonica a bocca a 2500Hz e piatti a 13500Hz.",
+              bands: [
+                { freq: 54, gain: 2.5, q: 1.2 },
+                { freq: 140, gain: 1.5, q: 1.1 },
+                { freq: 320, gain: 0.5, q: 1.0 },
+                { freq: 680, gain: -1.5, q: 1.3 },
+                { freq: 2500, gain: 2.5, q: 1.2 },
+                { freq: 4400, gain: 1.5, q: 1.3 },
+                { freq: 8600, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              non_farti_cadere_le_braccia: {
+                label: "Non farti cadere le braccia (1973)",
+                eq: {
+                  name: "Cadere Braccia73",
+                  notes: "Esordio folk-blues da one-man-band: cassa a pedale a 60Hz, chitarra acustica a 150Hz e 350Hz, armonica a bocca e voce penetrante a 2400Hz ed attenuazione del nastro a 12500Hz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 720, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 0.5, q: 0.9 }
+                  ]
+                }
+              },
+              i_buoni_e_i_cattivi: {
+                label: "I buoni e i cattivi (1974)",
+                eq: {
+                  name: "Buoni Cattivi 74",
+                  notes: "Folk-rock satirico con Un giorno credi: solidita al basso a 55Hz e 145Hz, archi di sottofondo a 320Hz e voce beffarda a 2200Hz.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 145, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              io_che_non_sono_limperatore: {
+                label: "Io che non sono l'imperatore (1975)",
+                eq: {
+                  name: "Imperatore 1975",
+                  notes: "Folk-blues dissacrante: kick a 58Hz, chitarre acustiche percussive a 150Hz, voce graffiata e kazoo a 2500Hz.",
+                  bands: [
+                    { freq: 58, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 12800, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              la_torre_di_babele: {
+                label: "La torre di Babele (1976)",
+                eq: {
+                  name: "Torre Babele 76",
+                  notes: "Introduzione della band elettrica con Cantautore: cassa energica a 52Hz, basso rock a 135Hz, chitarre graffianti a 2600Hz e rullante d'impatto.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              burattino_senza_fili: {
+                label: "Burattino senza fili (1977)",
+                eq: {
+                  name: "Burattino 1977",
+                  notes: "Capolavoro su Pinocchio con Il gatto e la volpe: swing blues a 50Hz, basso saltellante a 130Hz, kazoo e chitarre a 2400Hz ed aria limpida a 13800Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              sono_solo_canzonette: {
+                label: "Sono solo canzonette (1980)",
+                eq: {
+                  name: "Canzonette 1980",
+                  notes: "Concept leggendario su Peter Pan con L'isola che non c'e e Il rock di Capitan Uncino: cassa rock a 52Hz, chitarre arpeggiate a 140Hz e voce limpida a 2500Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              dal_vivo_sono_molto_meglio: {
+                label: "Dal vivo sono molto meglio (1987)",
+                eq: {
+                  name: "Dal Vivo Meglio",
+                  notes: "Energia travolgente dal vivo con blues band e fiati: cassa da concerto a 50Hz, rullante a 135Hz, chitarre elettriche a 2600Hz e dinamica aperta.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              e_arrivato_un_bastimento: {
+                label: "E arrivato un bastimento (1983)",
+                eq: {
+                  name: "Bastimento 1983",
+                  notes: "Concept sul Pifferaio Magico con synth e funk-rock: kick a 48Hz, slap bass a 125Hz, tastiere a 1800Hz e voce presente a 2400Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              kaiwanna: {
+                label: "Kaiwanna (1985)",
+                eq: {
+                  name: "Kaiwanna 1985",
+                  notes: "Elettronica anni 80 e synth rock con Asia: ritmiche campionate a 50Hz, synth bass a 120Hz, chitarre a 2200Hz ed acuti aperti a 14200Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 290, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ok_italia: {
+                label: "OK Italia (1987)",
+                eq: {
+                  name: "OK Italia 1987",
+                  notes: "Hit radiofonica con OK Italia: cassa decisa a 52Hz, basso pulsante a 130Hz, ottoni sintetici a 2000Hz e ritornelli brillanti a 8800Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              abbi_dubbi: {
+                label: "Abbi dubbi (1989)",
+                eq: {
+                  name: "Abbi Dubbi 1989",
+                  notes: "Trionfo rock and roll con Viva la mamma: piano boogie a 300Hz, cassa energica a 50Hz, chitarre rockabilly a 2500Hz e voce squillante a 4500Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              il_paese_dei_balocchi: {
+                label: "Il paese dei balocchi (1992)",
+                eq: {
+                  name: "Paese Balocchi92",
+                  notes: "Rock corrosivo e testi politici: cassa solida a 52Hz, basso distorto a 140Hz, chitarre elettriche aggressive a 2600Hz e rullante presente.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13600, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              se_son_rose_fioriranno: {
+                label: "Se son rose fioriranno (1994)",
+                eq: {
+                  name: "Se Son Rose 1994",
+                  notes: "Folk-rock melodico con In amore: chitarre acustiche calde a 150Hz e 320Hz, cassa morbida a 50Hz e voce distesa a 2200Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 150, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              le_ragazze_fanno_grandi_sogni: {
+                label: "Le ragazze fanno grandi sogni (1996)",
+                eq: {
+                  name: "Grandi Sogni 96",
+                  notes: "Rock acustico moderno: solidita sui 52Hz, chitarra 12 corde a 140Hz, medi definiti a 2400Hz e percussioni ariose a 14000Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              luomo_occidentale: {
+                label: "L'uomo occidentale (2003)",
+                eq: {
+                  name: "Uomo Occident 03",
+                  notes: "Rock energico e ritmiche incalzanti: kick compatto a 50Hz, basso a 130Hz, chitarre sature a 2500Hz e rullante secco a 4000Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              le_vie_del_rock_sono_infinite: {
+                label: "Le vie del rock sono infinite (2010)",
+                eq: {
+                  name: "Vie Del Rock 10",
+                  notes: "Registrato con l'Orchestra Sinfonica e rock band: bassi profondi a 48Hz, archi potenti a 140Hz e chitarra rock in primo piano a 2600Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pronti_a_salpare: {
+                label: "Pronti a salpare (2015)",
+                eq: {
+                  name: "Pronti Salpare15",
+                  notes: "Blues mediterraneo contemporaneo: cassa calda a 50Hz, contrabbasso a 135Hz, chitarra slide a 2400Hz e voce intima ed espressiva.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              non_ce: {
+                label: "Non c'e (2020)",
+                eq: {
+                  name: "Non Ce 2020",
+                  notes: "Rilettura rock-blues moderna con inediti: solidita a 52Hz, basso limpido a 130Hz, chitarre vintage a 2500Hz ed aria pulita a 14000Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          carmen_consoli: {
+            label: "Carmen Consoli",
+            eq: {
+              name: "Carmen Consoli",
+              notes: "Firma cantantessa rock mediterranea: chitarra acustica percussiva e cassa a 52Hz, basso dinamico a 135Hz, controllo a 650Hz, timbro vocale tagliente e viscerale a 2400Hz ed estensione piatti a 13500Hz.",
+              bands: [
+                { freq: 52, gain: 2.5, q: 1.2 },
+                { freq: 135, gain: 2, q: 1.1 },
+                { freq: 310, gain: 0.5, q: 1.0 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.2 },
+                { freq: 4400, gain: 1.5, q: 1.3 },
+                { freq: 8600, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              due_parole: {
+                label: "Due parole (1996)",
+                eq: {
+                  name: "Due Parole 1996",
+                  notes: "Esordio acustico e penetrante con Amore di plastica: chitarra folk a 150Hz e 350Hz, rullante leggero a 55Hz, voce giovanile e graffiata a 2500Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              confusa_e_felice: {
+                label: "Confusa e felice (1997)",
+                eq: {
+                  name: "Confusa Felice97",
+                  notes: "Esplosione alt-rock con Confusa e felice: cassa scattante a 50Hz, chitarre sature aperte a 2600Hz, rullante secco a 140Hz e voce energica.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              mediamente_isterica: {
+                label: "Mediamente isterica (1998)",
+                eq: {
+                  name: "Med Isterica 98",
+                  notes: "Capolavoro alternative rock e punk: muri di chitarre fuzz a 2800Hz, batteria viscerale a 54Hz e 135Hz, voce urlata e tagliente con piatti aperti.",
+                  bands: [
+                    { freq: 54, gain: 3, q: 1.3 },
+                    { freq: 135, gain: 2.5, q: 1.2 },
+                    { freq: 290, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2800, gain: 3, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              stato_di_necessita: {
+                label: "Stato di necessita (2000)",
+                eq: {
+                  name: "Stato Necessita",
+                  notes: "Archi sontuosi di Paolo Buonvino con Parole di burro e L'ultimo bacio: calore a 48Hz e 140Hz, archi avvolgenti a 350Hz e voce vellutata a 2200Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              leccezione: {
+                label: "L'eccezione (2002)",
+                eq: {
+                  name: "L'eccezione 2002",
+                  notes: "Contaminazioni bossa nova e trip-hop: bassline rotonde a 46Hz, percussioni raffinate a 125Hz, chitarra acustica nylon a 1800Hz e voce intima a 2400Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              eva_contro_eva: {
+                label: "Eva contro Eva (2006)",
+                eq: {
+                  name: "Eva Contro Eva06",
+                  notes: "Radici popolari siciliane con ciaramelle e tamburi a cornice: percussioni a 52Hz, bouzouki e fiati tradizionali a 320Hz e voce teatrale a 2200Hz.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 145, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              elettra: {
+                label: "Elettra (2009)",
+                eq: {
+                  name: "Elettra 2009",
+                  notes: "Miti greci e sonorita acustiche scure: archi da camera a 50Hz e 140Hz, mandolini a 2000Hz, voce drammatica a 2500Hz e riverberi eleganti.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 340, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              labitudine_di_tornare: {
+                label: "L'abitudine di tornare (2015)",
+                eq: {
+                  name: "Abitudine Torn15",
+                  notes: "Pop-rock melodico ed elettrico: cassa vivace a 50Hz, basso presente a 130Hz, chitarre arpeggiate a 2400Hz e voce limpida in primo piano.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              volevo_fare_la_rockstar: {
+                label: "Volevo fare la rockstar (2021)",
+                eq: {
+                  name: "Rockstar 2021",
+                  notes: "Atmosfere orchestrali e nostalgiche: suoni caldi a 48Hz, pianoforte a coda a 320Hz, archi avvolgenti a 1500Hz e voce matura a 2200Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          tiromancino: {
+            label: "Tiromancino",
+            eq: {
+              name: "Tiromancino Sig",
+              notes: "Firma cantautorato acustico e downtempo elettronico: cassa rotonda e vellutata a 48Hz, basso morbido a 130Hz, chitarra acustica a 320Hz, controllo risonanze a 650Hz, voce calda e sussurrata di Zampaglione a 2200Hz ed aria a 14000Hz.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.2 },
+                { freq: 130, gain: 2, q: 1.1 },
+                { freq: 320, gain: 1, q: 1.0 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.3 },
+                { freq: 8800, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              tiromancino_1992: {
+                label: "Tiromancino (1992)",
+                eq: {
+                  name: "Tiromancino 1992",
+                  notes: "Esordio acustico e indie rock: chitarre ritmiche a 150Hz e 320Hz, kick naturale a 58Hz, voce intimista a 2400Hz ed attenuazione fruscio a 12500Hz.",
+                  bands: [
+                    { freq: 58, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 0.5, q: 0.9 }
+                  ]
+                }
+              },
+              alone_alieno: {
+                label: "Alone alieno (1995)",
+                eq: {
+                  name: "Alone Alieno 95",
+                  notes: "Alternative rock anni 90: cassa solida a 54Hz, basso energico a 140Hz, chitarre crunch a 2500Hz e voce presente a 4200Hz.",
+                  bands: [
+                    { freq: 54, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13200, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              rosa_spinto: {
+                label: "Rosa spinto (1997)",
+                eq: {
+                  name: "Rosa Spinto 1997",
+                  notes: "Crossover tra pop-rock e psichedelia: kick a 50Hz, basso arrotondato a 135Hz, chitarre arpeggiate a 2200Hz e percussioni a 8800Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              la_descrizione_di_un_attimo: {
+                label: "La descrizione di un attimo (2000)",
+                eq: {
+                  name: "Descriz Attimo00",
+                  notes: "Svolta trip-hop acustica con Due destini e Strade: sub vellutati a 45Hz, loop elettronici a 120Hz, chitarra classica morbida a 300Hz e voce intima a 2200Hz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 300, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              in_continuo_movimento: {
+                label: "In continuo movimento (2002)",
+                eq: {
+                  name: "In Continuo Mov",
+                  notes: "Capolavoro con Per me e importante: bassi profondissimi a 42Hz, beat downtempo a 115Hz, archi e tastiere a 350Hz con voce vicinissima e limpidissima.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              illusioni_parallele: {
+                label: "Illusioni parallele (2004)",
+                eq: {
+                  name: "Illusioni Parall",
+                  notes: "Pop elegante con Imparare dal vento: cassa rotonda a 48Hz, basso caldo a 130Hz, chitarre arpeggiate a 2400Hz e percussioni raffinate.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 310, gain: 1, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              lalba_di_domani: {
+                label: "L'alba di domani (2007)",
+                eq: {
+                  name: "Alba Di Domani07",
+                  notes: "Colonna sonora cinematografica: bassi avvolgenti a 46Hz, calore a 135Hz, violini a 1800Hz e voce cristallina a 2500Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              lessenziale: {
+                label: "L'essenziale (2010)",
+                eq: {
+                  name: "L'essenziale 10",
+                  notes: "Registrato a Los Angeles con session men americani: calore analogico a 50Hz e 140Hz, chitarre acustiche e piano a 320Hz e voce morbida.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              indagine_su_un_sentimento: {
+                label: "Indagine su un sentimento (2014)",
+                eq: {
+                  name: "Indagine Sentim",
+                  notes: "Synth-pop moderno con Immagini che lasciano il segno: kick elettronico a 46Hz, bass synth a 120Hz, arpeggiatori a 2200Hz ed aria aperta a 14500Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.3 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              nel_respiro_del_mondo: {
+                label: "Nel respiro del mondo (2016)",
+                eq: {
+                  name: "Respiro Mondo 16",
+                  notes: "Atmosfere acustiche mediterranee con Piccoli miracoli: cassa calda a 50Hz, chitarre spagnoleggianti a 140Hz e 320Hz, voce poetica a 2400Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: 1, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fino_a_qui: {
+                label: "Fino a qui (2018)",
+                eq: {
+                  name: "Fino A Qui 2018",
+                  notes: "Duetti celebri riarrangiati con orchestra: kick profondo a 48Hz, corpo orchestrale a 130Hz e 350Hz, voci in risalto a 2300Hz ed apertura elegante.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.1 },
+                    { freq: 350, gain: 1, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ho_cambiato_tante_case: {
+                label: "Ho cambiato tante case (2021)",
+                eq: {
+                  name: "Cambiato Case 21",
+                  notes: "Canzoni d'autore intime ed emotive con Finche ti va: pianoforte caldo a 50Hz e 300Hz, archi delicati a 140Hz, voce confidenziale e trasparente a 2200Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: 1.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          }
+        }
       }
     }
   },
@@ -35037,6 +38112,2858 @@ const MUSIC_DATABASE = {
             }
           }
         }
+      },
+      italian_rap: {
+        label: "Italian Rap & Hardcore",
+        eq: {
+          name: "Ita Rap Master",
+          notes: "Sub 808 calibrato, cassa incisiva e massima presenza della voce rap",
+          bands: [
+            { freq: 48, gain: 3, q: 1.3 },
+            { freq: 125, gain: 2, q: 1.1 },
+            { freq: 270, gain: 0, q: 1.2 },
+            { freq: 750, gain: 1, q: 1.1 },
+            { freq: 2200, gain: 2, q: 1.3 },
+            { freq: 4200, gain: 2, q: 1.3 },
+            { freq: 8500, gain: 2, q: 1.2 },
+            { freq: 14500, gain: 2, q: 1.0 }
+          ]
+        },
+        artists: {
+          marracash: {
+            label: "Marracash",
+            eq: {
+              name: "Marra Master",
+              notes: "Firma sonora autoritaria del King del Rap: sub-bassi imponenti a 48Hz con controllo a 125Hz per dare spazio al kick. Esaltazione del timbro baritonale a 260Hz e boost di presenza a 2100Hz per mettere il flow in primo piano, con alti aperti a 13800Hz tipici dei mix curati da Marz.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.1 },
+                { freq: 125, gain: 1.5, q: 1.2 },
+                { freq: 260, gain: 1, q: 1.0 },
+                { freq: 650, gain: -1, q: 1.4 },
+                { freq: 2100, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.3 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 13800, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              marracash: {
+                label: "Marracash (2008)",
+                eq: {
+                  name: "Marra 2008",
+                  notes: "Sound crudo e street rap anni 2000 con produzioni di Don Joe e Deleterio. Enfatizzazione del punch della cassa a 115Hz, corpo vocale aggressivo a 280Hz e attenuazione delle asprezze analogiche a 4500Hz per un ascolto caldo e d'impatto.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 280, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: -1, q: 1.5 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fino_a_qui_tutto_bene: {
+                label: "Fino a qui tutto bene (2010)",
+                eq: {
+                  name: "Fino A Qui 2010",
+                  notes: "Svolta rock/elettronica con arrangiamenti densi. Controllo dei medio-bassi a 320Hz per evitare impastamenti con i synth pesanti, spinta a 55Hz per i sub e brillantezza a 2400Hz per scolpire le rime taglienti.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: -1, q: 1.3 },
+                    { freq: 620, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              king_del_rap: {
+                label: "King del rap (2011)",
+                eq: {
+                  name: "King Del Rap",
+                  notes: "Boom-bap energico, ottoni maestosi e rime serrate. Solidità a 120Hz per i rullanti secchi e le casse d'annata, voce definita a 2000Hz con morbidezza sulle sibilanti a 6500Hz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 1, q: 1.0 },
+                    { freq: 750, gain: -1, q: 1.3 },
+                    { freq: 2000, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.0 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              status: {
+                label: "Status (2015)",
+                eq: {
+                  name: "Status 2015",
+                  notes: "Mix internazionale potente e compresso curato con produzioni elettroniche e trap pionieristiche. Spinta energica sui sub a 42Hz, pulizia a 500Hz per districare i synth e aria cristallina a 15000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.2 },
+                    { freq: 135, gain: 1, q: 1.2 },
+                    { freq: 290, gain: 0.5, q: 1.1 },
+                    { freq: 500, gain: -1.5, q: 1.4 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              santeria: {
+                label: "Santeria (2016)",
+                eq: {
+                  name: "Santeria 2016",
+                  notes: "Capolavoro congiunto Marra/Guè con produzioni eccelse (Shablo, Charlie Charles, Mace). Basso 808 calibrato a 46Hz, bilanciamento del dualismo vocale a 2200Hz e snare tagliente a 3800Hz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 128, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 14200, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              persona: {
+                label: "Persona (2019)",
+                eq: {
+                  name: "Persona 2019",
+                  notes: "Mastering moderno e intimista di Marz & Zef. Dinamica impeccabile: sub caldi a 45Hz, medi trasparenti e aperti con boost a 2500Hz per la drammaticità del cantato/rap, rifinitura setosa a 14500Hz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.0 },
+                    { freq: 120, gain: 1, q: 1.1 },
+                    { freq: 240, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 8800, gain: 1.5, q: 1.0 },
+                    { freq: 14500, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              },
+              noi_loro_gli_altri: {
+                label: "Noi, loro, gli altri (2021)",
+                eq: {
+                  name: "Noi Loro Altri",
+                  notes: "Sound organico ricco di campionamenti colti e 808 profondi. Calore sui bassi a 44Hz, corpo e respiro a 280Hz, articolazione del testo limata a 2200Hz e apertura acustica naturale a 13500Hz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.0 },
+                    { freq: 125, gain: 1, q: 1.1 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          gue: {
+            label: "Guè",
+            eq: {
+              name: "Gue Master",
+              notes: "Suono lussuoso, da club e trap di derivazione USA. Sub-bassi profondissimi a 42Hz, punch kick deciso a 130Hz, voce vellutata e sfrontata esaltata a 2400Hz con finitura ultra-lucida sugli hi-hat a 15000Hz.",
+              bands: [
+                { freq: 42, gain: 3, q: 1.1 },
+                { freq: 130, gain: 1.5, q: 1.2 },
+                { freq: 270, gain: 0.5, q: 1.1 },
+                { freq: 720, gain: -1, q: 1.4 },
+                { freq: 2400, gain: 2.5, q: 1.2 },
+                { freq: 4600, gain: 1, q: 1.3 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 15000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              il_ragazzo_d_oro: {
+                label: "Il ragazzo d'oro (2011)",
+                eq: {
+                  name: "Ragazzo D Oro",
+                  notes: "Debutto solista iconico tra punchline e beat hip hop classici. Spinta su kick a 110Hz, corpo caldo a 260Hz per la voce rauca di Guè e precisione sulle frequenze di taglio rullante a 3500Hz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 260, gain: 1.5, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.2 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              bravo_ragazzo: {
+                label: "Bravo ragazzo (2013)",
+                eq: {
+                  name: "Bravo Ragazzo",
+                  notes: "Mix moderno orientato alle radio e ai club. Pompaggio a 48Hz sui bassi sintetici, medi aperti e controllati a 600Hz per valorizzare i ritornelli melodici e scintillio a 14000Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 9200, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              vero: {
+                label: "Vero (2015)",
+                eq: {
+                  name: "Vero 2015",
+                  notes: "Produzione internazionale con release sotto Def Jam. Bassi 808 enormi a 40Hz, medi scavati a 550Hz per creare lo spazio tipico del mix hip hop americano e voce netta a 2300Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.1 },
+                    { freq: 135, gain: 1, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.1 },
+                    { freq: 550, gain: -1.5, q: 1.4 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4800, gain: 1, q: 1.3 },
+                    { freq: 9500, gain: 2, q: 1.0 },
+                    { freq: 15200, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              santeria: {
+                label: "Santeria (2016)",
+                eq: {
+                  name: "Santeria Gue",
+                  notes: "Versione del profilo focalizzata sulle strofe taglienti e i ritornelli di Guè. Slancio dinamico a 45Hz, enfatizzazione delle frequenze armoniche superiori a 2600Hz e controllo del sibilo a 7000Hz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              gentleman: {
+                label: "Gentleman (2017)",
+                eq: {
+                  name: "Gentleman 2017",
+                  notes: "Hit estive e banger caraibici/trap. Punch solare a 55Hz, groove a 140Hz, boost morbido a 2000Hz e ariosità a 13500Hz per far brillare percussioni e melodie latine.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              sinatra: {
+                label: "Sinatra (2018)",
+                eq: {
+                  name: "Sinatra 2018",
+                  notes: "Trap raffinata e lussuosa. Sottofondo potente a 42Hz, medi vocali ben scolpiti a 2500Hz per fare emergere il flow anche nei passaggi con riverbero denso e charleston brillanti a 9500Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 130, gain: 1, q: 1.2 },
+                    { freq: 260, gain: 0.5, q: 1.1 },
+                    { freq: 580, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 9500, gain: 2, q: 1.0 },
+                    { freq: 14800, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              mr_fini: {
+                label: "Mr. Fini (2020)",
+                eq: {
+                  name: "Mr Fini 2020",
+                  notes: "Classico istantaneo ricco di sfumature hip hop, dancehall e trap. Sub controllato e rotondo a 46Hz, punch del kick a 120Hz e risalto vocale elegante a 2200Hz con estremi acuti definiti.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.0 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              gvesvs: {
+                label: "GVESVS (2021)",
+                eq: {
+                  name: "GVESVS 2021",
+                  notes: "Atmosfere maestose e produzioni cristalline. Enfatizzazione a 44Hz per i sub sinuosi, corpo a 300Hz e picco di articolazione a 2400Hz per le rime serrate, aria pristina a 15000Hz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 1, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 620, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              madreperla: {
+                label: "Madreperla (2023)",
+                eq: {
+                  name: "Madreperla",
+                  notes: "Prodotto interamente da Bassi Maestro con un'estetica newyorkese e boom-bap dorato. Basso caldo e analogico a 52Hz, rullanti con corpo a 150Hz e texture vocale vintage a 2100Hz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          salmo: {
+            label: "Salmo",
+            eq: {
+              name: "Salmo Master",
+              notes: "Attitudine crossover tra rap hardcore, drum&bass ed elementi metal/punk. Cassa tellurica a 45Hz con kick punch incisivo a 135Hz, voce graffiante e carica d'energia a 2600Hz con piatti definiti a 12500Hz.",
+              bands: [
+                { freq: 45, gain: 2.5, q: 1.1 },
+                { freq: 135, gain: 2, q: 1.3 },
+                { freq: 270, gain: 0.5, q: 1.1 },
+                { freq: 680, gain: -1, q: 1.3 },
+                { freq: 2600, gain: 2.5, q: 1.2 },
+                { freq: 4400, gain: 1.5, q: 1.3 },
+                { freq: 8600, gain: 1.5, q: 1.1 },
+                { freq: 12500, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              the_island_chainsaw_massacre: {
+                label: "The Island Chainsaw Massacre (2011)",
+                eq: {
+                  name: "The Island CM",
+                  notes: "Debutto grezzo e tellurico. Enfatizzazione dei riff pesanti e campionamenti horror: spinta a 55Hz, medi bassi compatti a 290Hz e taglio sulle asprezze estreme a 4800Hz per preservare la botta.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 1, q: 1.1 },
+                    { freq: 650, gain: -0.5, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4800, gain: -1, q: 1.4 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              death_usb: {
+                label: "Death USB (2012)",
+                eq: {
+                  name: "Death USB",
+                  notes: "Sperimentazione dubstep ed electro-rap. Subwoofer esaltato a 40Hz per il wobble bass, punch compresso a 140Hz e voce filtrata che guadagna chiarezza a 2500Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.3 },
+                    { freq: 310, gain: -0.5, q: 1.2 },
+                    { freq: 550, gain: -1, q: 1.4 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.0 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              midnite: {
+                label: "Midnite (2013)",
+                eq: {
+                  name: "Midnite 2013",
+                  notes: "Produzione ricca e aggressiva. Cassa potente a 50Hz, controllo del fango a 450Hz e grande apertura vocale a 2400Hz per gestire il flow martellante e le chitarre distorte.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: 0.5, q: 1.1 },
+                    { freq: 450, gain: -1.5, q: 1.4 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              hellvisback: {
+                label: "Hellvisback (2016)",
+                eq: {
+                  name: "Hellvisback",
+                  notes: "Incontro tra hip hop e rock suonato con la batteria di Travis Barker. Esaltazione del transiente del rullante a 160Hz, kick a 52Hz e voce scura e definita a 2300Hz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.1 },
+                    { freq: 160, gain: 2.5, q: 1.3 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 620, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              playlist: {
+                label: "Playlist (2018)",
+                eq: {
+                  name: "Playlist 2018",
+                  notes: "Mix moderno di straordinario impatto radiofonico e club. Bassi 808 precisi a 44Hz, medi bilanciati con calore a 300Hz e voce iper-presente a 2500Hz con aria limpida a 14500Hz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.0 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.1 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              flop: {
+                label: "Flop (2021)",
+                eq: {
+                  name: "Flop 2021",
+                  notes: "Atmosfere cupe, rock elettronico e rap introspettivo. Sub vigorosi a 46Hz, pulizia accurata dei medio-bassi a 500Hz e articolazione vocale drammatica a 2200Hz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 500, gain: -1.5, q: 1.4 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              cvlt: {
+                label: "CVLT (2023)",
+                eq: {
+                  name: "CVLT Salmo",
+                  notes: "Progetto rap-horror con Noyz Narcos e beat di Luciennn e Ford78. Pressione sub-sonica a 42Hz, punch secco a 135Hz e voce penetrante a 2400Hz per un'esperienza cinematografica spaventosa.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          fabri_fibra: {
+            label: "Fabri Fibra",
+            eq: {
+              name: "Fibra Master",
+              notes: "Firma sonora incentrata sulla voce nasale e tagliente di Fibra: articolazione chirurgica a 2400Hz e 4200Hz per non perdere nessuna sillaba, kick punch asciutto a 120Hz e sub 808 controllato a 50Hz.",
+              bands: [
+                { freq: 50, gain: 2, q: 1.1 },
+                { freq: 120, gain: 2, q: 1.2 },
+                { freq: 280, gain: 0.5, q: 1.1 },
+                { freq: 680, gain: -1, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.3 },
+                { freq: 8400, gain: 1, q: 1.1 },
+                { freq: 13500, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              turbe_giovanili: {
+                label: "Turbe Giovanili (2002)",
+                eq: {
+                  name: "Turbe Giovanili",
+                  notes: "Capolavoro underground interamente prodotto da Neffa. Suono morbido, campionamenti jazz e soul caldi: basso rotondo a 60Hz, medio-basso caldo a 280Hz e attenuazione digitale a 4800Hz per preservare il nastro analogico.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.2 },
+                    { freq: 110, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: 2, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 4800, gain: -1, q: 1.4 },
+                    { freq: 7500, gain: 0.5, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              mr_simpatia: {
+                label: "Mr. Simpatia (2004)",
+                eq: {
+                  name: "Mr Simpatia",
+                  notes: "Hardcore rap disperato e abrasivo. Batteria acustica campionata con punch a 115Hz, enfasi sulla voce corrosiva a 2200Hz e controllo delle frequenze medio-alte per attenuare la durezza del mastering low-budget.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 270, gain: 1, q: 1.1 },
+                    { freq: 750, gain: -0.5, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: -0.5, q: 1.4 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12800, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              tradimento: {
+                label: "Tradimento (2006)",
+                eq: {
+                  name: "Tradimento 2006",
+                  notes: "Produzione major di Big Fish e Nesli. Cassa dritta e potente a 125Hz, sub compatti a 50Hz, timbro vocale esaltato a 2500Hz per bucare il mix densissimo delle hit storiche.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2.5, q: 1.2 },
+                    { freq: 290, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              bugiardo: {
+                label: "Bugiardo (2008)",
+                eq: {
+                  name: "Bugiardo 2008",
+                  notes: "Mix aggressivo orientato a sonorità elettroniche e synth robusti. Bassi pulsanti a 48Hz, pulizia a 550Hz e voce cristallina a 2400Hz per rendere il flow incalzante e chiaro.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: -1.5, q: 1.4 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              chi_vuol_essere_fabri_fibra: {
+                label: "Chi vuol essere Fabri Fibra? (2009)",
+                eq: {
+                  name: "Chi Vuol Essere",
+                  notes: "Album crudo e riflessivo. Risalto alla grana naturale della voce a 2100Hz, rullanti asciutti a 180Hz e sub-bassi bilanciati a 52Hz senza sovraccaricare il master.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 1, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              controcultura: {
+                label: "Controcultura (2010)",
+                eq: {
+                  name: "Controcultura",
+                  notes: "Sound pop-rap ed electro ad altissima energia. Boost a 45Hz per le casse da club, medi ben focalizzati a 2300Hz e brillantezza a 14000Hz per le hit come Tranne Te.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              guerra_e_pace: {
+                label: "Guerra e Pace (2013)",
+                eq: {
+                  name: "Guerra E Pace",
+                  notes: "Produzioni cinematografiche con campioni dal cinema italiano (Neos, Medeline). Calore sui medio-bassi a 260Hz per archi e pianoforti, voce profonda a 2000Hz e sub morbidi a 48Hz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: 1.5, q: 1.0 },
+                    { freq: 720, gain: -1, q: 1.3 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              squallor: {
+                label: "Squallor (2015)",
+                eq: {
+                  name: "Squallor 2015",
+                  notes: "Uscita a sorpresa con beat trap oscuri e bassi pesantissimi. Pompaggio del sub a 42Hz, medio scavato a 500Hz per favorire il flow tagliente e controllo sulle sibilanti a 6800Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 130, gain: 1, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.1 },
+                    { freq: 500, gain: -1.5, q: 1.4 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              fenomeno: {
+                label: "Fenomeno (2017)",
+                eq: {
+                  name: "Fenomeno 2017",
+                  notes: "Produzione ultra-lucida con grande dinamica pop-rap. Punch solido a 125Hz, sub rotondi a 46Hz e voce frontale e dettagliata a 2500Hz con aria trasparente a 14000Hz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.0 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              caos: {
+                label: "Caos (2022)",
+                eq: {
+                  name: "Caos 2022",
+                  notes: "Mastering moderno di classe superiore. Basso 808 calibrato a 44Hz, corpo e respiro a 280Hz per una voce matura e profonda, e apertura fine a 14500Hz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.0 },
+                    { freq: 120, gain: 1, q: 1.1 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 620, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          noyz_narcos: {
+            label: "Noyz Narcos",
+            eq: {
+              name: "Noyz Master",
+              notes: "Suono hardcore, viscerale e tombale del TruceKlan. Sub tellurici a 40Hz, impatto secco a 130Hz, timbro vocale abrasivo e roco esaltato nei medio-bassi a 280Hz e presenza ferma a 2200Hz.",
+              bands: [
+                { freq: 40, gain: 3, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 280, gain: 1.5, q: 1.0 },
+                { freq: 650, gain: -1, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.3 },
+                { freq: 8200, gain: 1, q: 1.1 },
+                { freq: 13000, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              non_dormire: {
+                label: "Non dormire (2005)",
+                eq: {
+                  name: "Non Dormire",
+                  notes: "Pietra miliare del rap underground romano. Cassa da campionatore cruda a 110Hz, medio-basso sporco e pesante a 290Hz, con lieve attenuazione a 4800Hz per gestire il master abrasivo.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 290, gain: 2, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4800, gain: -1, q: 1.4 },
+                    { freq: 7800, gain: 0.5, q: 1.1 },
+                    { freq: 12200, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              la_calda_notte: {
+                label: "La calda notte (2006)",
+                eq: {
+                  name: "Calda Notte",
+                  notes: "Sound underground con Chicoria: batterie ruvide, campionamenti psichedelici e voci gutturali. Boost a 120Hz per il groove di strada e presenza viva a 2300Hz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.3 },
+                    { freq: 280, gain: 1.5, q: 1.0 },
+                    { freq: 680, gain: -0.5, q: 1.3 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 0.5, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              verano_zombie: {
+                label: "Verano zombie (2007)",
+                eq: {
+                  name: "Verano Zombie",
+                  notes: "Cult horrorcore romano. Spinta a 46Hz per i bassi oscuri, corpo vocale granitico a 270Hz e rullanti secchi a 140Hz per immergersi nelle atmosfere cimiteriali del Verano.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 1.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              guilty: {
+                label: "Guilty (2010)",
+                eq: {
+                  name: "Guilty 2010",
+                  notes: "Produzione rifinita e aggressiva. Cassa punch a 125Hz, voce metallica e imponente a 2400Hz, attenuazione del fango a 550Hz e chitarre campionate incisive a 3800Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 550, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              monster: {
+                label: "Monster (2013)",
+                eq: {
+                  name: "Monster 2013",
+                  notes: "Bassi tellurici e rullanti martellanti. Sub rinforzato a 42Hz, corpo del rullante a 160Hz e chiarezza vocale decisa a 2300Hz per bilanciare il timbro roco di Noyz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 160, gain: 2, q: 1.3 },
+                    { freq: 290, gain: 0.5, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              localz_only: {
+                label: "Localz Only (2015)",
+                eq: {
+                  name: "Localz Only",
+                  notes: "Interamente prodotto dal leggendario Fritz da Cat. Gusto boom-bap puro e analogico: kick rotondo a 115Hz, calore organico a 260Hz e alti soffici a 12500Hz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 260, gain: 1.5, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.3 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              enemy: {
+                label: "Enemy (2018)",
+                eq: {
+                  name: "Enemy 2018",
+                  notes: "Capolavoro moderno con beat di Night Skinny, Sine e David Ice. Bassi 808 profondissimi a 42Hz, medio vocale scolpito a 2400Hz e charleston aperti a 14000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              virus: {
+                label: "Virus (2022)",
+                eq: {
+                  name: "Virus 2022",
+                  notes: "Suono contemporaneo massiccio e sinistro. Controllo delle risonanze a 500Hz, sub imponenti a 44Hz e brillantezza cristallina a 14500Hz per le collaborazioni stellari.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.0 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 500, gain: -1.5, q: 1.4 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              cvlt: {
+                label: "CVLT (2023)",
+                eq: {
+                  name: "CVLT Noyz",
+                  notes: "Impostazione dedicata al timbro cavernoso di Noyz in CVLT. Basso 808 minaccioso a 40Hz, medi bassi caldi a 270Hz e definizione vocale chirurgica a 2200Hz.",
+                  bands: [
+                    { freq: 40, gain: 3, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          club_dogo: {
+            label: "Club Dogo",
+            eq: {
+              name: "Dogo Master",
+              notes: "La firma della Dogocrazia milanese: produzioni monumentali di Don Joe con kick punch a 125Hz, sub rotondo a 48Hz, bilanciamento delle due voci iconiche (Guè e Jake) a 2400Hz e rullanti squillanti.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.1 },
+                { freq: 125, gain: 2, q: 1.2 },
+                { freq: 280, gain: 0.5, q: 1.1 },
+                { freq: 680, gain: -1, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.2 },
+                { freq: 4400, gain: 1.5, q: 1.3 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              mi_fist: {
+                label: "Mi fist (2003)",
+                eq: {
+                  name: "Mi Fist 2003",
+                  notes: "Classico supremo dell'hip hop italiano. Campionatori campionati a 12 bit, punch cassa a 110Hz, corpo caldo e sporco a 280Hz e attenuazione a 5000Hz per smussare le asprezze del master storico.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 280, gain: 2, q: 1.0 },
+                    { freq: 720, gain: -0.5, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 5000, gain: -1, q: 1.4 },
+                    { freq: 7800, gain: 0.5, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              penna_capitale: {
+                label: "Penna capitale (2006)",
+                eq: {
+                  name: "Penna Capitale",
+                  notes: "Sound più massiccio e orchestrale. Cassa a 120Hz, rullanti con riverbero naturale, enfasi sulle doppie voci a 2300Hz e controllo delle risonanze a 600Hz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 1, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              vile_denaro: {
+                label: "Vile denaro (2007)",
+                eq: {
+                  name: "Vile Denaro",
+                  notes: "Debutto major con la Virgin. Sound lucido, kick rotondo a 125Hz, synth squillanti a 3500Hz e brillantezza ariosa sui piatti a 13500Hz per le hit immortali.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              dogocrazia: {
+                label: "Dogocrazia (2009)",
+                eq: {
+                  name: "Dogocrazia",
+                  notes: "L'apoteosi del rap milanese da classifica. Basso synth a 46Hz, botta di cassa a 130Hz e presenza vocale decisa a 2200Hz per le strofe incendiarie.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              che_bello_essere_noi: {
+                label: "Che bello essere noi (2010)",
+                eq: {
+                  name: "Che Bello Essere",
+                  notes: "Influenze electro-dance ed eurodance su basi rap. Cassa potente a 52Hz, medi aperti a 2500Hz e apertura sulle alte frequenze a 14500Hz per ballare in cuffia.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 0, q: 1.1 },
+                    { freq: 620, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              noi_siamo_il_club: {
+                label: "Noi siamo il club (2012)",
+                eq: {
+                  name: "Noi Siamo Club",
+                  notes: "Hit radiofoniche ed electro-rap spinto. Pompaggio del sub a 44Hz, medi puliti a 550Hz e voce intonata brillante a 2400Hz per valorizzare i ritornelli pop.",
+                  bands: [
+                    { freq: 44, gain: 3, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 550, gain: -1.5, q: 1.4 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              non_siamo_piu_quelli_di_mi_fist: {
+                label: "Non siamo più quelli di Mi fist (2014)",
+                eq: {
+                  name: "Non Siamo Piu",
+                  notes: "Produzione matura tra EDM, pop e hip hop. Calore a 125Hz, sub solido a 46Hz e voce rotonda a 2200Hz con rifinitura morbida sugli acuti a 13500Hz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              club_dogo: {
+                label: "Club Dogo (2024)",
+                eq: {
+                  name: "Club Dogo 2024",
+                  notes: "Il grande ritorno trionfale: mix moderno analogico-digitale curato da Don Joe. Sub a 42Hz devastante, kick chirurgico a 125Hz, flow tagliente a 2400Hz e finitura aerea a 14800Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.0 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14800, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          gemitaiz: {
+            label: "Gemitaiz",
+            eq: {
+              name: "Gemitaiz Master",
+              notes: "Flusso rapido chopper e melodie trap con autotune. Sub 808 poderoso a 42Hz, controllo del calore a 300Hz, risalto dell'articolazione sillabica a 2500Hz e aria brillante a 14500Hz per le spazialità dei riverberi di Mixer T.",
+              bands: [
+                { freq: 42, gain: 3, q: 1.1 },
+                { freq: 130, gain: 1.5, q: 1.2 },
+                { freq: 270, gain: 0, q: 1.1 },
+                { freq: 650, gain: -1, q: 1.4 },
+                { freq: 2500, gain: 2.5, q: 1.2 },
+                { freq: 4500, gain: 1, q: 1.3 },
+                { freq: 9200, gain: 2, q: 1.1 },
+                { freq: 14500, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              l_unico_compromesso: {
+                label: "L'unico compromesso (2013)",
+                eq: {
+                  name: "Unico Comprom",
+                  notes: "Debutto ufficiale con sonorità boom-bap energiche e synth trap primordiali. Cassa rotonda a 115Hz, corpo vocale presente a 2300Hz e controllo del sibilo a 7500Hz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              nonostante_tutto: {
+                label: "Nonostante tutto (2016)",
+                eq: {
+                  name: "Nonostante Tutto",
+                  notes: "Mix potente ed emotivo con beat di Frenetik&Orange e Mixer T. Basso 808 esaltato a 44Hz, medi bilanciati a 2400Hz e rullanti con grande snap a 3800Hz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              davide: {
+                label: "Davide (2018)",
+                eq: {
+                  name: "Davide 2018",
+                  notes: "Capolavoro pop-rap e trap introspettivo. Sub 808 profondo a 40Hz, medi vocali limpidi a 2500Hz per le melodie intime e alti setosi a 14500Hz.",
+                  bands: [
+                    { freq: 40, gain: 3, q: 1.0 },
+                    { freq: 125, gain: 1, q: 1.2 },
+                    { freq: 260, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              },
+              qvc8: {
+                label: "QVC8 (2018)",
+                eq: {
+                  name: "QVC8 2018",
+                  notes: "Atmosfera mixtape per eccellenza: campionamenti ricercati e flow a raffica. Kick d'impatto a 120Hz, voce frontale e asciutta a 2200Hz con alti dettagliati.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              eclissi: {
+                label: "Eclissi (2022)",
+                eq: {
+                  name: "Eclissi 2022",
+                  notes: "Sound moderno e notturno. Spinta sui sub a 42Hz, pulizia a 500Hz per far respirare i sintetizzatori e brillantezza a 15000Hz per gli hi-hat a terzine.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 130, gain: 1, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 500, gain: -1.5, q: 1.4 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4600, gain: 1, q: 1.3 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          madman: {
+            label: "MadMan",
+            eq: {
+              name: "MadMan Master",
+              notes: "Flusso tecnico ad altissima velocità e metriche estreme. Precisione millimetrica dei transienti vocali a 2600Hz e 4500Hz, sub veloci a 45Hz e kick asciutto a 125Hz che non copre mai il rap a mitraglia.",
+              bands: [
+                { freq: 45, gain: 2.5, q: 1.1 },
+                { freq: 125, gain: 1.5, q: 1.2 },
+                { freq: 260, gain: 0, q: 1.1 },
+                { freq: 650, gain: -1, q: 1.4 },
+                { freq: 2600, gain: 3, q: 1.2 },
+                { freq: 4500, gain: 1.5, q: 1.3 },
+                { freq: 9000, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              doppelganger: {
+                label: "Doppelganger (2015)",
+                eq: {
+                  name: "Doppelganger",
+                  notes: "Rime serrate e produzioni trap innovative (PK, Ombra, Mixer T). Sub scattante a 44Hz, medi scolpiti per una pronuncia impeccabile a 2500Hz e rullanti netti a 3800Hz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 620, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              back_home: {
+                label: "Back Home (2018)",
+                eq: {
+                  name: "Back Home 2018",
+                  notes: "Sound futuristico con bassi 808 massicci e batterie elettroniche veloci. Spinta a 42Hz per il sub, presenza vocale dominante a 2700Hz e alti aperti a 14500Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 125, gain: 1, q: 1.2 },
+                    { freq: 260, gain: 0, q: 1.1 },
+                    { freq: 580, gain: -1.5, q: 1.4 },
+                    { freq: 2700, gain: 2.5, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              mm4: {
+                label: "MM4 (2021)",
+                eq: {
+                  name: "MM4 2021",
+                  notes: "Quarto capitolo del cult MM: rap crudo, tecnico e senza compromessi. Kick potente a 120Hz, controllo del medio a 680Hz e voce cristallina a 2400Hz che taglia ogni beat.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          nitro: {
+            label: "Nitro",
+            eq: {
+              name: "Nitro Master",
+              notes: "Timbrica graffiata, aggressività viscerale e influenze grunge/nu-metal della Machete crew. Corpo vocale roco a 280Hz, spinta di chiarezza a 2300Hz e botta ritmica tra 50Hz e 135Hz.",
+              bands: [
+                { freq: 50, gain: 2.5, q: 1.1 },
+                { freq: 135, gain: 2, q: 1.2 },
+                { freq: 280, gain: 1, q: 1.0 },
+                { freq: 650, gain: -1, q: 1.3 },
+                { freq: 2300, gain: 2.5, q: 1.2 },
+                { freq: 4400, gain: 1.5, q: 1.3 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              danger: {
+                label: "Danger (2013)",
+                eq: {
+                  name: "Danger 2013",
+                  notes: "Esordio infuocato con produzioni Machete. Enfatizzazione del punch a 115Hz, voce energica e graffiante a 2200Hz con riduzione delle frequenze metalliche a 4800Hz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 280, gain: 1.5, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4800, gain: -1, q: 1.4 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              suicidol: {
+                label: "Suicidol (2015)",
+                eq: {
+                  name: "Suicidol 2015",
+                  notes: "Manifesto cupo e disperato. Cassa profonda a 48Hz, corpo sui medi bassi a 270Hz per il growl vocale e risalto del testo tagliente a 2400Hz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              no_comment: {
+                label: "No Comment (2018)",
+                eq: {
+                  name: "No Comment",
+                  notes: "Suono trap moderno e distorsioni controllate. Sub 808 tellurico a 42Hz, pulizia a 550Hz e voce in primissimo piano a 2500Hz per le hit come Rotterdam.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 130, gain: 1, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: -1.5, q: 1.4 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              garbage: {
+                label: "GarbAge (2020)",
+                eq: {
+                  name: "GarbAge 2020",
+                  notes: "Incursioni rock, punk e synth-wave. Punch potente a 135Hz, sub compatto a 46Hz, voce nitida a 2300Hz e apertura cristallina a 14500Hz per chitarre ed elettroniche.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              outsider: {
+                label: "Outsider (2023)",
+                eq: {
+                  name: "Outsider 2023",
+                  notes: "Ritorno all'essenza rap con batterie suonate e bassi potenti. Solidità a 50Hz, transiente rullante a 160Hz e chiarezza vocale perfetta a 2400Hz per un ascolto energico.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.1 },
+                    { freq: 160, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          massimo_pericolo: {
+            label: "Massimo Pericolo",
+            eq: {
+              name: "MP Master",
+              notes: "Realismo crudo e provinciale con produzioni di Crookers e Nic Sarno. Sub 808 spietati a 42Hz, cassa secca a 120Hz, voce disarmante e intimista esaltata a 2200Hz con alti puliti e naturali a 13500Hz.",
+              bands: [
+                { freq: 42, gain: 3, q: 1.1 },
+                { freq: 120, gain: 1.5, q: 1.2 },
+                { freq: 280, gain: 1, q: 1.0 },
+                { freq: 650, gain: -1, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.3 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              scialla_semper: {
+                label: "Scialla Semper (2019)",
+                eq: {
+                  name: "Scialla Semper",
+                  notes: "Esordio folgorante (7 Miliardi, Sabbie D'Oro). 808 distorti e sismici a 40Hz, medi scavati a 500Hz per dare risalto alla voce sofferente e sincera a 2300Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 500, gain: -1.5, q: 1.4 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13800, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              solo_tutto: {
+                label: "Solo Tutto (2021)",
+                eq: {
+                  name: "Solo Tutto",
+                  notes: "Evoluzione melodica e produzioni più ampie. Calore vocale a 280Hz, sub rotondo e preciso a 45Hz, e risalto alle chitarre acustiche e ritornelli a 2400Hz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.0 },
+                    { freq: 120, gain: 1, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              le_cose_cambiano: {
+                label: "Le cose cambiano (2023)",
+                eq: {
+                  name: "Cose Cambiano",
+                  notes: "Maturità artistica e sound organico. Punch a 130Hz, sub controllato a 46Hz, voce nitida e colloquiale a 2100Hz con apertura trasparente a 14500Hz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.0 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 290, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          ernia: {
+            label: "Ernia",
+            eq: {
+              name: "Ernia Master",
+              notes: "Stile vocale profondo, vellutato e colto con produzioni raffinate di Marz e Shablo. Calore sui 260Hz per il baritono naturale, sub avvolgente a 45Hz e precisione sillabica a 2200Hz.",
+              bands: [
+                { freq: 45, gain: 2.5, q: 1.0 },
+                { freq: 125, gain: 1.5, q: 1.2 },
+                { freq: 260, gain: 1, q: 1.0 },
+                { freq: 680, gain: -1, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.3 },
+                { freq: 8600, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              come_uccidere_un_usignolo: {
+                label: "Come uccidere un usignolo (2017)",
+                eq: {
+                  name: "Uccidere Usign",
+                  notes: "Rinascita artistica: sonorità trap scure e lirismo letterario. Sub 808 a 42Hz, corpo del flow a 280Hz e chiarezza nei passaggi più veloci a 2400Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              album_68: {
+                label: "68 (2018)",
+                eq: {
+                  name: "68 2018",
+                  notes: "Classico contemporaneo: beat eleganti con fiati, tastiere e bassi caldi. Punch a 120Hz, voce centrata e suadente a 2100Hz con estremi acuti setosi a 14000Hz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: 1.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.3 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              gemelli: {
+                label: "Gemelli (2020)",
+                eq: {
+                  name: "Gemelli 2020",
+                  notes: "Successo commerciale esplosivo (Superclassico). Bassi 808 morbidi a 44Hz, medi aperti per esaltare il cantato a 2300Hz e charleston brillanti a 9200Hz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.0 },
+                    { freq: 125, gain: 1, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              io_non_ho_paura: {
+                label: "Io non ho paura (2022)",
+                eq: {
+                  name: "Non Ho Paura",
+                  notes: "Album maturo e cinematico. Sub rotondi a 46Hz, pulizia a 520Hz per dare respiro alle orchestrazioni e voce in primo piano con straordinaria nitidezza a 2200Hz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.0 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 520, gain: -1.5, q: 1.4 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          rkomi: {
+            label: "Rkomi",
+            eq: {
+              name: "Rkomi Master",
+              notes: "Dalle origini trap di Calvairate all'ibridazione rock-cantautorale: solidità della sezione ritmica a 125Hz, corpo vocale caldo a 280Hz, boost di presenza a 2400Hz e ariosità a 13800Hz.",
+              bands: [
+                { freq: 48, gain: 2, q: 1.1 },
+                { freq: 125, gain: 2, q: 1.2 },
+                { freq: 280, gain: 1, q: 1.0 },
+                { freq: 680, gain: -1, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.3 },
+                { freq: 8800, gain: 1.5, q: 1.1 },
+                { freq: 13800, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              io_in_terra: {
+                label: "Io in terra (2017)",
+                eq: {
+                  name: "Io In Terra",
+                  notes: "Sound innovativo curato da The Night Skinny. Bassi profondi a 44Hz, chitarre e campioni caldi a 270Hz, con articolazione vocale scolpita a 2300Hz per le rime introspettive.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              dove_gli_occhi_non_arrivano: {
+                label: "Dove gli occhi non arrivano (2019)",
+                eq: {
+                  name: "Dove Gli Occhi",
+                  notes: "Produzione ricca diretta da Charlie Charles con musicisti suonati. Basso organico a 52Hz, morbidezza sui medi a 700Hz e voce radiosa a 2200Hz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 290, gain: 1, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              taxi_driver: {
+                label: "Taxi Driver (2021)",
+                eq: {
+                  name: "Taxi Driver",
+                  notes: "Il disco dei record: commistione pop-rock e rap. Punch della batteria acustica a 140Hz, chitarre elettriche corpose a 300Hz e voce esplosiva e graffiante a 2500Hz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 2.5, q: 1.2 },
+                    { freq: 300, gain: 1, q: 1.0 },
+                    { freq: 620, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          bresh: {
+            label: "Bresh",
+            eq: {
+              name: "Bresh Master",
+              notes: "Lirismo ligure, melodie solari e produzioni curate da Shune. Sub morbido a 46Hz, calore della chitarra acustica a 260Hz, voce calda e aperta a 2300Hz con ariosità naturale a 14000Hz.",
+              bands: [
+                { freq: 46, gain: 2.5, q: 1.0 },
+                { freq: 125, gain: 1.5, q: 1.2 },
+                { freq: 260, gain: 1, q: 1.0 },
+                { freq: 680, gain: -1, q: 1.3 },
+                { freq: 2300, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.3 },
+                { freq: 8800, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              che_io_mi_aiuti: {
+                label: "Che io mi aiuti (2020)",
+                eq: {
+                  name: "Che Io Mi Aiuti",
+                  notes: "Sound identitario tra rap e cantautorato di Genova. Cassa rotonda a 120Hz, corpo caldo a 280Hz per il racconto intimo e voce ben focalizzata a 2200Hz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 1, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              oro_blu: {
+                label: "Oro Blu (2022)",
+                eq: {
+                  name: "Oro Blu 2022",
+                  notes: "Produzione impeccabile (Il Fabbricante di Ricordi, Angelina Jolie). Sub 808 avvolgente a 44Hz, pulizia a 550Hz e voce cristallina a 2400Hz che brilla come il mare.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.0 },
+                    { freq: 125, gain: 1, q: 1.2 },
+                    { freq: 260, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: -1.5, q: 1.4 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          kid_yugi: {
+            label: "Kid Yugi",
+            eq: {
+              name: "Kid Yugi Master",
+              notes: "Rap cupo, dotto e viscerale dalla Puglia. Subwoofer tellurico a 40Hz, rullanti pesanti a 130Hz, voce baritonale carismatica a 250Hz ed enfasi sillabica precisa a 2200Hz.",
+              bands: [
+                { freq: 40, gain: 3, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 250, gain: 1, q: 1.0 },
+                { freq: 650, gain: -1, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.3 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 13800, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              the_globe: {
+                label: "The Globe (2022)",
+                eq: {
+                  name: "The Globe",
+                  notes: "Esordio cult con citazioni colte e beat oscuri (Junior K, Ksub). Bassi profondi a 42Hz, corpo vocale netto a 270Hz e definizione ferma a 2300Hz per il flow incalzante.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 1, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              i_nomi_del_diavolo: {
+                label: "I Nomi del Diavolo (2024)",
+                eq: {
+                  name: "Nomi Del Diavolo",
+                  notes: "Capolavoro concettuale con produzioni sontuose e collaborazioni epiche. Sub 808 monolitico a 38Hz, pulizia a 500Hz e voce maestosa a 2400Hz che domina il mix.",
+                  bands: [
+                    { freq: 38, gain: 3.5, q: 1.0 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: 0.5, q: 1.0 },
+                    { freq: 500, gain: -1.5, q: 1.4 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14800, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          coez: {
+            label: "Coez",
+            eq: {
+              name: "Coez Master",
+              notes: "Dal rap romano con i Brokenspeakers alla svolta pop-indie con Niccolò Contessa: calore vocale intimista a 260Hz, punch morbido a 120Hz, presenza emotiva a 2200Hz e alti vellutati a 13500Hz.",
+              bands: [
+                { freq: 50, gain: 2, q: 1.1 },
+                { freq: 120, gain: 1.5, q: 1.2 },
+                { freq: 260, gain: 1, q: 1.0 },
+                { freq: 680, gain: -1, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.3 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              figlio_di_nessuno: {
+                label: "Figlio di nessuno (2009)",
+                eq: {
+                  name: "Figlio Nessuno",
+                  notes: "Debutto rap puro e sincero. Batterie boom-bap d'annata a 110Hz, corpo vocale a 280Hz e attenuazione a 4800Hz per bilanciare il mix underground.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 280, gain: 1.5, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4800, gain: -1, q: 1.4 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              non_erano_fiori: {
+                label: "Non erano fiori (2013)",
+                eq: {
+                  name: "Non Erano Fiori",
+                  notes: "Prodotto con Riccardo Sinigallia. Atmosfere cantautorali calde e chitarre acustiche: medio-basso a 270Hz, cassa delicata a 125Hz e voce dolce e presente a 2100Hz.",
+                  bands: [
+                    { freq: 52, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 1.5, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.3 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.2 },
+                    { freq: 8200, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              niente_che_non_va: {
+                label: "Niente che non va (2015)",
+                eq: {
+                  name: "Niente Che Non",
+                  notes: "Rafforzamento dell'identità pop-rap: groove ritmico a 130Hz, sub controllato a 50Hz e voce limpida a 2300Hz per cantare ogni testo a squarciagola.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 620, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.3 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              faccio_un_casino: {
+                label: "Faccio un casino (2017)",
+                eq: {
+                  name: "Faccio Un Casino",
+                  notes: "L'esplosione epocale dell'indie-rap (Sine, Contessa). Cassa calda e sciolta a 120Hz, sub rotondo a 48Hz, voce vicinissima all'ascoltatore a 2400Hz e acuti setosi a 14000Hz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.0 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: 1, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              e_sempre_bello: {
+                label: "È sempre bello (2019)",
+                eq: {
+                  name: "E Sempre Bello",
+                  notes: "Hit solari e produzioni pop eleganti. Bassi fluidi a 46Hz, tastiere e synth avvolgenti con pulizia a 580Hz e voce radiosa a 2200Hz.",
+                  bands: [
+                    { freq: 46, gain: 2, q: 1.0 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 580, gain: -1, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              volare: {
+                label: "Volare (2021)",
+                eq: {
+                  name: "Volare 2021",
+                  notes: "Sound fresco e dinamico. Punch moderno a 130Hz, sub presente a 45Hz e voce ultra-definita a 2400Hz con rifinitura ad altissima fedeltà a 15000Hz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.0 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.3 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      italian_trap: {
+        label: "Italian Trap & New Urban",
+        eq: {
+          name: "Ita Trap Master",
+          notes: "Sub-bass 808 estremo, hi-hats taglienti e presenza armonica autotune",
+          bands: [
+            { freq: 45, gain: 4, q: 1.4 },
+            { freq: 120, gain: 1, q: 1.1 },
+            { freq: 260, gain: -1, q: 1.2 },
+            { freq: 750, gain: 1, q: 1.1 },
+            { freq: 2200, gain: 2, q: 1.3 },
+            { freq: 4500, gain: 2, q: 1.3 },
+            { freq: 8500, gain: 3, q: 1.2 },
+            { freq: 15000, gain: 2, q: 1.0 }
+          ]
+        },
+        artists: {
+          sfera_ebbasta: {
+            label: "Sfera Ebbasta",
+            eq: {
+              name: "Sfera Signature",
+              notes: "Firma acustica trap italiana con produzioni Charlie Charles: enfasi profonda sulle sub-frequenze 808 a 42Hz per massima pressione fisica senza impastare, punch compatto del kick a 125Hz, apertura d'aria a 14000Hz per la brillantezza cristallina dei rullanti e sizzle degli hi-hats con autotune levigato a 2600Hz.",
+              bands: [
+                { freq: 42, gain: 3.5, q: 1.2 },
+                { freq: 125, gain: 1.5, q: 1.4 },
+                { freq: 280, gain: -1, q: 1.1 },
+                { freq: 700, gain: -1.5, q: 1.3 },
+                { freq: 2600, gain: 2, q: 1.2 },
+                { freq: 4800, gain: 1.5, q: 1.5 },
+                { freq: 9000, gain: 2.5, q: 1.1 },
+                { freq: 14000, gain: 3, q: 0.9 }
+              ]
+            },
+            albums: {
+              sfera_xdvr: {
+                label: "XDVR (2015)",
+                eq: {
+                  name: "XDVR 2015",
+                  notes: "Caposaldo trap di strada: sub-basso grezzo e distorto a 45Hz, kick secco a 130Hz per tagliare il mix, controllo del low-mid a 650Hz per togliere risonanze da cantina, focus vocale asciutto e tagliente a 2400Hz e snare metallici a 8500Hz.",
+                  bands: [
+                    { freq: 45, gain: 4, q: 1.3 },
+                    { freq: 130, gain: 1, q: 1.2 },
+                    { freq: 290, gain: -1.5, q: 1.0 },
+                    { freq: 650, gain: -2, q: 1.4 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 13500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              sfera_ebbasta_alb: {
+                label: "Sfera Ebbasta (2016)",
+                eq: {
+                  name: "Sfera 2016",
+                  notes: "Evoluzione melodica major: calibrazione rotonda a 40Hz per 808 melodici, punch a 115Hz, pulizia a 500Hz per dare respiro al synth brass, armoniche autotune setose a 2800Hz e charleston aperti a 15000Hz.",
+                  bands: [
+                    { freq: 40, gain: 3, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.3 },
+                    { freq: 260, gain: -0.5, q: 1.0 },
+                    { freq: 500, gain: -1.5, q: 1.2 },
+                    { freq: 2800, gain: 2, q: 1.4 },
+                    { freq: 4600, gain: 1.5, q: 1.3 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              sfera_rockstar: {
+                label: "Rockstar (2018)",
+                eq: {
+                  name: "Rockstar 2018",
+                  notes: "Mastering internazionale lucido e patinato: sub-basso a 38Hz ad altissima definizione dinamica, kick potente a 120Hz, corpo centrale vocale presente a 2200Hz, lucentezza pop-trap a 5200Hz e spazialità ultra-wide a 16000Hz.",
+                  bands: [
+                    { freq: 38, gain: 3.5, q: 1.0 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -0.5, q: 0.9 },
+                    { freq: 720, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 5200, gain: 2, q: 1.4 },
+                    { freq: 10000, gain: 2.5, q: 1.0 },
+                    { freq: 16000, gain: 3.5, q: 0.8 }
+                  ]
+                }
+              },
+              sfera_famoso: {
+                label: "Famoso (2020)",
+                eq: {
+                  name: "Famoso 2020",
+                  notes: "Produzione US luxury trap: sub rotondo e controllato a 44Hz, attacco percussivo a 140Hz, medi caldi a 800Hz per le collaborazioni internazionali (Future, J Balvin, Offset), presenza vocale cristallina a 3200Hz e top air a 14500Hz.",
+                  bands: [
+                    { freq: 44, gain: 3, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.3 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 800, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 2, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.9 }
+                  ]
+                }
+              },
+              sfera_x2vr: {
+                label: "X2VR (2023)",
+                eq: {
+                  name: "X2VR 2023",
+                  notes: "Ritorno alle origini oscure con sound moderno: sub massiccio a 40Hz, kick slap a 135Hz, svuotamento controllato a 600Hz per enfatizzare i campionamenti vocali, morso a 2700Hz sulla voce aggressiva e hi-hat veloci a 11000Hz.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.4 },
+                    { freq: 310, gain: -1, q: 1.1 },
+                    { freq: 600, gain: -2, q: 1.3 },
+                    { freq: 2700, gain: 2, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 11000, gain: 2.5, q: 1.1 },
+                    { freq: 15500, gain: 3, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          lazza: {
+            label: "Lazza",
+            eq: {
+              name: "Lazza Signature",
+              notes: "Firma ibrida classico-trap milanese: esaltazione dei transienti del pianoforte a coda e calore del registro medio a 2100Hz, sub-basso scattante a 44Hz sincronizzato con metriche serrate, punch a 110Hz e ariosa trasparenza a 13500Hz.",
+              bands: [
+                { freq: 44, gain: 3, q: 1.2 },
+                { freq: 110, gain: 2, q: 1.3 },
+                { freq: 320, gain: 0.5, q: 1.1 },
+                { freq: 750, gain: -1, q: 1.2 },
+                { freq: 2100, gain: 2.5, q: 1.3 },
+                { freq: 4200, gain: 1.5, q: 1.4 },
+                { freq: 8600, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 2.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              lazza_zzala: {
+                label: "Zzala (2017)",
+                eq: {
+                  name: "Zzala 2017",
+                  notes: "Debutto da virtuoso: pianoforte acustico limpido a 350Hz, sub rapido a 46Hz, pulizia a 800Hz per staccare il flow serrato, boost a 2500Hz per intelligibilità sillabica e rullanti secchi a 7500Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.3 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 350, gain: 1, q: 1.1 },
+                    { freq: 800, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.4 },
+                    { freq: 7500, gain: 2, q: 1.2 },
+                    { freq: 13000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              lazza_re_mida: {
+                label: "Re Mida (2019)",
+                eq: {
+                  name: "Re Mida 2019",
+                  notes: "Arrangiamenti orchestrali trap e tastiere brillanti: estensione sub a 42Hz, corpo al pianoforte a 250Hz, taglio anti-rimbombi a 680Hz, armoniche vocali melodiche a 2300Hz e rifinitura brillante a 14000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.2 },
+                    { freq: 115, gain: 1.5, q: 1.3 },
+                    { freq: 250, gain: 1, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              lazza_sirio: {
+                label: "Sirio (2022)",
+                eq: {
+                  name: "Sirio 2022",
+                  notes: "Record di vendite e impatto emotivo: sub profondo a 40Hz, kick corposo a 105Hz, equilibrio vocale caldo a 1900Hz con Cenere, trasparenza dinamica sui cori a 5000Hz e ariosità aperta a 15000Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.1 },
+                    { freq: 105, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 1900, gain: 2.5, q: 1.4 },
+                    { freq: 5000, gain: 2, q: 1.3 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.9 }
+                  ]
+                }
+              },
+              lazza_locura: {
+                label: "Locura (2024)",
+                eq: {
+                  name: "Locura 2024",
+                  notes: "Sound cinematico orchestrale e 808 viscerali: sub a 38Hz potente e pulito, punch a 130Hz, corpo d'archi a 380Hz, definizione del cantato lirico a 2800Hz e tracking degli hi-hats complessi a 12500Hz.",
+                  bands: [
+                    { freq: 38, gain: 4, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.3 },
+                    { freq: 380, gain: 0.5, q: 1.0 },
+                    { freq: 750, gain: -1.5, q: 1.3 },
+                    { freq: 2800, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 12500, gain: 3, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          geolier: {
+            label: "Geolier",
+            eq: {
+              name: "Geolier Vesuvio",
+              notes: "Firma urban partenopea: bassi 808 profondi e sinuosi a 45Hz, corpo melodico caldo per le metriche in dialetto a 1800Hz, chitarre acustiche e campioni mediterranei aperti a 3800Hz e limpidezza aerea a 13000Hz.",
+              bands: [
+                { freq: 45, gain: 3.5, q: 1.1 },
+                { freq: 120, gain: 2, q: 1.2 },
+                { freq: 310, gain: 0.5, q: 1.0 },
+                { freq: 680, gain: -1, q: 1.3 },
+                { freq: 1800, gain: 2, q: 1.3 },
+                { freq: 3800, gain: 1.5, q: 1.4 },
+                { freq: 8200, gain: 2, q: 1.1 },
+                { freq: 13000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              geolier_emanuele: {
+                label: "Emanuele (2019)",
+                eq: {
+                  name: "Emanuele 2019",
+                  notes: "Esordio crudo e sincero nei vicoli di Secondigliano: sub pesante a 48Hz, kick deciso a 135Hz, riduzione fango a 600Hz per valorizzare il rap serrato, presenza vocale a 2400Hz e percussioni trap a 9000Hz.",
+                  bands: [
+                    { freq: 48, gain: 3.5, q: 1.3 },
+                    { freq: 135, gain: 1.5, q: 1.3 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 600, gain: -2, q: 1.4 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.2 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              geolier_coraggio_bambini: {
+                label: "Il coraggio dei bambini (2023)",
+                eq: {
+                  name: "Coraggio 2023",
+                  notes: "Capolavoro urban melodico italiano: sub rotondo e avvolgente a 42Hz, calore sulle melodie a 220Hz, pulizia a 720Hz, voce piena e carica d'emozione a 2100Hz e brillantezza aerea su archi e synth a 14000Hz.",
+                  bands: [
+                    { freq: 42, gain: 4, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.3 },
+                    { freq: 220, gain: 1, q: 1.1 },
+                    { freq: 720, gain: -1.5, q: 1.3 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 3, q: 0.9 }
+                  ]
+                }
+              },
+              geolier_dio_lo_sa: {
+                label: "Dio lo sa (2024)",
+                eq: {
+                  name: "Dio Lo Sa 2024",
+                  notes: "Sound maturo post-Sanremo con influenze global trap e afrobeats: sub a 39Hz vigoroso, punch a 125Hz, apertura ai synth caldi a 1600Hz, chiarezza vocale inalterata a 3000Hz e rifinitura superiore setosa a 15000Hz.",
+                  bands: [
+                    { freq: 39, gain: 3.5, q: 1.0 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 330, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 1600, gain: 2, q: 1.3 },
+                    { freq: 3000, gain: 2, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          tedua: {
+            label: "Tedua",
+            eq: {
+              name: "Tedua Drillig",
+              notes: "Pioniere della drill ligure e del conscious rap: bassi scorrevoli e dinamici a 48Hz senza fango, presenza d'attacco a 2200Hz per il flow sincopato e fuori metrica, pulizia a 550Hz e texture ambientali a 13000Hz.",
+              bands: [
+                { freq: 48, gain: 3, q: 1.2 },
+                { freq: 130, gain: 1.5, q: 1.3 },
+                { freq: 290, gain: -0.5, q: 1.0 },
+                { freq: 550, gain: -1.5, q: 1.3 },
+                { freq: 2200, gain: 2.5, q: 1.3 },
+                { freq: 4600, gain: 1.5, q: 1.4 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 13000, gain: 2.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              tedua_orange_county: {
+                label: "Orange County California (2017)",
+                eq: {
+                  name: "Orange Co 2017",
+                  notes: "Il manifesto Drilliguria di Chris Nolan: 808 taglienti a 50Hz, kick marcato a 140Hz, medi controllati a 650Hz per la voce graffiata e rullanti rapidi a 8000Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.3 },
+                    { freq: 310, gain: -1, q: 1.1 },
+                    { freq: 650, gain: -2, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8000, gain: 2, q: 1.2 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              tedua_mowgli: {
+                label: "Mowgli - Il disco della giungla (2018)",
+                eq: {
+                  name: "Mowgli 2018",
+                  notes: "Sound tribale e urban selvaggio: percussioni incisive a 120Hz, sub controllato a 46Hz, focus sui campioni naturalistici ed etnici a 850Hz, flow mordente a 2600Hz e ariosità a 12500Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 850, gain: 1, q: 1.2 },
+                    { freq: 2600, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 12500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              tedua_vita_vera: {
+                label: "Vita Vera Mixtape (2020)",
+                eq: {
+                  name: "Vita Vera 2020",
+                  notes: "Mastering rap street contemporaneo: sub compatto a 43Hz, pacca della cassa a 115Hz, pulizia frequenze risonanti a 500Hz, voce centrata e limpida a 2100Hz e charleston brillanti a 14000Hz.",
+                  bands: [
+                    { freq: 43, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 500, gain: -1.5, q: 1.3 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 3, q: 0.9 }
+                  ]
+                }
+              },
+              tedua_divina_commedia: {
+                label: "La Divina Commedia (2023)",
+                eq: {
+                  name: "Commedia 2023",
+                  notes: "Produzione kolossal con arrangiamenti cinematici e cori epici: sub-bassi potenti a 40Hz, calore orchestrale a 300Hz, medi rifiniti a 1800Hz per il teatro dantesco, presenza vocale a 3000Hz e respiro ad alta quota a 15500Hz.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.1 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 1, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.3 },
+                    { freq: 3000, gain: 2, q: 1.4 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15500, gain: 3.5, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          ghali: {
+            label: "Ghali",
+            eq: {
+              name: "Ghali AfroTrap",
+              notes: "Fusione tra melodie pop nordafricane, trap e ritmi danzanti: sub morbido a 45Hz, cassa elastica a 120Hz, calore sulle percussioni a 350Hz, timbro vocale chiaro e nasale valorizzato a 2500Hz ed estensione aerea a 14000Hz.",
+              bands: [
+                { freq: 45, gain: 3, q: 1.2 },
+                { freq: 120, gain: 2, q: 1.3 },
+                { freq: 350, gain: 0.5, q: 1.1 },
+                { freq: 750, gain: -1, q: 1.2 },
+                { freq: 2500, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 1.5, q: 1.4 },
+                { freq: 8800, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              ghali_album: {
+                label: "Album (2017)",
+                eq: {
+                  name: "Album 2017",
+                  notes: "Classico generazionale (Cara Italia, Habibi): sub scattante a 48Hz, punch kick a 130Hz, pulizia delle risonanze a 600Hz, voce centrale in primo piano a 2400Hz e synth giocosi a 9000Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.3 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              ghali_dna: {
+                label: "DNA (2020)",
+                eq: {
+                  name: "DNA 2020",
+                  notes: "Contaminazioni elettroniche e pop: sub a 42Hz, kick percussivo a 115Hz, focus vocale caldo su Boogieman e Good Times a 2000Hz, snare compatti a 4200Hz e brillantezza a 14500Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.3 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.9 }
+                  ]
+                }
+              },
+              ghali_sensazione_ultra: {
+                label: "Sensazione Ultra (2022)",
+                eq: {
+                  name: "Ultra 2022",
+                  notes: "Sound sperimentale e poliritmico: sub secco a 46Hz, percussioni afrobeats a 145Hz, pulizia a 800Hz, voce trattata e vocoder a 2800Hz e scintillio superiore a 15000Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 145, gain: 1.5, q: 1.3 },
+                    { freq: 320, gain: 0.5, q: 1.1 },
+                    { freq: 800, gain: -1, q: 1.2 },
+                    { freq: 2800, gain: 2, q: 1.3 },
+                    { freq: 5000, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              ghali_pizza_kebab_vol_1: {
+                label: "Pizza Kebab Vol. 1 (2023)",
+                eq: {
+                  name: "Pizza Kebab 2023",
+                  notes: "Ritorno all'attitudine trap pura: sub tellurico a 40Hz, rullante secco a 130Hz, controllo del medio a 650Hz, timbrica diretta a 2300Hz e hi-hats serrati a 11500Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.3 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          shiva: {
+            label: "Shiva",
+            eq: {
+              name: "Shiva Santana",
+              notes: "Milano Ovest street rap e drill: sub-basso imponente a 42Hz, attacco percussivo aggressivo a 130Hz, medi puliti a 700Hz per far risaltare il flow tagliente e rime dense, presenza a 2500Hz e hi-hats taglienti a 13500Hz.",
+              bands: [
+                { freq: 42, gain: 3.5, q: 1.2 },
+                { freq: 130, gain: 2, q: 1.3 },
+                { freq: 290, gain: -0.5, q: 1.0 },
+                { freq: 700, gain: -1.5, q: 1.3 },
+                { freq: 2500, gain: 2.5, q: 1.3 },
+                { freq: 4700, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              shiva_autovelox: {
+                label: "Autovelox (2019)",
+                eq: {
+                  name: "Autovelox 2019",
+                  notes: "Transizione dall'hip hop classico alla trap: sub compatto a 50Hz, kick a 140Hz, pulizia a 600Hz, rime focalizzate a 2200Hz e piatti chiari a 8000Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.3 },
+                    { freq: 310, gain: -0.5, q: 1.0 },
+                    { freq: 600, gain: -1.5, q: 1.3 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1, q: 1.4 },
+                    { freq: 8000, gain: 2, q: 1.2 },
+                    { freq: 12500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              shiva_routine: {
+                label: "Routine (2020)",
+                eq: {
+                  name: "Routine 2020",
+                  notes: "EP di consacrazione con hit radiofoniche (Calmo, Chance): sub avvolgente a 44Hz, kick caldo a 115Hz, voce presente a 2400Hz e trasparenza aerea a 13000Hz.",
+                  bands: [
+                    { freq: 44, gain: 3, q: 1.2 },
+                    { freq: 115, gain: 2, q: 1.3 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 720, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 8600, gain: 2, q: 1.1 },
+                    { freq: 13000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              shiva_dolce_vita: {
+                label: "Dolce Vita (2021)",
+                eq: {
+                  name: "Dolce Vita 2021",
+                  notes: "Sound raffinato e melodie accattivanti: sub a 42Hz rotondo, punch a 125Hz, apertura alle chitarre a 1800Hz, voce calda e setosa a 2800Hz e top end vellutato a 14000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 320, gain: 0.5, q: 1.1 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.3 },
+                    { freq: 4500, gain: 2, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              shiva_solo: {
+                label: "Solo (2021)",
+                eq: {
+                  name: "Solo 2021",
+                  notes: "Tonalità introspettive e confessioni street: sub controllato a 45Hz, kick incisivo a 120Hz, corpo a 300Hz, voce vicina ed emotiva a 2100Hz e riverberi spaziosi a 13500Hz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 1.5, q: 1.3 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              shiva_milano_demons: {
+                label: "Milano Demons (2022)",
+                eq: {
+                  name: "Milano Dem 2022",
+                  notes: "Produzione maestosa da classifica (Alleluia, Take 4): subtellurico a 38Hz, punch cassa micidiale a 110Hz, svuotamento a 500Hz per pulire il soundstage, aggressività vocale a 2600Hz e charleston fulminei a 15000Hz.",
+                  bands: [
+                    { freq: 38, gain: 4, q: 1.1 },
+                    { freq: 110, gain: 2, q: 1.3 },
+                    { freq: 260, gain: -0.5, q: 1.0 },
+                    { freq: 500, gain: -2, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.3 },
+                    { freq: 5000, gain: 1.5, q: 1.4 },
+                    { freq: 9500, gain: 2.5, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              shiva_santana_season: {
+                label: "Santana Season (2023)",
+                eq: {
+                  name: "Santana S 2023",
+                  notes: "Soundtrack trap estiva e banger da club: sub a 40Hz potente, kick slap a 130Hz, medi a 1900Hz per presenza vocale istantanea e top end aperto a 14500Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.3 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          tony_effe: {
+            label: "Tony Effe",
+            eq: {
+              name: "Tony Effe DPG",
+              notes: "Trap iconica romana: bassi 808 profondi e lenti a 40Hz, kick marcato a 125Hz, voce nasale e sfacciata portata in primo piano a 2400Hz, pulizia sui medio-bassi a 650Hz e charleston brillanti a 13500Hz.",
+              bands: [
+                { freq: 40, gain: 4, q: 1.1 },
+                { freq: 125, gain: 1.5, q: 1.3 },
+                { freq: 280, gain: -0.5, q: 1.0 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.3 },
+                { freq: 4600, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              tony_untouchable: {
+                label: "Untouchable (2021)",
+                eq: {
+                  name: "Untouchable 2021",
+                  notes: "Debutto solista dark trap con produzioni Drillionaire: sub denso a 42Hz, kick percussivo a 135Hz, svuotamento a 550Hz, timbro vocale tagliente a 2600Hz e piatti scintillanti a 12500Hz.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.4 },
+                    { freq: 300, gain: -1, q: 1.1 },
+                    { freq: 550, gain: -2, q: 1.3 },
+                    { freq: 2600, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 12500, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              tony_icon: {
+                label: "Icon (2024)",
+                eq: {
+                  name: "Icon 2024",
+                  notes: "Hit estive e rap contemporaneo (Sesso e Samba, Miu Miu): bassi banger a 38Hz con punch a 115Hz, medi accattivanti a 2100Hz per i ritornelli tormentone, chiarezza a 4800Hz e aria a 15000Hz.",
+                  bands: [
+                    { freq: 38, gain: 4, q: 1.0 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 320, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          baby_gang: {
+            label: "Baby Gang",
+            eq: {
+              name: "Baby Gang Street",
+              notes: "Drill italo-marocchina cruda e potente: sub-bassi 808 scorrevoli a 44Hz, colpi di cassa penetranti a 130Hz, medi corposi a 1900Hz per dare consistenza al tono vocale profondo e ruvido, e pulizia top end a 13000Hz.",
+              bands: [
+                { freq: 44, gain: 4, q: 1.2 },
+                { freq: 130, gain: 1.5, q: 1.3 },
+                { freq: 310, gain: -0.5, q: 1.0 },
+                { freq: 720, gain: -1.5, q: 1.3 },
+                { freq: 1900, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 1.5, q: 1.4 },
+                { freq: 8800, gain: 2, q: 1.1 },
+                { freq: 13000, gain: 2.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              baby_gang_delinquente: {
+                label: "Delinquente (2021)",
+                eq: {
+                  name: "Delinquente 2021",
+                  notes: "Esordio drill aggressivo: bassi 808 scuri a 46Hz, kick secco a 135Hz, pulizia a 600Hz per evitare code fangose, voce tagliente a 2300Hz e hi-hats metallici a 8500Hz.",
+                  bands: [
+                    { freq: 46, gain: 3.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.4 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 600, gain: -2, q: 1.4 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 13000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              baby_gang_innocente: {
+                label: "Innocente (2023)",
+                eq: {
+                  name: "Innocente 2023",
+                  notes: "Sound arricchito con melodie e campionamenti francesi e magrebini: sub a 42Hz profondo, punch a 120Hz, corpo melodico su mandolini e chitarre a 350Hz, voce chiara a 2200Hz e rifinitura superiore a 14000Hz.",
+                  bands: [
+                    { freq: 42, gain: 4, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.3 },
+                    { freq: 350, gain: 0.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              baby_gang_angelo_del_male: {
+                label: "L'angelo del male (2024)",
+                eq: {
+                  name: "Angelo Male 2024",
+                  notes: "Produzione maestosa da top chart con featurings illustri: sub a 39Hz monolitico, cassa punchy a 115Hz, intelligenza vocale a 2500Hz per tagliare mix densi e ariosità aperta a 15000Hz.",
+                  bands: [
+                    { freq: 39, gain: 4, q: 1.0 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 9400, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          simba_la_rue: {
+            label: "Simba La Rue",
+            eq: {
+              name: "Simba Drill",
+              notes: "Drill francese e aggressiva: sub 808 scorrevoli e violenti a 45Hz con slide veloci, pacca percussiva a 135Hz, controllo del medio a 680Hz per non impantanare il timbro vocale ruvido, boost a 2400Hz e rullanti aperti a 13000Hz.",
+              bands: [
+                { freq: 45, gain: 4, q: 1.2 },
+                { freq: 135, gain: 2, q: 1.4 },
+                { freq: 290, gain: -1, q: 1.1 },
+                { freq: 680, gain: -2, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.3 },
+                { freq: 4600, gain: 1.5, q: 1.4 },
+                { freq: 8800, gain: 2, q: 1.1 },
+                { freq: 13000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              simba_tunnel: {
+                label: "Tunnel (2024)",
+                eq: {
+                  name: "Tunnel 2024",
+                  notes: "Debutto dirompente: basse frequenze martellanti a 42Hz, kick d'assalto a 125Hz, pulizia chirurgica a 550Hz, timbrica vocale cruda ed esplicita a 2600Hz e hi-hats taglienti a 11000Hz.",
+                  bands: [
+                    { freq: 42, gain: 4, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 550, gain: -2, q: 1.4 },
+                    { freq: 2600, gain: 2.5, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              simba_esci_dal_tunnel: {
+                label: "Esci dal Tunnel (2024)",
+                eq: {
+                  name: "Esci Tunnel 2024",
+                  notes: "Versione deluxe con tracce espanse: sub-basso a 40Hz solido, punch a 130Hz per i nuovi beat club/drill, focus vocale melodico ma affilato a 2200Hz e ariosità a 14000Hz.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.3 },
+                    { freq: 310, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1.5, q: 1.3 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 3, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          paky: {
+            label: "Paky",
+            eq: {
+              name: "Paky Rozzano",
+              notes: "Hardcore street rap e bassi tellurici: impatto fisico sui sub-bassi a 42Hz per il tipico sound Rozzano, cassa dura a 125Hz, voce profonda e roca scolpita a 1900Hz, medi bassi smussati a 650Hz e hi-hats definiti a 12500Hz.",
+              bands: [
+                { freq: 42, gain: 4, q: 1.1 },
+                { freq: 125, gain: 2, q: 1.3 },
+                { freq: 280, gain: -0.5, q: 1.0 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 1900, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 1.5, q: 1.4 },
+                { freq: 8800, gain: 2, q: 1.1 },
+                { freq: 12500, gain: 2.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              paky_salvatore: {
+                label: "Salvatore (2022)",
+                eq: {
+                  name: "Salvatore 2022",
+                  notes: "Album di debutto spartiacque (Auto Tedesca, Blauer, No Parlo Tanto): sub devastante a 40Hz, kick a 130Hz, pulizia a 580Hz per dare spazio al pianoforte cupo, voce cupa e imponente a 2000Hz e piatti a 8500Hz.",
+                  bands: [
+                    { freq: 40, gain: 4.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.4 },
+                    { freq: 290, gain: -1, q: 1.1 },
+                    { freq: 580, gain: -2, q: 1.4 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 13000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              paky_salvatore_vive: {
+                label: "Salvatore Vive (2022)",
+                eq: {
+                  name: "Salva Vive 2022",
+                  notes: "Riedizione con tracce energiche e banger da strada: sub a 44Hz controllato per club, punch secco a 120Hz, voce incisiva a 2300Hz e brillantezza raddoppiata a 14000Hz per le tracce uptempo.",
+                  bands: [
+                    { freq: 44, gain: 4, q: 1.2 },
+                    { freq: 120, gain: 1.5, q: 1.3 },
+                    { freq: 310, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          rhove: {
+            label: "Rhove",
+            eq: {
+              name: "Rhove DanceTrap",
+              notes: "Urban energico con influenze dance francese ed euro-club: cassa four-on-the-floor ed 808 rimbalzanti a 48Hz, punch marcato a 125Hz, voce saltellante e contagiosa a 2200Hz, medi puliti a 700Hz e scintillio a 14500Hz.",
+              bands: [
+                { freq: 48, gain: 3, q: 1.2 },
+                { freq: 125, gain: 2.5, q: 1.3 },
+                { freq: 320, gain: 0, q: 1.0 },
+                { freq: 700, gain: -1.5, q: 1.3 },
+                { freq: 2200, gain: 2, q: 1.3 },
+                { freq: 4600, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 14500, gain: 3, q: 0.9 }
+              ]
+            },
+            albums: {
+              rhove_provinciale: {
+                label: "Provinciale (2022)",
+                eq: {
+                  name: "Provinciale 2022",
+                  notes: "L'esplosione di Shakerando e Cancelo: kick dance travolgente a 120Hz, sub agile a 50Hz, pulizia anti-fango a 600Hz, voce urlata e carismatica a 2400Hz e charleston aperti a 13000Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 3, q: 1.3 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 600, gain: -2, q: 1.4 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              rhove_popolari: {
+                label: "Popolari (2024)",
+                eq: {
+                  name: "Popolari 2024",
+                  notes: "Evoluzione urban matura con campionamenti e melodie internazionali: sub a 44Hz, pacca a 115Hz, chitarre e fisarmoniche chiare a 350Hz, presenza vocale a 2100Hz e ariosità aperta a 15000Hz.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 350, gain: 0.5, q: 1.1 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9400, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          franco126: {
+            label: "Franco126",
+            eq: {
+              name: "Franco126 Nostal",
+              notes: "Sound cantautorale urbano romano, malinconico e caldo: corpo alle chitarre a 280Hz, basso morbido a 60Hz, voce graffiata e intima valorizzata a 1800Hz, attenuazione delle asprezze a 4500Hz e morbido riverbero vintage a 12500Hz.",
+              bands: [
+                { freq: 60, gain: 2.5, q: 1.2 },
+                { freq: 135, gain: 1.5, q: 1.2 },
+                { freq: 280, gain: 1.5, q: 1.1 },
+                { freq: 700, gain: -1, q: 1.2 },
+                { freq: 1800, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: -0.5, q: 1.4 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 12500, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              franco126_polaroid: {
+                label: "Polaroid (2017)",
+                eq: {
+                  name: "Polaroid 2017",
+                  notes: "Classico indie-trap romano con Carl Brave: campionamenti acustici freschi, clap secco a 150Hz, calore del basso a 55Hz, presenza vocale colloquiale a 2200Hz e rifinitura lo-fi a 10500Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 150, gain: 1.5, q: 1.3 },
+                    { freq: 320, gain: 1, q: 1.1 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1, q: 1.4 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              franco126_stanza_singola: {
+                label: "Stanza singola (2019)",
+                eq: {
+                  name: "Stanza Sing 2019",
+                  notes: "Capolavoro cantautorale intimo: basso acustico profondo a 50Hz, piano e chitarre classiche a 250Hz, voce calda e malinconica a 1700Hz, attenuazione sibilanti a 5000Hz e ariosità delicata a 12000Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: 1.5, q: 1.0 },
+                    { freq: 720, gain: -1, q: 1.2 },
+                    { freq: 1700, gain: 2.5, q: 1.3 },
+                    { freq: 5000, gain: -0.5, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 12000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              franco126_multisala: {
+                label: "Multisala (2021)",
+                eq: {
+                  name: "Multisala 2021",
+                  notes: "Omaggio alla canzone d'autore anni '70/'80: batteria vintage calda a 110Hz, rotondità a 65Hz, calore orchestrale a 350Hz, timbro vocale autentico a 1900Hz e respiro cinematico a 13500Hz.",
+                  bands: [
+                    { freq: 65, gain: 2, q: 1.2 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 350, gain: 1, q: 1.1 },
+                    { freq: 800, gain: -1, q: 1.2 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 0.5, q: 1.4 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          artie_5ive: {
+            label: "Artie 5ive",
+            eq: {
+              name: "Artie 5ive West",
+              notes: "Adattamento italiano del flow Detroit e West Coast bounce: bassi scattanti e gommosi a 46Hz, clap percussivo a 140Hz, pulizia sui medio-bassi a 700Hz per flow sincopato, risalto vocale a 2500Hz e hi-hats taglienti a 13500Hz.",
+              bands: [
+                { freq: 46, gain: 3.5, q: 1.2 },
+                { freq: 140, gain: 2, q: 1.3 },
+                { freq: 290, gain: -0.5, q: 1.0 },
+                { freq: 700, gain: -1.5, q: 1.3 },
+                { freq: 2500, gain: 2.5, q: 1.3 },
+                { freq: 4700, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              artie_aspettando_bella_vita: {
+                label: "Aspettando la bella vita (2023)",
+                eq: {
+                  name: "Bella Vita 2023",
+                  notes: "Mixtape di debutto rivelazione: punch secco della cassa a 130Hz, sub compatto a 44Hz, taglio fango a 600Hz, voce graffiata e presente a 2400Hz e rullanti squillanti a 8800Hz.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.3 },
+                    { freq: 300, gain: -1, q: 1.1 },
+                    { freq: 600, gain: -2, q: 1.4 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              artie_motivation_streetz: {
+                label: "Motivation 4 the Streetz (2023)",
+                eq: {
+                  name: "Motiv 4 Streetz",
+                  notes: "Collaborative project con Rondodasosa: duello al mic tra drill e trap, sub massiccio a 40Hz, kick slap a 125Hz, medio vocale serrato a 2300Hz e charleston aperti a 14000Hz.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2300, gain: 2.5, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 3, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          rondodasosa: {
+            label: "Rondodasosa",
+            eq: {
+              name: "Rondo SSG Drill",
+              notes: "UK drill importata a San Siro: sliding 808 profondi e precisi a 42Hz, rimshot taglienti a 135Hz, voce urlata aggressiva e metallica centrata a 2600Hz, attenuazione risonanze a 550Hz e aria a 13500Hz.",
+              bands: [
+                { freq: 42, gain: 4, q: 1.1 },
+                { freq: 135, gain: 2, q: 1.3 },
+                { freq: 280, gain: -0.5, q: 1.0 },
+                { freq: 550, gain: -2, q: 1.3 },
+                { freq: 2600, gain: 2.5, q: 1.3 },
+                { freq: 4700, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              rondo_giovane_rondo: {
+                label: "Giovane Rondo (2020)",
+                eq: {
+                  name: "Giov Rondo 2020",
+                  notes: "EP d'esordio bomba (Louboutin, Slatt): bassi UK drill scivolati a 44Hz, kick secco a 140Hz, pulizia a 600Hz, voce aggressiva a 2500Hz e snare percussivo a 8500Hz.",
+                  bands: [
+                    { freq: 44, gain: 4, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.4 },
+                    { freq: 300, gain: -1, q: 1.1 },
+                    { freq: 600, gain: -2, q: 1.4 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 13000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              rondo_trenches_baby: {
+                label: "Trenches Baby (2022)",
+                eq: {
+                  name: "Trenches 2022",
+                  notes: "Album internazionale con produzioni globali (Strobe, Sin Cara): sub-basso tellurico a 39Hz, kick pesante a 120Hz, corpo melodico sui campioni a 750Hz, morso vocale a 2800Hz e ariosità a 14500Hz.",
+                  bands: [
+                    { freq: 39, gain: 4.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 2800, gain: 2, q: 1.3 },
+                    { freq: 5000, gain: 1.5, q: 1.4 },
+                    { freq: 9400, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          villabanks: {
+            label: "VillaBanks",
+            eq: {
+              name: "VillaBanks Vibe",
+              notes: "Latin-urban sensuale e reggaeton trap bilingue: dembow elastico e sub caldo a 45Hz, punch percussivo a 120Hz, voce confidenziale e melodica a 2100Hz, medi controllati a 680Hz e riverberi scintillanti a 14000Hz.",
+              bands: [
+                { freq: 45, gain: 3, q: 1.2 },
+                { freq: 120, gain: 2, q: 1.3 },
+                { freq: 320, gain: 0.5, q: 1.1 },
+                { freq: 680, gain: -1, q: 1.2 },
+                { freq: 2100, gain: 2, q: 1.3 },
+                { freq: 4600, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              villa_non_lo_so: {
+                label: "Non lo so (2019)",
+                eq: {
+                  name: "Non Lo So 2019",
+                  notes: "Debutto con la hit Candy: sub scattante a 48Hz, kick secco a 130Hz, voce intima e presente a 2300Hz, attenuazione risonanze a 550Hz e charleston aperti a 12500Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.3 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 550, gain: -1.5, q: 1.3 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 12500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              villa_el_puto_mundo: {
+                label: "El Puto Mundo (2020)",
+                eq: {
+                  name: "Puto Mundo 2020",
+                  notes: "Atmosfere spagnole e ritmi calienti: sub morbido a 44Hz, pacca dembow a 115Hz, chitarre flamenco a 350Hz, voce romantica a 2000Hz e rifinitura superiore a 13500Hz.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.3 },
+                    { freq: 350, gain: 1, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              villa_filtri: {
+                label: "Filtri (2021)",
+                eq: {
+                  name: "Filtri 2021",
+                  notes: "Sound raffinato e introspettivo: sub pulito a 46Hz, kick vellutato a 125Hz, pianoforte caldo a 300Hz, voce nitida a 2200Hz e aria a 14000Hz.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              villa_sex_festival: {
+                label: "Sex Festival (2022)",
+                eq: {
+                  name: "Sex Fest 2022",
+                  notes: "Party album estivo tra dembow, house e rap: cassa travolgente a 120Hz, sub rotondo a 42Hz, percussioni latine a 800Hz, ritornelli caldi a 2400Hz e scintillio a 15000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.1 },
+                    { freq: 120, gain: 2.5, q: 1.3 },
+                    { freq: 330, gain: 0.5, q: 1.0 },
+                    { freq: 800, gain: -0.5, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              villa_villabanks: {
+                label: "VillaBanks (2023)",
+                eq: {
+                  name: "VillaBanks 2023",
+                  notes: "Album omonimo maturo ed eclettico: equilibrio tra beat trap e chitarre soul, sub a 40Hz, punch a 115Hz, calore vocale a 2100Hz e trasparenza hi-fi a 14500Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 310, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          }
+        }
       }
     }
   },
@@ -40158,6 +46085,3268 @@ const MUSIC_DATABASE = {
                     { freq: 4300, gain: -1, q: 1.3 },
                     { freq: 8500, gain: 2, q: 1.2 },
                     { freq: 14000, gain: 1, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      cantautori: {
+        label: "Canzone d'Autore & Cantautori",
+        eq: {
+          name: "Cantautore Mast",
+          notes: "Calore intimo vocale, armoniche di chitarra acustica e pianoforte ad altissima fedelta",
+          bands: [
+            { freq: 50, gain: 2, q: 1.1 },
+            { freq: 135, gain: 2, q: 1.1 },
+            { freq: 300, gain: 0, q: 1.2 },
+            { freq: 750, gain: 1, q: 1.1 },
+            { freq: 2200, gain: 2, q: 1.3 },
+            { freq: 4200, gain: 1, q: 1.2 },
+            { freq: 8000, gain: 2, q: 1.2 },
+            { freq: 14000, gain: 1, q: 1.0 }
+          ]
+        },
+        artists: {
+          fabrizio_de_andre: {
+            label: "Fabrizio De André",
+            eq: {
+              name: "De Andre Master",
+              notes: "Firma sonora del maestro genovese: corpo solido sulle fondamentali baritonali a 130Hz, controllo del rimbombo acustico a 250Hz, estrema intelligibilità e matericità a 2.1kHz e setosità analogica a 13.5kHz.",
+              bands: [
+                { freq: 45, gain: 1, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 250, gain: -1, q: 1.3 },
+                { freq: 650, gain: 1, q: 1.0 },
+                { freq: 2100, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.1 },
+                { freq: 7500, gain: 1.5, q: 1.2 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              fda_volume_1: {
+                label: "Volume 1 (1967)",
+                eq: {
+                  name: "Volume 1",
+                  notes: "Arrangiamenti orchestrali d'epoca e chitarra classica: rinforzo a 55Hz per estendere i contrabbassi storici Bluebell, pulizia a 300Hz e risalto della voce recitata a 2.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 0.5, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.1 },
+                    { freq: 7000, gain: 1.5, q: 1.2 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fda_tutti_morimmo_a_stento: {
+                label: "Tutti morimmo a stento (1968)",
+                eq: {
+                  name: "Tutti Morimmo",
+                  notes: "Primo concept album sinfonico italiano (Gian Piero Reverberi): controllo delle risonanze orchestrali a 280Hz, definizione del timbro baritonale drammatico a 1.8kHz ed esaltazione dell'arco a 8kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1.5, q: 1.3 },
+                    { freq: 650, gain: 1, q: 1.1 },
+                    { freq: 1800, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fda_la_buona_novella: {
+                label: "La buona novella (1970)",
+                eq: {
+                  name: "Buona Novella",
+                  notes: "Accompagnamento dei futuri PFM (I Quelli): equilibrio tra chitarra a 12 corde, percussioni raffinate e cori polifonici con focalizzazione della voce a 2.3kHz e profondità a 60Hz.",
+                  bands: [
+                    { freq: 60, gain: 1.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fda_non_al_denaro: {
+                label: "Non al denaro non all'amore né al cielo (1971)",
+                eq: {
+                  name: "Non Al Denaro",
+                  notes: "Arrangiamenti di Nicola Piovani dall'Antologia di Spoon River: timbro pianistico e fiati in primo piano, voce calda e centrata a 1.9kHz, moderazione del transiente acuto a 5kHz.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.0 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 320, gain: -1, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 1900, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 0.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fda_storia_di_un_impiegato: {
+                label: "Storia di un impiegato (1973)",
+                eq: {
+                  name: "Impiegato",
+                  notes: "Tonalità politiche cupe con innesti elettronici e sintetizzatori embrionali: spinta ai bassi a 65Hz per bombe e ritmi serrati, messa a fuoco del declamato a 2.4kHz.",
+                  bands: [
+                    { freq: 65, gain: 2, q: 1.2 },
+                    { freq: 145, gain: 1, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 600, gain: 1, q: 1.1 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4300, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fda_creuza_de_ma: {
+                label: "Crêuza de mä (1984)",
+                eq: {
+                  name: "Creuza de Ma",
+                  notes: "Capolavoro world music mediterraneo di Mauro Pagani: esaltazione di oud, bouzouki e ciaramelle a 3.8kHz e 8.5kHz, apertura scenica a 15kHz e basso acustico pulito a 55Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1, q: 1.1 },
+                    { freq: 240, gain: -1.5, q: 1.3 },
+                    { freq: 750, gain: 1.5, q: 1.1 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 2.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              fda_le_nuvole: {
+                label: "Le nuvole (1990)",
+                eq: {
+                  name: "Le Nuvole",
+                  notes: "Produzione poliedrica tra operetta ligure, canzone d'autore e rap-dialettale: controllo del micro-dettaglio a 4.5kHz, corpo della cassa a 50Hz e presenza vocale autoritaria a 2.0kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fda_anime_salve: {
+                label: "Anime salve (1996)",
+                eq: {
+                  name: "Anime Salve",
+                  notes: "Testamento spirituale registrato con Ivano Fossati: mastering audiophile moderno con dinamica estesa, sub-armonica controllata a 45Hz, intimità del respiro a 14kHz e voce setosa a 2.2kHz.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.1 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.1 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          lucio_dalla: {
+            label: "Lucio Dalla",
+            eq: {
+              name: "Lucio Dalla Mst",
+              notes: "Firma acustica del genio bolognese: pianoforte martellato, clarinetto jazz graffiante e scat acrobatico. Rinforzo del registro medio-basso a 150Hz e spinta vocale a 2.3kHz.",
+              bands: [
+                { freq: 50, gain: 1.5, q: 1.1 },
+                { freq: 150, gain: 2, q: 1.2 },
+                { freq: 300, gain: -1, q: 1.1 },
+                { freq: 750, gain: 1, q: 1.0 },
+                { freq: 2300, gain: 2.5, q: 1.2 },
+                { freq: 4000, gain: 1.5, q: 1.1 },
+                { freq: 7500, gain: 1.5, q: 1.2 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              ld_terra_di_gaibola: {
+                label: "Terra di Gaibola (1970)",
+                eq: {
+                  name: "Terra Gaibola",
+                  notes: "Esordio cantautorale sperimentale con I Poveri: calore analogico vintage dei fiati e organo, pulizia delle medie fangose a 320Hz e voce presente a 2.1kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 320, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 7000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              ld_storie_di_casa_mia: {
+                label: "Storie di casa mia (1971)",
+                eq: {
+                  name: "Storie Casa Mia",
+                  notes: "Arrangiamenti orchestrali di Guido e Maurizio De Angelis (4/3/1943): risalto degli archi a 8kHz, corpo al contrabbasso e dolcezza del pianoforte a 1.2kHz.",
+                  bands: [
+                    { freq: 60, gain: 1.5, q: 1.1 },
+                    { freq: 145, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 680, gain: 0.5, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 2, q: 1.2 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              ld_il_giorno_aveva_cinque_teste: {
+                label: "Il giorno aveva cinque teste (1973)",
+                eq: {
+                  name: "5 Teste",
+                  notes: "Inizio del sodalizio con Roberto Roversi: dinamiche progressive imprevedibili, basso elettrico scolpito a 70Hz e clarinetto tagliente a 3.5kHz.",
+                  bands: [
+                    { freq: 70, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 290, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.1 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              ld_anidride_solforosa: {
+                label: "Anidride solforosa (1975)",
+                eq: {
+                  name: "Anidride Solf",
+                  notes: "Secondo capitolo Roversi tra funk urbano e avant-pop: sintetizzatori ARP precisi, rullante secco a 2.5kHz e solidità della cassa a 55Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ld_automobili: {
+                label: "Automobili (1976)",
+                eq: {
+                  name: "Automobili",
+                  notes: "Concept automobilistico (Nuvolari): percussioni rombanti, clarinetto frenetico ed enfasi sul groove ritmico a 120Hz e scansione sillabica a 2.2kHz.",
+                  bands: [
+                    { freq: 65, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ld_come_e_profondo_il_mare: {
+                label: "Come è profondo il mare (1977)",
+                eq: {
+                  name: "Profondo Mare",
+                  notes: "La svolta autoriale: registrazione agli Stone Castle Studios con gli Stadio, basso di Ricky Portera/Curà caldo a 140Hz, chitarre acustiche scintillanti a 9kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 650, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4300, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ld_lucio_dalla: {
+                label: "Lucio Dalla (1979)",
+                eq: {
+                  name: "Lucio Dalla 79",
+                  notes: "Pietra miliare assoluta (L'anno che verrà, Stella di mare): impatto ritmico pop-rock perfetto, pianoforte Rhodes dettagliato a 1.8kHz e ariosità a 15kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 1800, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ld_dalla: {
+                label: "Dalla (1980)",
+                eq: {
+                  name: "Dalla 1980",
+                  notes: "Rock metropolitano energico (Futura, Cara): chitarre graffianti di Ricky Portera a 3.8kHz, solidità del kick drum a 60Hz e fuoco vocale limpido a 2.4kHz.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 290, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ld_1983: {
+                label: "1983 (1983)",
+                eq: {
+                  name: "1983 Dalla",
+                  notes: "Transizione verso tastiere elettroniche e sonorità new wave: bassi synth a 50Hz, moderazione del transiente digitale a 4.5kHz e risalto espressivo a 2.1kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 150, gain: 1, q: 1.1 },
+                    { freq: 300, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 0.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ld_bugie: {
+                label: "Bugie (1985)",
+                eq: {
+                  name: "Bugie 1985",
+                  notes: "Produzione raffinata di metà anni 80 (Se io fossi un angelo): sintetizzatori DX7 controllati a 6kHz, basso slap incisivo a 130Hz e percussioni cristalline.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ld_cambio: {
+                label: "Cambio (1990)",
+                eq: {
+                  name: "Cambio 1990",
+                  notes: "Il trionfo commerciale (Attenti al lupo): mix pop brillante dei Fonoprint Studios, kick punch a 60Hz, separazione delle voci soliste e armonie a 2.5kHz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ld_canzoni: {
+                label: "Canzoni (1996)",
+                eq: {
+                  name: "Canzoni 1996",
+                  notes: "Oltre un milione di copie (Canzone, Tu non mi basti mai): calore acustico dei pianoforti e chitarre arpeggiate, corpo profondo a 50Hz e setosità a 14kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ld_ciao: {
+                label: "Ciao (1999)",
+                eq: {
+                  name: "Ciao 1999",
+                  notes: "Elettronica di fine millennio curata con Mauro Malavasi: dance-pop d'autore, bassi compressi e carichi a 45Hz, spazialità panoramica a 15kHz.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.2 },
+                    { freq: 125, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 650, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          lucio_battisti: {
+            label: "Lucio Battisti",
+            eq: {
+              name: "Battisti Master",
+              notes: "Firma dell'innovatore per antonomasia: chitarra 12 corde percussiva, rullante in avanti, falsetti e voce roca. Apertura a 2.4kHz e solidità ritmica a 130Hz.",
+              bands: [
+                { freq: 50, gain: 1.5, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 280, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.0 },
+                { freq: 2400, gain: 2.5, q: 1.2 },
+                { freq: 4300, gain: 1.5, q: 1.1 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              lb_lucio_battisti: {
+                label: "Lucio Battisti (1969)",
+                eq: {
+                  name: "Battisti 1969",
+                  notes: "Raccolta delle pietre miliari beat/R&B: ottoni squillanti, batteria pionieristica di Franz Di Cioccio e voce soul italiana esaltata a 2.2kHz e 140Hz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.2 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              lb_emozioni: {
+                label: "Emozioni (1970)",
+                eq: {
+                  name: "Emozioni 1970",
+                  notes: "Arrangiamenti orchestrali di Gian Piero Reverberi: chitarre acustiche cristalline, enfasi sulla dinamica dal sussurrato all'urlo a 2.5kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              lb_il_mio_canto_libero: {
+                label: "Il mio canto libero (1972)",
+                eq: {
+                  name: "Canto Libero",
+                  notes: "Produzione d'alta fedeltà al Mulino di Anzano: pianoforte a coda maestoso, crescendo di archi bilanciato a 8kHz e calore avvolgente a 125Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              lb_il_nostro_caro_angelo: {
+                label: "Il nostro caro angelo (1973)",
+                eq: {
+                  name: "Caro Angelo",
+                  notes: "Sperimentazione timbrica con Minimoog e corno inglese: separazione accurata tra suoni acustici ed elettronici, corpo basso a 60Hz e fuoco vocale a 2.1kHz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              lb_anima_latina: {
+                label: "Anima latina (1974)",
+                eq: {
+                  name: "Anima Latina",
+                  notes: "Capolavoro assoluto prog-latino: voce immersa nel tessuto poliritmico, enfatizzazione delle percussioni a 3.5kHz, basso sinuoso a 80Hz e ariosità a 15kHz.",
+                  bands: [
+                    { freq: 80, gain: 2.5, q: 1.2 },
+                    { freq: 150, gain: 1.5, q: 1.1 },
+                    { freq: 250, gain: -1.5, q: 1.3 },
+                    { freq: 600, gain: 1, q: 1.1 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 2.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              lb_la_batteria_il_contrabbasso: {
+                label: "Lucio Battisti, la batteria, il contrabbasso, eccetera (1976)",
+                eq: {
+                  name: "La Batteria 76",
+                  notes: "Funk e disco minimale all'italiana (Ancora tu): kick e rullante di Walter Calloni in primissimo piano, basso tondo a 120Hz e voce intima a 2.4kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 0.5, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              lb_io_tu_noi_tutti: {
+                label: "Io tu noi tutti (1977)",
+                eq: {
+                  name: "Io Tu Noi Tutti",
+                  notes: "Registrato a Los Angeles con musicisti session americani (Sì, viaggiare): groove west-coast impeccabile, chitarre pulite e rullante potente a 2.2kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              lb_una_donna_per_amico: {
+                label: "Una donna per amico (1978)",
+                eq: {
+                  name: "Donna Per Amico",
+                  notes: "Produzione londinese di Geoff Westley agli Abbey Road: mix disco-funk d'alta classe, sub-kick solido a 60Hz, archi lucidissimi a 9kHz e voce presente.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              lb_una_giornata_uggiosa: {
+                label: "Una giornata uggiosa (1980)",
+                eq: {
+                  name: "Giornata Uggiosa",
+                  notes: "Ultimo album con Mogol: arrangiamenti synth-pop britannici, chitarra di Phil Palmer a 3.6kHz, precisione ritmica a 50Hz e voce cristallina a 2.4kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 290, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 3600, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          franco_battiato: {
+            label: "Franco Battiato",
+            eq: {
+              name: "Battiato Master",
+              notes: "Firma esoterica e sinfonica del maestro di Milo: voce tenorile nasale scolpita a 2.2kHz, archi ariosi di Giusto Pio a 8kHz, bassi synth precisi e controllati.",
+              bands: [
+                { freq: 45, gain: 1.5, q: 1.1 },
+                { freq: 130, gain: 1.5, q: 1.2 },
+                { freq: 270, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.0 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.1 },
+                { freq: 8000, gain: 2, q: 1.2 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              fb_fetus: {
+                label: "Fetus (1972)",
+                eq: {
+                  name: "Fetus 1972",
+                  notes: "Avanguardia elettronica col sintetizzatore VCS3: gestione delle oscillazioni subsoniche a 40Hz, pulizia a 300Hz e risalto delle modulazioni a 3kHz.",
+                  bands: [
+                    { freq: 40, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 1, q: 1.1 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 650, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 3000, gain: 2, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fb_pollution: {
+                label: "Pollution (1972)",
+                eq: {
+                  name: "Pollution 1972",
+                  notes: "Sperimentazione elettroacustica e nastri magnetici: spinta alla risposta impulsiva a 60Hz, controllo del medio-basso e ariosità metallica a 10kHz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 10000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fb_lera_del_cinghiale_bianco: {
+                label: "L'era del cinghiale bianco (1979)",
+                eq: {
+                  name: "Cinghiale Bianco",
+                  notes: "Inizio della svolta pop colta con Giusto Pio: violino solista setoso a 4.5kHz, basso elettrico fluido a 140Hz e vocalità nitida a 2.1kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fb_patriots: {
+                label: "Patriots (1980)",
+                eq: {
+                  name: "Patriots 1980",
+                  notes: "Ironia e citazionismo classico (Up Patriots to arms): rullante squillante a 3.2kHz, staccato d'archi limpido a 7.5kHz e solidità ritmica a 60Hz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 3200, gain: 2, q: 1.2 },
+                    { freq: 7500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fb_la_voce_del_padrone: {
+                label: "La voce del padrone (1981)",
+                eq: {
+                  name: "Voce Padrone",
+                  notes: "Primo LP a vendere un milione di copie in Italia: perfezione d'arrangiamento pop-sinfonico, kick punch a 55Hz, presenza vocale a 2.4kHz e ariosità a 15kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              fb_larca_di_noe: {
+                label: "L'arca di Noè (1982)",
+                eq: {
+                  name: "Arca Di Noe",
+                  notes: "Pionieristico uso del campionatore Fairlight CMI: ritmi digitali serrati, controllo del calore sintetico a 150Hz e scintillio armonico a 12kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 150, gain: 1.5, q: 1.1 },
+                    { freq: 290, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fb_orizzonti_perduti: {
+                label: "Orizzonti perduti (1983)",
+                eq: {
+                  name: "Orizzonti Perd",
+                  notes: "Elettronica pura senza strumenti acustici tradizionali: batteria programmata precisa a 65Hz, timbri synth FM dettagliati e voce centrata a 2.0kHz.",
+                  bands: [
+                    { freq: 65, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fb_fisiognomica: {
+                label: "Fisiognomica (1988)",
+                eq: {
+                  name: "Fisiognomica",
+                  notes: "Spiritualità mistica (E ti vengo a cercare, Oceano di silenzio): cori sacri ampi, pianoforte limpido a 1.2kHz, archi avvolgenti e bassi profondi a 45Hz.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fb_come_un_cammello_in_una_grondaia: {
+                label: "Come un cammello in una grondaia (1991)",
+                eq: {
+                  name: "Cammello Grond",
+                  notes: "Camerismo puro con pianoforte e orchestra d'archi (Povera patria): microdinamica audiophile, assenza di asprezze, calore a 130Hz e respiro a 14kHz.",
+                  bands: [
+                    { freq: 45, gain: 1, q: 1.0 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -1, q: 1.2 },
+                    { freq: 650, gain: 1, q: 1.1 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fb_limboscata: {
+                label: "L'imboscata (1996)",
+                eq: {
+                  name: "L'imboscata",
+                  notes: "La Cura e chitarre elettriche distorte di David Rhodes: grande impatto dinamico, kick solido a 55Hz, voce emozionante a 2.3kHz e chitarre rock a 3.8kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fb_gommalacca: {
+                label: "Gommalacca (1998)",
+                eq: {
+                  name: "Gommalacca 98",
+                  notes: "Sperimentazione post-rock ed elettronica hard (Shock in my town): chitarre noise di Morgan, sub-bassi potenti a 40Hz e rullanti aggressivi a 2.5kHz.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fb_fleurs: {
+                label: "Fleurs (1999)",
+                eq: {
+                  name: "Fleurs 1999",
+                  notes: "Raffinato album di cover con pianoforte e quartetto d'archi: calore intimista, risonanza lignea a 150Hz, voce vellutata a 2.1kHz e totale naturalezza.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          pino_daniele: {
+            label: "Pino Daniele",
+            eq: {
+              name: "Pino Daniele Mst",
+              notes: "Tarumbò e blues napoletano: chitarra acustica e classica brillante, basso fretless pastoso a 130Hz, controllo delle sibilanti dialettali e calore vocale a 2.2kHz.",
+              bands: [
+                { freq: 50, gain: 1.5, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 270, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.0 },
+                { freq: 2200, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.1 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              pd_terra_mia: {
+                label: "Terra mia (1977)",
+                eq: {
+                  name: "Terra Mia 1977",
+                  notes: "Esordio storico (Napule è): chitarra classica in primo piano, voce giovanile sincera, basso acustico a 140Hz e dolcezza priva di asprezze sulle alte.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 290, gain: -1.5, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              pd_pino_daniele: {
+                label: "Pino Daniele (1979)",
+                eq: {
+                  name: "Pino Daniele 79",
+                  notes: "Je so' pazzo e Chillo ca pensa te: contaminazioni blues-funk, rullante scattante a 2.4kHz, chitarra elettrica acuta e groove ritmico solido a 60Hz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4300, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pd_nero_a_meta: {
+                label: "Nero a metà (1980)",
+                eq: {
+                  name: "Nero A Meta",
+                  notes: "Il vertice del soul partenopeo con la superband (De Piscopo, Esposito, Amoruso): dinamica eccelsa, percussioni definite a 8.5kHz, basso R&B a 125Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2.5, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pd_vai_mo: {
+                label: "Vai mò (1981)",
+                eq: {
+                  name: "Vai Mo 1981",
+                  notes: "Fusione jazz-funk napoletana (Yes I Know My Way): basso slap energico a 130Hz, ottoni squillanti a 3.8kHz e presenza vocale penetrante.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pd_bella_mbriana: {
+                label: "Bella 'mbriana (1982)",
+                eq: {
+                  name: "Bella Mbriana",
+                  notes: "Ospiti internazionali Wayne Shorter e Alphonso Johnson: interplay jazz sofisticato, sassofono soprano vellutato a 3.2kHz, bassi caldi e aperti a 50Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 3200, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pd_musicante: {
+                label: "Musicante (1984)",
+                eq: {
+                  name: "Musicante 1984",
+                  notes: "Apertura a ritmi africani e latini (Keep On Movin'): percussioni tribali nitide a 7.5kHz, chitarra nylon morbida e basso pulsante a 135Hz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pd_ferryboat: {
+                label: "Ferryboat (1985)",
+                eq: {
+                  name: "Ferryboat 1985",
+                  notes: "Collaborazioni con Steve Gadd e Mino Cinelu: sound newyorkese compatto, cassa scolpita a 60Hz, tastiere synth avvolgenti e voce rotonda.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pd_schizzechea_with_love: {
+                label: "Schizzechea with Love (1988)",
+                eq: {
+                  name: "Schizzechea",
+                  notes: "Produzione moderna con tastiere digitali e ritmi mediterranei: controllo dell'attacco percussivo a 4kHz, basso caldo a 140Hz e trasparenza vocale.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pd_un_uomo_in_blues: {
+                label: "Un uomo in blues (1991)",
+                eq: {
+                  name: "Uomo In Blues",
+                  notes: "Ritorno al blues sanguigno ('O scarrafone): riff di chitarra elettrica graffianti a 3.5kHz, batteria massiccia a 55Hz e voce energica a 2.4kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pd_che_dio_ti_benedica: {
+                label: "Che Dio ti benedica (1993)",
+                eq: {
+                  name: "Dio Ti Benedica",
+                  notes: "Produzione pop-blues di grande respiro: collaborazione con Chick Corea, pianoforte brillante a 2.5kHz, bassi caldi e rotondi a 125Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pd_non_calpestare_i_fiori: {
+                label: "Non calpestare i fiori nel deserto (1995)",
+                eq: {
+                  name: "Fiori Deserto",
+                  notes: "Trionfo pop etnico (Io per lei, Resta... resta cu'mme): arrangiamenti con percussioni arabe e chitarre acustiche, bassi pieni a 50Hz e voce intima.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.1 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pd_dimmi_cosa_succede_sulla_terra: {
+                label: "Dimmi cosa succede sulla terra (1997)",
+                eq: {
+                  name: "Succede Sulla T",
+                  notes: "Groove moderni hip-hop e funk con Jovanotti e Raiz: cassa profonda a 45Hz, chitarra solista incisiva a 3.2kHz e voce ariosa a 15kHz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 3200, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          francesco_de_gregori: {
+            label: "Francesco De Gregori",
+            eq: {
+              name: "De Gregori Mst",
+              notes: "Folk-rock all'italiana: chitarra acustica a 12 corde brillante, armonica dylaniana controllata a 4.5kHz, risonanza vocale narrante a 2.1kHz e corpo a 140Hz.",
+              bands: [
+                { freq: 50, gain: 1.5, q: 1.1 },
+                { freq: 140, gain: 2, q: 1.2 },
+                { freq: 280, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.0 },
+                { freq: 2100, gain: 2.5, q: 1.2 },
+                { freq: 4500, gain: 1, q: 1.1 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              fdg_theorius_campus: {
+                label: "Theorius Campus (1972)",
+                eq: {
+                  name: "Theorius Campus",
+                  notes: "Album condiviso con Venditti: sound grezzo del Folkstudio, piano verticale e chitarra acustica intima, calore vintage a 150Hz e voce naturale a 2kHz.",
+                  bands: [
+                    { freq: 55, gain: 1, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_alice_non_lo_sa: {
+                label: "Alice non lo sa (1973)",
+                eq: {
+                  name: "Alice Non Lo Sa",
+                  notes: "Poetica ermetica e arrangiamenti cameristici delicati: pianoforte tenue, archi a 8kHz, controllo delle risonanze a 280Hz e voce limpida a 2.2kHz.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_francesco_de_gregori: {
+                label: "Francesco De Gregori (1974)",
+                eq: {
+                  name: "De Gregori 1974",
+                  notes: "La celebre 'pecora': sonorità spartane ed essenziali, chitarre arpeggiate secche, basso minimale a 140Hz e vocalità cruda a 2.3kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 290, gain: -1.5, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_rimmel: {
+                label: "Rimmel (1975)",
+                eq: {
+                  name: "Rimmel 1975",
+                  notes: "Capolavoro assoluto della canzone d'autore: pianoforte squillante di Antonio Silva, armonica calda a 3.8kHz, rullante morbido e voce epica a 2.2kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_bufalo_bill: {
+                label: "Bufalo Bill (1976)",
+                eq: {
+                  name: "Bufalo Bill",
+                  notes: "Suono country-folk raffinato (con Ivan Graziani alle chitarre): mandolino, slide guitar aperta a 9kHz, basso rotondo a 135Hz e voce centrata.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_de_gregori: {
+                label: "De Gregori (1978)",
+                eq: {
+                  name: "De Gregori 1978",
+                  notes: "L'album con Generale: produzione calda RCA, chitarre acustiche avvolgenti a 150Hz, moderazione delle sibilanti a 6kHz e brillantezza a 14kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2.5, q: 1.3 },
+                    { freq: 4300, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_viva_litalia: {
+                label: "Viva l'Italia (1979)",
+                eq: {
+                  name: "Viva L'Italia",
+                  notes: "Produzione moderna registrata con session men americani: sezione ritmica energica a 60Hz, chitarre acustiche scintillanti e vocalità nobile a 2.4kHz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_titanic: {
+                label: "Titanic (1982)",
+                eq: {
+                  name: "Titanic 1982",
+                  notes: "Texture poliritmiche e folk-rock corale (La donna cannone): pianoforte a coda profondo, rullante solido a 2.5kHz, apertura scenica a 15kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_scacchi_e_tarocchi: {
+                label: "Scacchi e tarocchi (1985)",
+                eq: {
+                  name: "Scacchi Tarocchi",
+                  notes: "Collaborazione con Ivano Fossati alla produzione: dinamiche elettriche più taglienti, controllo del transiente a 4.5kHz e cassa centrata a 65Hz.",
+                  bands: [
+                    { freq: 65, gain: 2, q: 1.2 },
+                    { freq: 145, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_terra_di_nessuno: {
+                label: "Terra di nessuno (1987)",
+                eq: {
+                  name: "Terra Di Nessuno",
+                  notes: "Suono roots-rock asciutto e maturo (Pilota pilota): basso lineare a 135Hz, chitarre dobro nitide a 3.5kHz e cantato in primo piano.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_canzoni_damore: {
+                label: "Canzoni d'amore (1992)",
+                eq: {
+                  name: "Canzoni D'Amore",
+                  notes: "Ballate acustiche intense (Bellamore): pianoforte riverberato, archi avvolgenti a 7.5kHz, calore intimo a 150Hz e assenza di spigoli digitali.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_prendere_e_lasciare: {
+                label: "Prendere e lasciare (1996)",
+                eq: {
+                  name: "Prendere Lascia",
+                  notes: "Produzione moderna di Corrado Rustici: sound rock corposo, chitarre stratificate a 3.8kHz, kick profondo a 50Hz e voce presente a 2.4kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fdg_pezzi: {
+                label: "Pezzi (2005)",
+                eq: {
+                  name: "Pezzi 2005",
+                  notes: "Svolta blues-rock sanguigna e ruvida: chitarre telecaster taglienti a 4kHz, basso distorto a 120Hz e voce graffiante e autorevole a 2.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          francesco_guccini: {
+            label: "Francesco Guccini",
+            eq: {
+              name: "Guccini Master",
+              notes: "Firma acustica del maestrone di Pavana: profondo registro baritonale a 125Hz, controllo del rimbombo della cassa armonica a 260Hz e chiarezza della declamazione a 2.0kHz.",
+              bands: [
+                { freq: 45, gain: 1.5, q: 1.1 },
+                { freq: 125, gain: 2.5, q: 1.2 },
+                { freq: 260, gain: -1.5, q: 1.2 },
+                { freq: 650, gain: 1, q: 1.0 },
+                { freq: 2000, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.1 },
+                { freq: 7500, gain: 1.5, q: 1.2 },
+                { freq: 13000, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              fg_folk_beat_n_1: {
+                label: "Folk beat n. 1 (1967)",
+                eq: {
+                  name: "Folk Beat 1",
+                  notes: "Esordio spartano EMI (Auschwitz, Canzone del bambino nel vento): chitarra acustica grezza, risalto della voce giovanile a 2.1kHz e calore vintage a 140Hz.",
+                  bands: [
+                    { freq: 55, gain: 1, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fg_due_anni_dopo: {
+                label: "Due anni dopo (1970)",
+                eq: {
+                  name: "Due Anni Dopo",
+                  notes: "Atmosfere raccolte e disilluse registrate alla Fonorama: chitarre pulite, controllo del medio-basso e focalizzazione sulla narrazione vocale.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fg_lisola_non_trovata: {
+                label: "L'isola non trovata (1970)",
+                eq: {
+                  name: "Isola Non Trov",
+                  notes: "Arrangiamenti eleganti di Vince Tempera e Pier Farri: introduzione di tastiere e fiati, corpo morbido a 135Hz e ariosità acustica a 8kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fg_radici: {
+                label: "Radici (1972)",
+                eq: {
+                  name: "Radici 1972",
+                  notes: "Pietra miliare assoluta (La locomotiva, Incontro): chitarre acustiche gemelle, pianoforte di Tempera e voce epica esaltata a 1.9kHz e 120Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 250, gain: -1.5, q: 1.3 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 1900, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fg_stanze_di_vita_quotidiana: {
+                label: "Stanze di vita quotidiana (1974)",
+                eq: {
+                  name: "Stanze Di Vita",
+                  notes: "Sonorità intimiste e malinconiche: contrabbasso acustico profondo a 140Hz, chitarre arpeggiate dolci e voce vellutata e priva di asprezze.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 650, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              fg_via_paolo_fabbri_43: {
+                label: "Via Paolo Fabbri 43 (1976)",
+                eq: {
+                  name: "Via P Fabbri 43",
+                  notes: "Il disco di L'avvelenata e Piccola storia ignobile: ritmo trascinante dei Musici, basso pulsante a 130Hz, scansione verbale perentoria a 2.3kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fg_amerigo: {
+                label: "Amerigo (1978)",
+                eq: {
+                  name: "Amerigo 1978",
+                  notes: "Sonorità d'oltreoceano (Eskimo): chitarre folk aperte a 8.5kHz, basso elettrico morbido a 135Hz e voce calorosa in primo piano.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fg_metropolis: {
+                label: "Metropolis (1981)",
+                eq: {
+                  name: "Metropolis 1981",
+                  notes: "Concept album urbano con sax e clarinetto: dinamica arricchita, rullante definito a 2.4kHz, controllo delle basse e risalto della narrazione.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fg_guccini: {
+                label: "Guccini (1983)",
+                eq: {
+                  name: "Guccini 1983",
+                  notes: "Autografo con Autogrill e Shomèr ma mi-llailah: chitarre acustiche a dodici corde aperte, voce matura e corposa a 2.0kHz, bassi caldi a 125Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2.5, q: 1.2 },
+                    { freq: 4300, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fg_signora_bovary: {
+                label: "Signora Bovary (1987)",
+                eq: {
+                  name: "Signora Bovary",
+                  notes: "Album intimo dedicato ai genitori: sax di Tavolazzi, pianoforte cristallino a 1.5kHz, calore del contrabbasso a 130Hz e voce intima.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fg_quello_che_non: {
+                label: "Quello che non... (1990)",
+                eq: {
+                  name: "Quello Che Non",
+                  notes: "Produzione moderna anni novanta: pulizia delle frequenze medie a 300Hz, cassa profonda e chitarra classica definita a 4kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fg_damore_di_morte: {
+                label: "D'amore di morte e di altre sciocchezze (1996)",
+                eq: {
+                  name: "D'Amore Morte",
+                  notes: "Successo clamoroso con Cirano e Vorrei: ensemble de I Musici in grande spolvero, fisarmonica ricca a 1.8kHz, bassi caldi a 50Hz e voce monumentale.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              fg_ritratti: {
+                label: "Ritratti (2004)",
+                eq: {
+                  name: "Ritratti 2004",
+                  notes: "Ritratti storici (Odisseo, Cristoforo Colombo): mastering digitale equilibrato, corpo autorevole della voce a 125Hz e setosità acustica a 14kHz.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              fg_lultima_thule: {
+                label: "L'ultima thule (2012)",
+                eq: {
+                  name: "Ultima Thule",
+                  notes: "Registrato interamente nel mulino di Pavana con i musicisti storici: presa diretta calda e organica, naturalezza timbrica assoluta e intimità vocale.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.1 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          rino_gaetano: {
+            label: "Rino Gaetano",
+            eq: {
+              name: "Rino Gaetano Mst",
+              notes: "Rock-cabaret graffiante ed energico: voce roca e penetrante esaltata a 2.4kHz, ottoni squillanti a 4kHz, ritmo incalzante a 130Hz e apertura sulle alte.",
+              bands: [
+                { freq: 55, gain: 2, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 280, gain: -1, q: 1.2 },
+                { freq: 750, gain: 1, q: 1.0 },
+                { freq: 2400, gain: 2.5, q: 1.3 },
+                { freq: 4200, gain: 1.5, q: 1.2 },
+                { freq: 8500, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              rg_ingresso_libero: {
+                label: "Ingresso libero (1974)",
+                eq: {
+                  name: "Ingresso Libero",
+                  notes: "Esordio acustico e teatrale (I tuoi occhi sono pieni di sale): chitarra folk e pianoforte, controllo delle frequenze basse a 140Hz e voce presente a 2.1kHz.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              rg_mio_fratello_e_figlio_unico: {
+                label: "Mio fratello è figlio unico (1976)",
+                eq: {
+                  name: "Figlio Unico 76",
+                  notes: "Disco cardine (Berta filava): sezione ritmica pulsante, banjo e fiati squillanti, basso rotondo a 125Hz e graffio vocale scolpito a 2.5kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4300, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rg_aida: {
+                label: "Aida (1977)",
+                eq: {
+                  name: "Aida 1977",
+                  notes: "Affresco storico e arrangiamenti pop-rock maturi: cori potenti, chitarre acustiche scintillanti a 8.5kHz e vocalità carica di pathos a 2.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rg_nuntereggae_piu: {
+                label: "Nuntereggae più (1978)",
+                eq: {
+                  name: "Nuntereggae Piu",
+                  notes: "Tra reggae, ska e rock (Gianna a Sanremo): groove sincopato di basso a 60Hz, rullante brillante a 3kHz e scansione sarcastica della voce.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.1 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              rg_resta_vile_maschio_dove_vai: {
+                label: "Resta vile maschio, dove vai? (1979)",
+                eq: {
+                  name: "Resta Vile 1979",
+                  notes: "Testo di Mogol nella title track, sound funk-tropicale: fiati latini avvolgenti a 4kHz, percussioni definite a 7.5kHz e calore ritmico a 140Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rg_e_io_ci_sto: {
+                label: "E io ci sto (1980)",
+                eq: {
+                  name: "E Io Ci Sto",
+                  notes: "Svolta hard-rock registrata a Londra (con Michele Centonze): chitarre distorte a 3.5kHz, batteria poderosa a 50Hz e voce graffiata al massimo.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          mina: {
+            label: "Mina",
+            eq: {
+              name: "Mina Master",
+              notes: "Firma vocale della Tigre di Cremona: estensione vocale prodigiosa, proiezione delle frequenze medie a 2.5kHz, controllo delle sibilanti a 6kHz e profondità orchestrale a 130Hz.",
+              bands: [
+                { freq: 50, gain: 1.5, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 270, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.0 },
+                { freq: 2500, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 1, q: 1.2 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              mina_studio_uno: {
+                label: "Studio Uno (1965)",
+                eq: {
+                  name: "Studio Uno 1965",
+                  notes: "Epoca d'oro Rai e Ri-Fi (Un anno d'amore, Città vuota): grande orchestra swing, ottoni squillanti a 3.8kHz, calore valvolare e voce sontuosa a 2.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              mina_dedicato_a_mio_padre: {
+                label: "Dedicato a mio padre (1967)",
+                eq: {
+                  name: "Dedicato Padre",
+                  notes: "Primo album per l'etichetta PDU: standard internazionali e jazz, contrabbasso morbido a 135Hz, spazzole limpide a 8kHz e vocalità calda.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              mina_bugiardo_piu_che_mai: {
+                label: "Bugiardo più che mai... (1969)",
+                eq: {
+                  name: "Bugiardo Piu",
+                  notes: "Contiene Non credere: arrangiamenti di Augusto Martelli, archi drammatici a 8.5kHz, basso percussivo a 125Hz e dinamica vocale travolgente.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              mina_mina: {
+                label: "Mina (1971)",
+                eq: {
+                  name: "Mina 1971",
+                  notes: "L'album con la scimmia in copertina (Grande, grande, grande e Amor mio): perfezione di Pino Presti, chitarre wah-wah, bassi elastici a 60Hz e acuti cristallini.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              mina_frutta_e_verdura: {
+                label: "Frutta e verdura (1973)",
+                eq: {
+                  name: "Frutta Verdura",
+                  notes: "Dinamismo funk-soul (E poi...): linea di basso virtuosistica di Pino Presti a 120Hz, rullante secco e controllo delle sibilanti a 6kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              mina_baby_gate: {
+                label: "Baby Gate (1974)",
+                eq: {
+                  name: "Baby Gate 1974",
+                  notes: "Ritorno al rock'n'roll degli esordi con grande orchestra: ottoni incandescenti a 3.5kHz, piano boogie-woogie a 1.2kHz e spinta al kick a 65Hz.",
+                  bands: [
+                    { freq: 65, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              mina_attila: {
+                label: "Attila (1979)",
+                eq: {
+                  name: "Attila 1979",
+                  notes: "Doppio album con copertina rasata iconica (Anche un uomo): arrangiamenti disco-funk sofisticati, percussioni definite a 8.5kHz e voce limpida.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              mina_kyrie: {
+                label: "Kyrie (1980)",
+                eq: {
+                  name: "Kyrie 1980",
+                  notes: "Rock ed energia con collaborazioni raffinate: chitarre elettriche in evidenza a 3.8kHz, solidità dei bassi a 50Hz e presenza vocale intensa a 2.3kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              mina_caterpillar: {
+                label: "Caterpillar (1991)",
+                eq: {
+                  name: "Caterpillar 91",
+                  notes: "Produzione moderna di Massimiliano Pani agli studi di Lugano: mastering ad alta dinamica, tastiere ariose a 14kHz, bassi caldi e voce impeccabile.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              mina_bau: {
+                label: "Bau (2006)",
+                eq: {
+                  name: "Bau 2006",
+                  notes: "Contiene Mogol e Battisti inediti, sound pop-rock acustico contemporaneo: bassi definiti a 50Hz, pianoforte a coda brillante e voce calda a 2.4kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              mina_maeba: {
+                label: "Maeba (2018)",
+                eq: {
+                  name: "Maeba 2018",
+                  notes: "Tonalità elettroniche e jazz-rock moderno (con Boosta e Paolo Conte): sub-bassi potenti a 40Hz, archi sinuosi a 7.5kHz e voce sempre sovrana.",
+                  bands: [
+                    { freq: 40, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              mina_ti_amo_anche_se_non_so_chi_sei: {
+                label: "Ti amo anche se non so chi sei (2020)",
+                eq: {
+                  name: "Ti Amo Anche Se",
+                  notes: "Omaggio raffinato ai classici italiani: intimità da studio d'ascolto audiophile, risonanza vellutata a 150Hz e ariosità naturale a 14kHz.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          adriano_celentano: {
+            label: "Adriano Celentano",
+            eq: {
+              name: "Celentano Master",
+              notes: "Firma ritmica del Molleggiato: cadenza scandita, corpo profondo e ruvido della voce a 140Hz, rullante rock incisivo a 2.5kHz e ottoni elastici.",
+              bands: [
+                { freq: 55, gain: 2, q: 1.1 },
+                { freq: 140, gain: 2, q: 1.2 },
+                { freq: 280, gain: -1, q: 1.2 },
+                { freq: 720, gain: 1, q: 1.0 },
+                { freq: 2500, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.1 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              ac_azzurro: {
+                label: "Azzurro (1968)",
+                eq: {
+                  name: "Azzurro 1968",
+                  notes: "Classico immortale di Paolo Conte (Azzurro, Una carezza in un pugno): ottoni trionfali, pianoforte brillante, voce scura e calda esaltata a 2.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.2 },
+                    { freq: 145, gain: 2, q: 1.2 },
+                    { freq: 290, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              ac_le_robe_che_ha_detto_adriano: {
+                label: "Le robe che ha detto Adriano (1969)",
+                eq: {
+                  name: "Le Robe Adriano",
+                  notes: "Ecologia e soul (Il ragazzo della via Gluck, Storia d'amore): chitarre acustiche dolci, archi a 8kHz e vocalità riflessiva e sentita a 130Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4300, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ac_er_piu: {
+                label: "Er più (1971)",
+                eq: {
+                  name: "Er Piu 1971",
+                  notes: "Colonna sonora d'epoca e stornello drammatico: mandolini e chitarre a 3.5kHz, risonanze controllate a 260Hz e timbro baritonale solido.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              ac_svalutation: {
+                label: "Svalutation (1976)",
+                eq: {
+                  name: "Svalutation 76",
+                  notes: "Rock-funk esplosivo: chitarre elettriche abrasive a 3.2kHz, basso slappato energico a 120Hz e scansione percussiva della voce a 2.5kHz.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 800, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 3200, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ac_ti_avro: {
+                label: "Ti avrò (1978)",
+                eq: {
+                  name: "Ti Avro 1978",
+                  notes: "Arrangiamenti di Danny B. Besquet: sonorità disco-pop sofisticate, cassa secca a 65Hz, tastiere synth e voce seducente a 2.2kHz.",
+                  bands: [
+                    { freq: 65, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ac_atmosfera: {
+                label: "Atmosfera (1983)",
+                eq: {
+                  name: "Atmosfera 1983",
+                  notes: "Elettro-dance e new wave italiana: synth bass pulsante a 50Hz, batterie elettroniche serrate e voce limpida nel mix.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ac_deus: {
+                label: "Deus (1981)",
+                eq: {
+                  name: "Deus 1981",
+                  notes: "Omaggi al rock 'n' roll classico e spiritualità: cori gospel potenti, piano martellante a 1.5kHz, basso elastico e voce carismatica.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ac_quel_punto: {
+                label: "Quel punto (1994)",
+                eq: {
+                  name: "Quel Punto 1994",
+                  notes: "Ritorno alla dance d'autore (Uh... uh...): kick moderno a 55Hz, percussioni brillanti a 9kHz e voce calda e ritmica a 2.1kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ac_arrivano_gli_uomini: {
+                label: "Arrivano gli uomini (1996)",
+                eq: {
+                  name: "Arrivano Uomini",
+                  notes: "Produzione rock energica con Michael Thompson: chitarre graffianti a 3.8kHz, rullante pesante a 2.5kHz e bassi rotondi a 50Hz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ac_io_non_so_parlar_damore: {
+                label: "Io non so parlar d'amore (1999)",
+                eq: {
+                  name: "Parlar D'Amore",
+                  notes: "Inizio del sodalizio Mogol-Bella (L'emozione non ha voce): due milioni di copie, pianoforte maestoso, archi setosi e voce calda ed emozionante.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ac_esco_di_rado_e_parlo_ancora_meno: {
+                label: "Esco di rado e parlo ancora meno (2000)",
+                eq: {
+                  name: "Esco Di Rado",
+                  notes: "Secondo capolavoro con Mogol-Bella (Per averti, Tir): arrangiamenti di Celso Valli, chitarre acustiche e voce in primo piano con bassi profondi.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ac_per_sempre: {
+                label: "Per sempre (2002)",
+                eq: {
+                  name: "Per Sempre 2002",
+                  notes: "Ballate melodiche raffinate con Chick Corea al piano: microdinamica audiophile, bassi vellutati a 50Hz e voce intima e presente a 2.1kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ac_ce_sempre_un_motivo: {
+                label: "C'è sempre un motivo (2004)",
+                eq: {
+                  name: "Sempre Un Motivo",
+                  notes: "Include il duetto postumo con Fabrizio De André: chitarre ritmiche acustiche, cassa corposa a 55Hz e calore analogico sulle voci soliste.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ac_dormi_amore: {
+                label: "Dormi amore, la situazione non è buona (2007)",
+                eq: {
+                  name: "Dormi Amore",
+                  notes: "Testi di Neffa, Jovanotti e Tricarico: produzione ricca, bassi corposi a 45Hz, chitarre acustiche scintillanti e voce potente.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          renato_zero: {
+            label: "Renato Zero",
+            eq: {
+              name: "Renato Zero Mst",
+              notes: "Firma glam e pop teatrale: archi maestosi, bassi trascinanti disco-rock a 125Hz, voce passionale ricca di armoniche a 2.3kHz e brillantezza a 14kHz.",
+              bands: [
+                { freq: 50, gain: 1.5, q: 1.1 },
+                { freq: 125, gain: 2, q: 1.2 },
+                { freq: 270, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.0 },
+                { freq: 2300, gain: 2.5, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.1 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              rz_no_mamma_no: {
+                label: "No! Mamma, no! (1973)",
+                eq: {
+                  name: "No Mamma No",
+                  notes: "Esordio provocatorio live in studio: chitarre glam taglienti a 3.8kHz, rullante grezzo e presenza scenica vocale scattante a 2.4kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 290, gain: -1.5, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              rz_invenzioni: {
+                label: "Invenzioni (1974)",
+                eq: {
+                  name: "Invenzioni 1974",
+                  notes: "Ballate drammatiche e arrangiamenti d'archi: pianoforte avvolgente a 1.2kHz, pulizia a 280Hz e calore vocale a 135Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rz_trapezio: {
+                label: "Trapezio (1976)",
+                eq: {
+                  name: "Trapezio 1976",
+                  notes: "Contiene Madame e Motel: arrangiamenti funk di Ruggero Cini, basso slappato a 120Hz, archi sinuosi a 8kHz e voce carismatica.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rz_zerofobia: {
+                label: "Zerofobia (1977)",
+                eq: {
+                  name: "Zerofobia 1977",
+                  notes: "Il disco della consacrazione (Mi vendo, Il cielo): synth Moog pulsanti a 50Hz, groove disco incalzante a 130Hz e voce monumentale a 2.4kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              rz_zerolandia: {
+                label: "Zerolandia (1978)",
+                eq: {
+                  name: "Zerolandia 1978",
+                  notes: "Triangolo e Sesso o esse: sound dance-rock europeo impeccabile, kick rotondo a 60Hz, chitarre ritmiche pulite e acuti brillanti a 15kHz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              rz_erozero: {
+                label: "EroZero (1979)",
+                eq: {
+                  name: "EroZero 1979",
+                  notes: "Vittoria a Sanremo con Il carrozzone: orchestrazione principesca, dinamica dal sussurro pianistico all'esplosione a 2.2kHz e bassi caldi.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rz_tregua: {
+                label: "Tregua (1980)",
+                eq: {
+                  name: "Tregua 1980",
+                  notes: "Doppio album con Amico: suoni new wave anni ottanta, rullante riverberato a 2.5kHz, cassa potente a 55Hz e calore melodico.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              rz_artide_antartide: {
+                label: "Artide Antartide (1981)",
+                eq: {
+                  name: "Artide Antartid",
+                  notes: "Uno dei doppi album più venduti: testi introspettivi, pianoforti limpidi a 1.5kHz, contrabbassi e sintetizzatori bilanciati a 130Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rz_via_tagliamento_1965: {
+                label: "Via Tagliamento 1965 (1982)",
+                eq: {
+                  name: "Via Tagliamento",
+                  notes: "Omaggio al Piper Club: sezione fiati vigorosa a 3.5kHz, beat sostenuto a 60Hz, organo Hammond e voce energica.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rz_calore: {
+                label: "Calore (1983)",
+                eq: {
+                  name: "Calore 1983",
+                  notes: "Mini-album estivo (Spiagge): calore mediterraneo a 140Hz, chitarre arpeggiate dolci e voce vellutata e intima a 2.1kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              rz_leoni_si_nasce: {
+                label: "Leoni si nasce (1984)",
+                eq: {
+                  name: "Leoni Si Nasce",
+                  notes: "Suoni elettronici moderni con l'Orchestra Sinfonica della RAI: contrasto tra sintetizzatori e archi, bassi a 55Hz e ariosità a 12kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rz_soggetti_smarriti: {
+                label: "Soggetti smarriti (1986)",
+                eq: {
+                  name: "Soggetti Smar",
+                  notes: "Produzione raffinata Fonoprint con Piero Pintucci: controllo delle medie risonanti a 300Hz, cassa definita e voce calda a 2.2kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 300, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              rz_limperfetto: {
+                label: "L'imperfetto (1994)",
+                eq: {
+                  name: "L'imperfetto",
+                  notes: "Rinascita trionfale (I migliori anni della nostra vita, Nei giardini che nessuno sa): produzione audiophile maestosa, bassi profondi a 45Hz e voce emozionante.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              rz_la_curva_dellangelo: {
+                label: "La curva dell'angelo (2001)",
+                eq: {
+                  name: "Curva Dell'Angel",
+                  notes: "Testi profondi e arrangiamenti orchestrali moderni: archi vellutati, pianoforte limpido a 1.8kHz, corpo a 140Hz e chiarezza acustica.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              rz_il_dono: {
+                label: "Il dono (2005)",
+                eq: {
+                  name: "Il Dono 2005",
+                  notes: "Produzione moderna con Celso Valli (Mentre aspetto che ritorni): bassi scolpiti a 50Hz, chitarre acustiche cristalline e voce calda e matura.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          claudio_baglioni: {
+            label: "Claudio Baglioni",
+            eq: {
+              name: "Baglioni Master",
+              notes: "Firma del cantautore pop italiano per eccellenza: estensione vocale tenorile esaltata a 2.5kHz, pianoforte maestoso, bassi caldi a 130Hz e ariosità a 14kHz.",
+              bands: [
+                { freq: 50, gain: 1.5, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 270, gain: -1, q: 1.2 },
+                { freq: 720, gain: 1, q: 1.0 },
+                { freq: 2500, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 1.5, q: 1.1 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              cb_claudio_baglioni: {
+                label: "Claudio Baglioni (1970)",
+                eq: {
+                  name: "Baglioni 1970",
+                  notes: "Esordio con Signora Lia: arrangiamenti d'epoca RCA, chitarra acustica e archi, calore a 140Hz e vocalità giovanile limpida a 2.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 1, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              cb_questo_piccolo_grande_amore: {
+                label: "Questo piccolo grande amore (1972)",
+                eq: {
+                  name: "Piccolo Gr Amore",
+                  notes: "Concept album del secolo: pianoforte a coda iconico, orchestrazioni di Reverberi, dinamica vocale dal sussurro al culmine tenorile a 2.5kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              cb_gira_che_ti_rigira_amore_bello: {
+                label: "Gira che ti rigira amore bello (1973)",
+                eq: {
+                  name: "Gira Che Ti Rigi",
+                  notes: "Concept con la Citroën 'Camilla': chitarre folk aperte a 8.5kHz, basso melodico a 135Hz e voce piena e vibrante.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              cb_e_tu: {
+                label: "E tu... (1974)",
+                eq: {
+                  name: "E Tu 1974",
+                  notes: "Arrangiamenti di Vangelis a Parigi: tastiere e sintetizzatori lussuosi, basso profondo a 60Hz e proiezione vocale magnifica a 2.4kHz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              cb_sabato_pomeriggio: {
+                label: "Sabato pomeriggio (1975)",
+                eq: {
+                  name: "Sabato Pomerigg",
+                  notes: "Arrangiamenti di Luis Bacalov (Poster): orchestrazioni d'archi commoventi a 8kHz, pianoforte romantico e voce ricca di sfumature.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              cb_solo: {
+                label: "Solo (1977)",
+                eq: {
+                  name: "Solo 1977",
+                  notes: "Primo album interamente arrangiato da solo: chitarre acustiche e tastiere raffinate, controllo a 290Hz e voce intima a 2.1kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 290, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              cb_e_tu_come_stai: {
+                label: "E tu come stai? (1978)",
+                eq: {
+                  name: "E Tu Come Stai",
+                  notes: "Produzione moderna CBS a Parigi con Rodolfo Grieco: sound pulitissimo, rullante brillante a 2.5kHz, bassi rotondi a 125Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              cb_strada_facendo: {
+                label: "Strada facendo (1981)",
+                eq: {
+                  name: "Strada Facendo",
+                  notes: "Produzione di Geoff Westley a Londra con i musicisti di Peter Gabriel: dinamica pop-rock stellare, cassa potente a 55Hz e acuti vocali trascinanti.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              cb_la_vita_e_adesso: {
+                label: "La vita è adesso (1985)",
+                eq: {
+                  name: "Vita E Adesso",
+                  notes: "L'album più venduto della storia discografica italiana (oltre 4 milioni di copie): arrangiamenti sontuosi di Celso Valli, kick punch a 60Hz e ariosità a 15kHz.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4500, gain: 2, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              cb_oltre: {
+                label: "Oltre (1990)",
+                eq: {
+                  name: "Oltre 1990",
+                  notes: "Capolavoro world-fusion con Pino Daniele, Paco de Lucía, Tony Levin, Manu Katché: spazialità audiophile tridimensionale, sub-bassi profondi a 45Hz e raffinatezza assoluta.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -1.5, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              cb_io_sono_qui: {
+                label: "Io sono qui (1995)",
+                eq: {
+                  name: "Io Sono Qui 95",
+                  notes: "Concept tra cinema e canzone: ritmi serrati, chitarre rock potenti a 3.8kHz, rullante presente a 2.5kHz e solidità dei bassi a 50Hz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              cb_viaggiatore_sulla_coda_del_tempo: {
+                label: "Viaggiatore sulla coda del tempo (1999)",
+                eq: {
+                  name: "Viaggiatore 1999",
+                  notes: "Sperimentazione elettronica e viaggi nel tempo: loop digitali, sub-bassi potenti a 40Hz, vocalità ricca di riverbero spaziale e precisione a 14kHz.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              cb_sono_io: {
+                label: "Sono io - L'uomo della storia accanto (2003)",
+                eq: {
+                  name: "Sono Io 2003",
+                  notes: "Ritorno alla melodia acustica ed emotiva: archi curati a 8kHz, pianoforte a coda protagonista e calore vocale a 130Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              cb_convoi: {
+                label: "ConVoi (2013)",
+                eq: {
+                  name: "ConVoi 2013",
+                  notes: "Produzione moderna e corale: percussioni aperte a 9kHz, bassi caldi a 55Hz e cantato autorevole con dinamica equilibrata.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          paolo_conte: {
+            label: "Paolo Conte",
+            eq: {
+              name: "Paolo Conte Mst",
+              notes: "Firma swing e jazz-cantautorale dell'avvocato astigiano: voce cavernosa da crooner a 120Hz, pianoforte stride martellato a 1.5kHz, kazoo e tromba sordinata a 3.5kHz.",
+              bands: [
+                { freq: 45, gain: 1.5, q: 1.1 },
+                { freq: 120, gain: 2.5, q: 1.2 },
+                { freq: 260, gain: -1.5, q: 1.2 },
+                { freq: 680, gain: 1, q: 1.0 },
+                { freq: 2000, gain: 2.5, q: 1.2 },
+                { freq: 3500, gain: 2, q: 1.2 },
+                { freq: 7500, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              pc_paolo_conte_1974: {
+                label: "Paolo Conte (1974)",
+                eq: {
+                  name: "Paolo Conte 1974",
+                  notes: "Esordio da solista (Onda su onda, La ragazza fisarmonica): pianoforte asciutto, contrabbasso morbido a 130Hz e voce fumosa a 1.9kHz.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 290, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 1900, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              pc_paolo_conte_1975: {
+                label: "Paolo Conte (1975)",
+                eq: {
+                  name: "Paolo Conte 1975",
+                  notes: "Secondo disco (Genova per noi, La ricostruzione del Mocambo): atmosfera notturna da cabaret, ottoni caldi e voce scura e sorniona.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 650, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              pc_un_gelato_al_limon: {
+                label: "Un gelato al limon (1979)",
+                eq: {
+                  name: "Gelato Al Limon",
+                  notes: "Capolavoro RCA (Bartali): dinamismo ritmico jazz-pop, clarinetto guizzante a 3.2kHz, contrabbasso scandito a 120Hz e respiro acustico.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 3200, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pc_paris_milonga: {
+                label: "Paris milonga (1981)",
+                eq: {
+                  name: "Paris Milonga",
+                  notes: "Il disco di Via con me (It's wonderful) e Boogie: swing travolgente, pianoforte martellato a 1.8kHz, spazzole limpide a 8.5kHz e voce irresistibile.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2.5, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 1800, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pc_appunti_di_viaggio: {
+                label: "Appunti di viaggio (1982)",
+                eq: {
+                  name: "Appunti Viaggio",
+                  notes: "Diavolo rosso e Hemingway: arrangiamenti ricchi di fiati esotici, percussioni latine a 4kHz, contrabbasso rotondo a 130Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pc_aguaplano: {
+                label: "Aguaplano (1987)",
+                eq: {
+                  name: "Aguaplano 1987",
+                  notes: "Doppio album monumentale registrato tra Italia e Francia: suoni internazionali sofisticati, assoli di chitarra manouche, pianoforte a coda e voce vellutata.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pc_parole_damore_scritte_a_macchina: {
+                label: "Parole d'amore scritte a macchina (1990)",
+                eq: {
+                  name: "Parole D'Amore",
+                  notes: "Sperimentazione vocale con cori femminili e sintetizzatori vintage: pulizia a 280Hz, spazialità scenica e calore analogico a 140Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pc_900: {
+                label: "900 (1992)",
+                eq: {
+                  name: "900 Conte",
+                  notes: "Omaggio al Novecento storico: trombone e fisarmonica a 2.5kHz, calore cameristico a 130Hz e voce profonda da narratore del tempo.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pc_una_faccia_in_prestito: {
+                label: "Una faccia in prestito (1995)",
+                eq: {
+                  name: "Faccia Prestito",
+                  notes: "Produzione moderna con Renzo Fantini: suoni organici, contrabbasso pizzicato profondo a 50Hz, timbro vocale roco e intimo.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pc_razmataz: {
+                label: "Razmataz (2000)",
+                eq: {
+                  name: "Razmataz 2000",
+                  notes: "Opera multimediale ambientata nella Parigi degli anni '20: jazz orchestrale d'epoca, clarinetti, trombe sordinate e percussioni raffinate.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pc_elegia: {
+                label: "Elegia (2004)",
+                eq: {
+                  name: "Elegia 2004",
+                  notes: "Atmosfere meditative e liriche: pianoforte a coda ripreso con microfoni valvolari, bassi vellutati a 120Hz e respiro acustico naturale a 14kHz.",
+                  bands: [
+                    { freq: 45, gain: 1, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pc_nelson: {
+                label: "Nelson (2010)",
+                eq: {
+                  name: "Nelson 2010",
+                  notes: "Dedicato al suo cane Nelson: ensemble swing impeccabile, fisarmonica avvolgente, contrabbasso caldo a 130Hz e voce ricca di personalità.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          vinicio_capossela: {
+            label: "Vinicio Capossela",
+            eq: {
+              name: "Capossela Master",
+              notes: "Firma acustica teatrale e picaresca: pianoforte stonato, ottoni balcanici, percussioni ferrigne a 3.5kHz, contrabbasso profondo a 125Hz e voce istrionica a 2.1kHz.",
+              bands: [
+                { freq: 45, gain: 1.5, q: 1.1 },
+                { freq: 125, gain: 2, q: 1.2 },
+                { freq: 260, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.0 },
+                { freq: 2100, gain: 2.5, q: 1.2 },
+                { freq: 3500, gain: 2, q: 1.2 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              vc_alluna_e_trentacinque_circa: {
+                label: "All'una e trentacinque circa (1990)",
+                eq: {
+                  name: "All'Una E 35",
+                  notes: "Esordio jazz-notturno prodotto da Renzo Fantini: pianoforte da piano-bar fumoso, contrabbasso caldo a 130Hz, spazzole morbide e voce waitsiana.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1.5, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              vc_modi: {
+                label: "Modì (1991)",
+                eq: {
+                  name: "Modi 1991",
+                  notes: "Ispirato ad Amedeo Modigliani: fisarmoniche parigine a 2.3kHz, violini malinconici, basso rotondo a 135Hz e voce teatrale.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 680, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              vc_camera_a_sud: {
+                label: "Camera a sud (1994)",
+                eq: {
+                  name: "Camera A Sud",
+                  notes: "Contiene Che coss'è l'amor: ritmi mambo, chitarre dobro scintillanti, contrabbasso scattante a 120Hz e percussioni latine a 8kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              vc_il_ballo_di_san_vito: {
+                label: "Il ballo di San Vito (1996)",
+                eq: {
+                  name: "Ballo San Vito",
+                  notes: "Svolta tarantata e selvaggia con Marc Ribot: chitarre abrasive a 3.5kHz, percussioni tamburellate potenti a 60Hz e canto trance a 2.4kHz.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              vc_canzoni_a_manovella: {
+                label: "Canzoni a manovella (2000)",
+                eq: {
+                  name: "Canz Manovella",
+                  notes: "Capolavoro visionario proto-industriale e folle (Bardamù): harmonium, theremin, campionamenti metallici, sub-bassi cupi a 45Hz e timbro istrionico.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -1.5, q: 1.3 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              vc_ovunque_proteggi: {
+                label: "Ovunque proteggi (2006)",
+                eq: {
+                  name: "Ovunque Proteggi",
+                  notes: "Sacralità arcaica e cupa (Brucia Troia, Dalla parte di Spessotto): chitarre baritone, ottoni sacri, tamburi profondi a 40Hz e voce titanica a 2.0kHz.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2000, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              vc_da_solo: {
+                label: "Da solo (2008)",
+                eq: {
+                  name: "Da Solo 2008",
+                  notes: "Registrato negli USA tra Chicago e Tucson con Calexico: pianoforte verticale scordato, ottoni mariachi a 3.5kHz, calore analogico a 140Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              vc_marinai_profeti_e_balene: {
+                label: "Marinai, profeti e balene (2011)",
+                eq: {
+                  name: "Marinai Profeti",
+                  notes: "Doppio concept omerico e melvilliano: echi marini, cori ampi, gong e percussioni oceaniche a 45Hz, trasparenza e spazialità a 15kHz.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              vc_canzoni_della_cupola: {
+                label: "Canzoni della cupola (2016)",
+                eq: {
+                  name: "Canzoni Cupola",
+                  notes: "Riscoperta del folklore rurale dell'Alta Irpinia: chitarre battenti, organetto a 2.5kHz, tamburi a cornice caldi a 70Hz e canto arcaico.",
+                  bands: [
+                    { freq: 70, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              vc_ballate_per_uomini_e_bestie: {
+                label: "Ballate per uomini e bestie (2019)",
+                eq: {
+                  name: "Ballate Uomini",
+                  notes: "Medioevo fantastico e piaghe contemporanee: liuti, ghironde a 3kHz, campane, bassi tellurici a 40Hz e recitativo nitido.",
+                  bands: [
+                    { freq: 40, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 3000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              vc_tredici_canzoni_urgenti: {
+                label: "Tredici canzoni urgenti (2023)",
+                eq: {
+                  name: "13 Canzoni Urg",
+                  notes: "Canzoni d'impegno civile e orchestrazione acustica contemporanea: legni e archi registrati con calore naturale, bassi a 50Hz e voce presente a 2.2kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          samuele_bersani: {
+            label: "Samuele Bersani",
+            eq: {
+              name: "Bersani Master",
+              notes: "Firma pop letteraria raffinata: testi cesellati ad altissima intelligibilità a 2.4kHz, ritmica acustica secca, bassi caldi e ariosità moderna a 14kHz.",
+              bands: [
+                { freq: 50, gain: 1.5, q: 1.1 },
+                { freq: 135, gain: 2, q: 1.2 },
+                { freq: 270, gain: -1, q: 1.2 },
+                { freq: 720, gain: 1, q: 1.0 },
+                { freq: 2400, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 1.5, q: 1.1 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              sb_channo_preso_tutto: {
+                label: "C'hanno preso tutto (1992)",
+                eq: {
+                  name: "C'hanno Preso",
+                  notes: "Esordio prodotto da Lucio Dalla (Chicco e Spillo): beat scattante, kick preciso a 60Hz, basso pulsante a 130Hz e voce giovanile ironica a 2.3kHz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              sb_freak: {
+                label: "Freak (1995)",
+                eq: {
+                  name: "Freak 1995",
+                  notes: "Disco cult (Spaccacuore, Freak, Cosa vuoi da me): chitarre acustiche scintillanti, rullante definito a 2.5kHz, calore ritmico a 140Hz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              sb_samuele_bersani: {
+                label: "Samuele Bersani (1997)",
+                eq: {
+                  name: "Bersani 1997",
+                  notes: "Il disco con Giudizi universali: pianoforte commovente a 1.2kHz, archi ariosi a 8.5kHz, assenza di risonanze a 260Hz e voce intima a 2.2kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              sb_loroscopo_speciale: {
+                label: "L'oroscopo speciale (2000)",
+                eq: {
+                  name: "Oroscopo Special",
+                  notes: "Premio della Critica a Sanremo (Replay): eleganza ritmica, contrabbasso morbido a 125Hz, tastiere raffinate e sillabazione vocale perfetta.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              sb_caramella_smog: {
+                label: "Caramella smog (2003)",
+                eq: {
+                  name: "Caramella Smog",
+                  notes: "Targa Tenco (Cattiva): produzione scura e sofisticata, basso denso a 55Hz, percussioni secche a 3.8kHz e timbrica vocale nitida a 2.1kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              sb_laldiqua: {
+                label: "L'aldiquà (2006)",
+                eq: {
+                  name: "L'aldiqua 2006",
+                  notes: "Include Lo scrutatore non votante: arrangiamenti acustici e fiati brillanti, cassa presente a 50Hz, calore del registro medio e voce chiara a 2.3kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              sb_manifesto_abusivo: {
+                label: "Manifesto abusivo (2009)",
+                eq: {
+                  name: "Manifesto Abusiv",
+                  notes: "Collaborazione con Lucio Dalla (Ferragosto): pop cameristico d'alta scuola, pianoforte cristallino, bassi vellutati a 130Hz e voce setosa.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 720, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              sb_nuvola_numero_nove: {
+                label: "Nuvola numero nove (2013)",
+                eq: {
+                  name: "Nuvola N 9",
+                  notes: "Disco luminoso e ottimista (En e Xanax): chitarre acustiche calde, archi moderni a 8kHz, solidità a 55Hz e voce accogliente a 2.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              sb_cinema_samuele: {
+                label: "Cinema Samuele (2020)",
+                eq: {
+                  name: "Cinema Samuele",
+                  notes: "Targa Tenco 2021: produzione elettronica e acustica cinematografica contemporanea, sub-kick a 45Hz, tessiture synth ariose a 15kHz e voce scolpita.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 1.0 }
                   ]
                 }
               }
@@ -45396,6 +54585,161 @@ const MUSIC_DATABASE = {
                 }
               }
             }
+          },
+          giorgio_moroder: {
+            label: "Giorgio Moroder",
+            eq: {
+              name: "Moroder Synth",
+              notes: "Il padre della disco elettronica e del synthwave: leggendario Moog bassline in ottavi a 52Hz, cassa 4/4 precisa e punchy a 125Hz, calore del vocoder e archi synth a 2200Hz, attenuazione asprezze a 6000Hz e scintillio su open hi-hat a 14000Hz.",
+              bands: [
+                { freq: 52, gain: 3.5, q: 1.2 },
+                { freq: 125, gain: 2, q: 1.3 },
+                { freq: 320, gain: 0.5, q: 1.0 },
+                { freq: 700, gain: -1, q: 1.2 },
+                { freq: 2200, gain: 2, q: 1.3 },
+                { freq: 4800, gain: 1.5, q: 1.4 },
+                { freq: 8800, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 3, q: 0.9 }
+              ]
+            },
+            albums: {
+              moroder_bubblegum: {
+                label: "That's Bubblegum - That's Giorgio (1969)",
+                eq: {
+                  name: "Bubblegum 1969",
+                  notes: "Gli albori pop psichedelici e proto-elettronici (Looky Looky): basso fuzz caldo a 65Hz, percussioni frizzanti a 150Hz, chitarre d'epoca a 450Hz, voce ariosa a 2400Hz e morbidezza a 11500Hz.",
+                  bands: [
+                    { freq: 65, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 1.5, q: 1.2 },
+                    { freq: 330, gain: 1, q: 1.0 },
+                    { freq: 450, gain: 1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.4 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 12500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              moroder_giorgio: {
+                label: "Giorgio (1970)",
+                eq: {
+                  name: "Giorgio 1970",
+                  notes: "Transizione euro-pop: calore a 60Hz per compensare il nastro analogico, kick secco a 140Hz, medi equilibrati a 800Hz, voce naturale a 2200Hz e rifinitura piatti a 12000Hz.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 800, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1, q: 1.4 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 12000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              moroder_knights_in_white_satin: {
+                label: "Knights in White Satin (1976)",
+                eq: {
+                  name: "Knights 1976",
+                  notes: "Disco sinfonica e synth analogici: cassa continua a 120Hz, corpo orchestrale d'archi a 280Hz, basso pulsante a 55Hz, sintetizzatori melodici a 2000Hz e riverberi spaziosi a 13500Hz.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 280, gain: 1.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 8600, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              moroder_from_here_to_eternity: {
+                label: "From Here to Eternity (1977)",
+                eq: {
+                  name: "Eternity 1977",
+                  notes: "Pietra miliare dell'elettronica (100% sintetizzatori): basso arp sequencer a 50Hz, kick elettronico secco a 130Hz, vocoder affilato a 2500Hz, pulizia a 600Hz e shimmer su frequenze altissime a 14500Hz.",
+                  bands: [
+                    { freq: 50, gain: 3.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.3 },
+                    { freq: 310, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 5000, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              moroder_midnight_express: {
+                label: "Midnight Express (1978)",
+                eq: {
+                  name: "Midnight Ex 1978",
+                  notes: "Colonna sonora Oscar pioniera con 'Chase': sequencer incalzante a 52Hz, cassa serrata a 125Hz, melodie di synth analogico taglienti a 2200Hz e percussioni metalliche a 8500Hz.",
+                  bands: [
+                    { freq: 52, gain: 3.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 290, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              moroder_e_mc2: {
+                label: "E=MC² (1979)",
+                eq: {
+                  name: "E=MC2 1979",
+                  notes: "Primo album interamente registrato in digitale: chiarezza pristina, basso computerizzato a 48Hz, kick cristallino a 115Hz, intonazione vocoder brillante a 2800Hz e trasparenza digitale senza fruscii a 15000Hz.",
+                  bands: [
+                    { freq: 48, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 320, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2800, gain: 2.5, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3.5, q: 0.8 }
+                  ]
+                }
+              },
+              moroder_scarface: {
+                label: "Scarface (1983)",
+                eq: {
+                  name: "Scarface 1983",
+                  notes: "Sound iconico synthwave '80s (Push It to the Limit, Tony's Theme): drum machine LinnDrum potente a 120Hz, sintetizzatori Roland Jupiter e Prophet a 350Hz, voce epica a 2100Hz e riverbero gated snare a 9000Hz.",
+                  bands: [
+                    { freq: 54, gain: 3, q: 1.1 },
+                    { freq: 120, gain: 2.5, q: 1.3 },
+                    { freq: 350, gain: 1, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2.5, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              moroder_deja_vu: {
+                label: "Déjà Vu (2015)",
+                eq: {
+                  name: "Deja Vu 2015",
+                  notes: "Ritorno EDM/Pop moderno con Britney Spears, Sia, Kylie Minogue: sub rotondo a 40Hz, punch cassa club a 110Hz, voci femminili ultra-presenti a 2600Hz e scintillio moderno a 15500Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.0 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.3 },
+                    { freq: 5200, gain: 1.5, q: 1.4 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15500, gain: 3, q: 0.8 }
+                  ]
+                }
+              }
+            }
           }
         }
       },
@@ -46177,6 +55521,127 @@ const MUSIC_DATABASE = {
                     { freq: 4200, gain: 2, q: 1.1 },
                     { freq: 8000, gain: 1, q: 1.0 },
                     { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          benny_benassi: {
+            label: "Benny Benassi",
+            eq: {
+              name: "Benassi Electro",
+              notes: "Pioniere dell'electro-house e del sidechain estremo: celebre basso a dente di sega compresso e distorto a 55Hz, kick dritto e secco a 125Hz, voce robotica/vocoder in risalto a 2400Hz, controllo del fango a 600Hz e charleston affilati a 13000Hz.",
+              bands: [
+                { freq: 55, gain: 3.5, q: 1.2 },
+                { freq: 125, gain: 2.5, q: 1.3 },
+                { freq: 310, gain: 0, q: 1.0 },
+                { freq: 600, gain: -1.5, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.3 },
+                { freq: 4600, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 13000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              benassi_hypnotica: {
+                label: "Hypnotica (2003)",
+                eq: {
+                  name: "Hypnotica 2003",
+                  notes: "La rivoluzione globale di 'Satisfaction' e 'Able to Love': basso ronzante a sega a 58Hz, kick secco da club a 130Hz, voce text-to-speech robotica a 2500Hz e piatti taglienti a 12500Hz.",
+                  bands: [
+                    { freq: 58, gain: 3.5, q: 1.2 },
+                    { freq: 130, gain: 2.5, q: 1.4 },
+                    { freq: 290, gain: -0.5, q: 1.0 },
+                    { freq: 550, gain: -2, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 12500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              benassi_subliminal: {
+                label: "Subliminal (2004)",
+                eq: {
+                  name: "Subliminal 2004",
+                  notes: "Evoluzione electro-clash e tech: sub compatto a 50Hz, punch cassa a 120Hz, synth taglienti a 2200Hz, attenuazione asprezze a 5000Hz e aria a 13500Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 320, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              benassi_phobia: {
+                label: "Phobia (2005)",
+                eq: {
+                  name: "Phobia 2005",
+                  notes: "Sound Benassi Bros (Every Single Day, Illusion): cassa rotonda a 115Hz, melodie vocali femminili potenti a 2600Hz, sub profondo a 48Hz e brillantezza da pista a 14000Hz.",
+                  bands: [
+                    { freq: 48, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              benassi_rock_n_rave: {
+                label: "Rock 'n' Rave (2008)",
+                eq: {
+                  name: "Rock n Rave 08",
+                  notes: "Incrocio esplosivo rock-elettronico e synth distorti: chitarre campionate a 400Hz, cassa massiccia a 110Hz, sub a 45Hz, lead sintetici mordenti a 2300Hz e scintillio a 13000Hz.",
+                  bands: [
+                    { freq: 45, gain: 3.5, q: 1.2 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 380, gain: 1, q: 1.1 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              benassi_electroman: {
+                label: "Electroman (2011)",
+                eq: {
+                  name: "Electroman 2011",
+                  notes: "Produzione EDM da stadio (Cinema ft. Gary Go, Beautiful People): sub-basso tellurico a 40Hz, kick slap a 125Hz, voce emotiva amplificata a 2100Hz e ariosità aperta da festival a 15000Hz.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2100, gain: 2.5, q: 1.3 },
+                    { freq: 5000, gain: 1.5, q: 1.4 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              benassi_danceaholic: {
+                label: "Danceaholic (2016)",
+                eq: {
+                  name: "Danceaholic 2016",
+                  notes: "Sound moderno crossover club e pop: sub controllato a 44Hz, kick caldo a 115Hz, synth melodici levigati a 2400Hz e trasparenza moderna ad alta definizione a 14500Hz.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 320, gain: 0, q: 1.0 },
+                    { freq: 720, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
                   ]
                 }
               }
@@ -47168,6 +56633,110 @@ const MUSIC_DATABASE = {
                     { freq: 3000, gain: 2.5, q: 1.3 },
                     { freq: 8500, gain: 1.5, q: 1.0 },
                     { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          robert_miles: {
+            label: "Robert Miles",
+            eq: {
+              name: "Miles DreamTranc",
+              notes: "Creatore del genere Dream House / Dream Trance: iconico pianoforte acustico con lungo delay valorizzato a 2200Hz, cassa 909 morbida e profonda a 115Hz, sub avvolgente a 48Hz, tappeti di synth atmosferici a 320Hz ed estensione aerea eterea a 14000Hz.",
+              bands: [
+                { freq: 48, gain: 3, q: 1.1 },
+                { freq: 115, gain: 2, q: 1.3 },
+                { freq: 320, gain: 1, q: 1.0 },
+                { freq: 700, gain: -1, q: 1.2 },
+                { freq: 2200, gain: 2.5, q: 1.3 },
+                { freq: 4600, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 3, q: 0.8 }
+              ]
+            },
+            albums: {
+              miles_dreamland: {
+                label: "Dreamland (1996)",
+                eq: {
+                  name: "Dreamland 1996",
+                  notes: "L'album simbolo (Children, Fable, One and One): pianoforte sognante a 2400Hz, cassa trance ipnotica a 120Hz, bassline scorrevole a 50Hz e code di riverbero spaziale a 14500Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              miles_23am: {
+                label: "23am (1997)",
+                eq: {
+                  name: "23am 1997",
+                  notes: "Evoluzione verso ambient, trip-hop e voci contemplative: kick morbido a 105Hz, calore del basso elettrico a 55Hz, voci raffinate a 2000Hz e texture acustiche limpide a 13000Hz.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.1 },
+                    { freq: 105, gain: 1.5, q: 1.2 },
+                    { freq: 350, gain: 1, q: 1.0 },
+                    { freq: 750, gain: -0.5, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              miles_organik: {
+                label: "Organik (2001)",
+                eq: {
+                  name: "Organik 2001",
+                  notes: "Sperimentazione world/elettronica con percussioni dal vivo e orchestra (ft. Trilok Gurtu e Bill Laswell): dinamica naturale a 45Hz, percussioni etniche a 250Hz e respiro sinfonico a 13500Hz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.0 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: 1.5, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 1.5, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.4 },
+                    { freq: 8600, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              },
+              miles_miles_gurtu: {
+                label: "Miles_Gurtu (2004)",
+                eq: {
+                  name: "Miles Gurtu 2004",
+                  notes: "Fusione jazz-elettronica con Trilok Gurtu: tabla e ritmi complessi a 350Hz, sub-basso controllato a 50Hz, piatti orientali scintillanti a 9500Hz ed equilibrio acustico hi-fi a 14000Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 350, gain: 1.5, q: 1.0 },
+                    { freq: 800, gain: -0.5, q: 1.2 },
+                    { freq: 2100, gain: 1.5, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.4 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              miles_th1rt3en: {
+                label: "Th1rt3en (2011)",
+                eq: {
+                  name: "Th1rt3en 2011",
+                  notes: "Ultimo album in studio, fusione di post-rock, progressive ed elettronica: chitarre elettriche corpose a 300Hz, batteria rock potente a 110Hz, sub a 42Hz e chitarre spaziali a 12500Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.1 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 1, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 12500, gain: 2, q: 0.9 }
                   ]
                 }
               }
@@ -48490,6 +58059,371 @@ const MUSIC_DATABASE = {
                     { freq: 3600, gain: 2, q: 1.2 },
                     { freq: 9000, gain: 2, q: 1.2 },
                     { freq: 14000, gain: 2, q: 1.1 }
+                  ]
+                }
+              }
+            }
+          },
+          meduza: {
+            label: "Meduza",
+            eq: {
+              name: "Meduza DeepHouse",
+              notes: "Pionieri mondiali della dark/deep house contemporanea: punch percussivo calibrato a 120Hz, sub rolling bass a 44Hz, voce soul ed emotiva centrata a 2200Hz, controllo del mid-fango a 600Hz e scintillio hi-hats da club a 14000Hz.",
+              bands: [
+                { freq: 44, gain: 3.5, q: 1.1 },
+                { freq: 120, gain: 2, q: 1.3 },
+                { freq: 300, gain: 0, q: 1.0 },
+                { freq: 600, gain: -1.5, q: 1.3 },
+                { freq: 2200, gain: 2, q: 1.3 },
+                { freq: 4800, gain: 1.5, q: 1.4 },
+                { freq: 9200, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 3, q: 0.8 }
+              ]
+            },
+            albums: {
+              meduza_piece_of_your_heart: {
+                label: "Piece of Your Heart (2019)",
+                eq: {
+                  name: "Piece Heart 2019",
+                  notes: "La hit globale di svolta con Goodboys: cassa tech-house rotonda a 115Hz, rolling sub-bass potente a 42Hz, drop vocal chopped a 2400Hz e aria a 13500Hz.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              meduza_lose_control: {
+                label: "Lose Control (2019)",
+                eq: {
+                  name: "Lose Control 19",
+                  notes: "Collaborazione con Becky Hill: sub avvolgente a 40Hz, kick marcato a 120Hz, voce femminile intensa a 2600Hz e synth atmosferico a 14000Hz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 310, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              meduza_paradise: {
+                label: "Paradise (2020)",
+                eq: {
+                  name: "Paradise 2020",
+                  notes: "Collaborazione con Dermot Kennedy: contrasto tra la voce folk-graffiata a 1900Hz e il potente drop deep-house a 45Hz, kick punchy a 125Hz e ariosità a 15000Hz.",
+                  bands: [
+                    { freq: 45, gain: 3.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 330, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 1900, gain: 2.5, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9400, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              meduza_tell_it_to_my_heart: {
+                label: "Tell It to My Heart (2021)",
+                eq: {
+                  name: "Tell It Heart 21",
+                  notes: "Featuring Hozier: voce calda e profonda a 1800Hz, linea di basso club sinuosa a 44Hz, punch compatto a 115Hz e riverbero sui synth a 13500Hz.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 720, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              meduza_bad_memories: {
+                label: "Bad Memories (2022)",
+                eq: {
+                  name: "Bad Memories 22",
+                  notes: "Dark house ipnotica con James Carter ed Elley Duhé: riff di chitarra misterioso a 350Hz, sub cupo a 42Hz, kick percussivo a 125Hz e brillantezza a 14500Hz.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 350, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              meduza_phone: {
+                label: "Phone (2023)",
+                eq: {
+                  name: "Phone 2023",
+                  notes: "Featuring Sam Tompkins ed Em Beihold: groove house moderno, sub compatto a 45Hz, slap kick a 120Hz, chiarezza vocale raddoppiata a 2500Hz e top end frizzante a 15000Hz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9400, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              meduza_upside_down: {
+                label: "Upside Down (2023)",
+                eq: {
+                  name: "Upside Down 2023",
+                  notes: "Sound clubbing energico e underground: sub a 40Hz monolitico, cassa techno-house martellante a 110Hz, synth acid a 2100Hz e charleston aperti a 13500Hz.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.1 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 320, gain: -0.5, q: 1.0 },
+                    { freq: 600, gain: -1.5, q: 1.3 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 5000, gain: 1.5, q: 1.4 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      italo_dance: {
+        label: "Italo Dance & Eurodance",
+        eq: {
+          name: "Italo Dance EQ",
+          notes: "Cassa dance anni 90/2000 martellante a 50Hz, riff di synth eurodance e voce brillante",
+          bands: [
+            { freq: 50, gain: 4, q: 1.3 },
+            { freq: 125, gain: 2, q: 1.2 },
+            { freq: 250, gain: -1, q: 1.3 },
+            { freq: 750, gain: 1, q: 1.1 },
+            { freq: 2200, gain: 2, q: 1.4 },
+            { freq: 4500, gain: 2, q: 1.3 },
+            { freq: 8500, gain: 2, q: 1.2 },
+            { freq: 14500, gain: 2, q: 1.0 }
+          ]
+        },
+        artists: {
+          gigi_dagostino: {
+            label: "Gigi D'Agostino",
+            eq: {
+              name: "Gigi DAg DAg",
+              notes: "L'inventore dell'Italodance e del Lento Violento: cassa rotonda e martellante a 110Hz con punch netto, sub avvolgente a 50Hz, synth lead euforici a dente di sega a 2200Hz, medi caldi a 400Hz e brillantezza aerea su vocoder e piatti a 13500Hz.",
+              bands: [
+                { freq: 50, gain: 3.5, q: 1.1 },
+                { freq: 110, gain: 3, q: 1.3 },
+                { freq: 310, gain: 0.5, q: 1.0 },
+                { freq: 700, gain: -1, q: 1.2 },
+                { freq: 2200, gain: 2.5, q: 1.3 },
+                { freq: 4800, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              gigi_journey_into_space: {
+                label: "A Journey Into Space (1996)",
+                eq: {
+                  name: "Journey 1996",
+                  notes: "Progressive trance mediterranea degli esordi: sub scorrevole a 52Hz, cassa 909 a 125Hz, arpeggi melodici spaziosi a 1800Hz, atmosfera ipnotica a 4500Hz e hi-hats analogici a 12000Hz.",
+                  bands: [
+                    { freq: 52, gain: 3, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 1800, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 12000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              gigi_amour_toujours: {
+                label: "L'Amour Toujours (1999)",
+                eq: {
+                  name: "Amour Toujours99",
+                  notes: "L'apice dell'Italodance mondiale (Bla Bla Bla, The Riddle, L'Amour Toujours): cassa gommosa e penetrante a 115Hz, sub a 48Hz, hook vocale pitchato a 2400Hz e synth saw euforici a 14000Hz.",
+                  bands: [
+                    { freq: 48, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 3, q: 1.3 },
+                    { freq: 320, gain: 0, q: 1.0 },
+                    { freq: 720, gain: -1.5, q: 1.3 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              gigi_tecno_fes: {
+                label: "Tecno Fes (2000)",
+                eq: {
+                  name: "Tecno Fes 2000",
+                  notes: "Sound da festival da ballo: punch massiccio a 120Hz, sub a 50Hz, vocal sample filtrati a 1900Hz, rimbalzo del rullante a 4600Hz e apertura sulle alte a 13000Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.3 },
+                    { freq: 290, gain: 0.5, q: 1.0 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              gigi_amour_toujours_ii: {
+                label: "L'Amour Toujours II (2004)",
+                eq: {
+                  name: "Amour Toujours 2",
+                  notes: "Doppio album con anime acustica e da club (Silence): sub corposo a 45Hz, kick a 110Hz, chitarre acustiche e archi caldi a 350Hz, vocal presence a 2100Hz e ariosità a 14500Hz.",
+                  bands: [
+                    { freq: 45, gain: 3.5, q: 1.1 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 350, gain: 1, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              gigi_disco_tanzen: {
+                label: "Disco Tanzen (2005)",
+                eq: {
+                  name: "Disco Tanzen 05",
+                  notes: "La genesi del Lento Violento: bassi a bassa velocità e altissima distorsione a 55Hz, cassa cupa e pesante a 100Hz, suoni ruvidi a 1600Hz e piatti secchi a 12500Hz.",
+                  bands: [
+                    { freq: 55, gain: 4, q: 1.1 },
+                    { freq: 100, gain: 3, q: 1.2 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 1600, gain: 2, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.4 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 12500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              gigi_some_experiments: {
+                label: "Some Experiments (2006)",
+                eq: {
+                  name: "Experiments 06",
+                  notes: "Sperimentazioni downtempo, pop e dance d'autore: sub caldo a 48Hz, kick profondo a 105Hz, voci e pianoforti a 2300Hz, attenuazione risonanze a 750Hz e scintillio a 13500Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 105, gain: 2, q: 1.3 },
+                    { freq: 330, gain: 0.5, q: 1.0 },
+                    { freq: 750, gain: -1, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4700, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              gigi_i_wonder_why: {
+                label: "I Wonder Why (2005)",
+                eq: {
+                  name: "Wonder Why 2005",
+                  notes: "Capolavoro melodico lento e passionale: cassa lenta a 100bpm con sub marcato a 52Hz, punch a 115Hz, vocal lead passionale a 2000Hz e code d'ambiente a 14000Hz.",
+                  bands: [
+                    { freq: 52, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 320, gain: 0.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2000, gain: 2.5, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          eiffel_65: {
+            label: "Eiffel 65",
+            eq: {
+              name: "Eiffel 65 Euro",
+              notes: "Icone mondiali dell'Eurodance italiana: celebre voce vocoderizzata/auto-tune ante litteram a 2400Hz, cassa dance in quattro solida e rotonda a 120Hz, sub a 48Hz, synth euro-trance euforici a 4800Hz e hi-hats frizzanti a 13500Hz.",
+              bands: [
+                { freq: 48, gain: 3.5, q: 1.1 },
+                { freq: 120, gain: 2.5, q: 1.3 },
+                { freq: 310, gain: 0, q: 1.0 },
+                { freq: 680, gain: -1.5, q: 1.3 },
+                { freq: 2400, gain: 2.5, q: 1.3 },
+                { freq: 4800, gain: 1.5, q: 1.4 },
+                { freq: 9000, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              eiffel_europop: {
+                label: "Europop (1999)",
+                eq: {
+                  name: "Europop 1999",
+                  notes: "Successo planetario multi-platino (Blue Da Ba Dee, Move Your Body, Too Much of Heaven): cassa Eurodance saltellante a 118Hz, sub a 46Hz, voce robotica di Jeffrey Jey a 2500Hz e synth catchy a 14000Hz.",
+                  bands: [
+                    { freq: 46, gain: 3.5, q: 1.1 },
+                    { freq: 118, gain: 3, q: 1.3 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -1.5, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4900, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              eiffel_contact: {
+                label: "Contact! (2001)",
+                eq: {
+                  name: "Contact 2001",
+                  notes: "Sound futuristico e pop-dance (Lucky, 80's Stars, Back in Time): kick percussivo a 125Hz, sub compatto a 50Hz, pianoforte eurodance a 350Hz, voce pulita e vocoder a 2300Hz e apertura a 13000Hz.",
+                  bands: [
+                    { freq: 50, gain: 3, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 350, gain: 0.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 13000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              eiffel_eiffel_65: {
+                label: "Eiffel 65 (2003)",
+                eq: {
+                  name: "Eiffel 65 2003",
+                  notes: "L'album in lingua italiana (Quelli che non hanno età, Viaggia insieme a me, Una notte e forse mai più): cassa potente a 115Hz, sub avvolgente a 44Hz, calore pop-rock a 280Hz, cantato italiano nitido a 2100Hz e aria a 14500Hz.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 720, gain: -1, q: 1.2 },
+                    { freq: 2100, gain: 2.5, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.8 }
                   ]
                 }
               }
@@ -53292,6 +63226,161 @@ const MUSIC_DATABASE = {
                     { freq: 4200, gain: -1, q: 1.3 },
                     { freq: 9000, gain: 2, q: 1.2 },
                     { freq: 15500, gain: 2, q: 1.1 }
+                  ]
+                }
+              }
+            }
+          },
+          ennio_morricone: {
+            label: "Ennio Morricone",
+            eq: {
+              name: "Morricone Cinema",
+              notes: "Master cinematico orchestrale: estensione dinamica senza compressione, calore analogico sui contrabbassi e timpani a 55Hz, corpo d'archi e legni a 320Hz, brillantezza su tromba solista, fischi e voci corali a 2800Hz e aria tridimensionale a 13000Hz.",
+              bands: [
+                { freq: 55, gain: 2, q: 1.0 },
+                { freq: 140, gain: 1.5, q: 1.2 },
+                { freq: 320, gain: 1.5, q: 1.1 },
+                { freq: 650, gain: -0.5, q: 1.2 },
+                { freq: 2800, gain: 2, q: 1.3 },
+                { freq: 4800, gain: 1.5, q: 1.4 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 13000, gain: 2.5, q: 0.8 }
+              ]
+            },
+            albums: {
+              morricone_pugno_dollari: {
+                label: "Per un pugno di dollari (1964)",
+                eq: {
+                  name: "Pugno Doll 1964",
+                  notes: "Nascita dello spaghetti western: compensazione del nastro d'epoca a 60Hz, chitarra elettrica twang e marranzano a 380Hz, tromba solista squillante a 2600Hz e fischio iconico di Alessandro Alessandroni a 7500Hz.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.1 },
+                    { freq: 150, gain: 1.5, q: 1.2 },
+                    { freq: 380, gain: 1.5, q: 1.0 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2600, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.4 },
+                    { freq: 7500, gain: 2, q: 1.1 },
+                    { freq: 12500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              morricone_buono_brutto_cattivo: {
+                label: "Il buono, il brutto, il cattivo (1966)",
+                eq: {
+                  name: "Buono Brutto 66",
+                  notes: "Colonna sonora leggendaria: l'urlo del coyote e cori a 2400Hz, chitarra acustica solare a 300Hz, bassi orchestrali a 58Hz, piatti e campana a 8000Hz ed estensione dell'estasi dell'oro a 13500Hz.",
+                  bands: [
+                    { freq: 58, gain: 2, q: 1.1 },
+                    { freq: 140, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: 1.5, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.4 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              },
+              morricone_cera_una_volta_west: {
+                label: "C'era una volta il West (1968)",
+                eq: {
+                  name: "Cera West 1968",
+                  notes: "L'armonica di Franco De Gemini e il soprano di Edda Dell'Orso: armonica lacerante a 3200Hz, voce soprano eterea ed espansiva a 2200Hz con riverbero d'aria a 14000Hz, calore d'archi a 260Hz e profondità a 52Hz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.0 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: 1.5, q: 1.1 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.3 },
+                    { freq: 3200, gain: 2, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              morricone_giu_la_testa: {
+                label: "Giù la testa (1971)",
+                eq: {
+                  name: "Giu La Testa 71",
+                  notes: "Sperimentazione melodica con 'Sean Sean': mandolino e sintetizzatori vintage a 450Hz, calore del basso a 55Hz, presenza corale e voce lirica a 2500Hz e rifinitura d'ambiente a 13000Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 145, gain: 1.5, q: 1.2 },
+                    { freq: 320, gain: 1, q: 1.1 },
+                    { freq: 450, gain: 1, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1, q: 1.4 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              morricone_novecento: {
+                label: "Novecento (1976)",
+                eq: {
+                  name: "Novecento 1976",
+                  notes: "Affresco sinfonico bertolucciano: corpo d'archi imponente a 280Hz, timpani e gran cassa a 50Hz, calore degli ottoni a 1500Hz, limpidezza sui violini solisti a 4200Hz e respiro teatrale a 13500Hz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.0 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 2, q: 1.0 },
+                    { freq: 650, gain: 0, q: 1.2 },
+                    { freq: 1500, gain: 1.5, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.4 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.8 }
+                  ]
+                }
+              },
+              morricone_mission: {
+                label: "The Mission (1986)",
+                eq: {
+                  name: "The Mission 1986",
+                  notes: "L'oboe di Gabriel e percussioni indigene: oboe solista caldo e poetico a 2100Hz, tamburi tribali profondi a 48Hz, coro liturgico a 3500Hz, flauto di pan a 1200Hz e riverbero celestiale a 14500Hz.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 310, gain: 1, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2100, gain: 2.5, q: 1.3 },
+                    { freq: 3500, gain: 2, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              morricone_cinema_paradiso: {
+                label: "Nuovo Cinema Paradiso (1988)",
+                eq: {
+                  name: "Paradiso 1988",
+                  notes: "Melodia nostalgica per archi e pianoforte: pianoforte morbido a 260Hz, violini carichi di sentimento a 2200Hz, basso d'accompagnamento vellutato a 55Hz, intimità a 4500Hz e trasparenza a 13000Hz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.1 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: 2, q: 1.0 },
+                    { freq: 680, gain: 0, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.4 },
+                    { freq: 8800, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              },
+              morricone_hateful_eight: {
+                label: "The Hateful Eight (2015)",
+                eq: {
+                  name: "Hateful 8 2015",
+                  notes: "Colonna sonora premio Oscar registrata ad Abbey Road: fagotto controfagotto minaccioso nei sub a 42Hz, percussioni tesissime a 110Hz, tensione strisciante a 600Hz, ottoni cupi a 2400Hz e dinamica moderna ultra-estesa a 15000Hz.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.0 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 1, q: 1.1 },
+                    { freq: 600, gain: -1, q: 1.3 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.4 },
+                    { freq: 9200, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.8 }
                   ]
                 }
               }
