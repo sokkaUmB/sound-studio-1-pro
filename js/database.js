@@ -1,6 +1,6 @@
 ﻿// js/database.js - Surgically Calibrated PEQ Database for Nothing X
-// Catalogo ampliato: Pietre miliari mondiali + Musica italiana (Cantautori, Rock, Rap, Trap, Dance, Colonne Sonore) + Elettronica, Jazz, Metal, Pop
-// Totale Artisti: 503 | Totale Album in Studio: 3105 | Profili PEQ Calibrati: 3608
+// Catalogo ampliato: Superstelle Mondiali & Leggende Eterne + Musica Italiana + Elettronica, Jazz, Metal, Pop, Rock, Rap, Soul, Reggae
+// Totale Artisti: 551 | Totale Album in Studio: 3302 | Profili PEQ Calibrati: 3853
 const MUSIC_DATABASE = {
   metal: {
     label: "Metal",
@@ -23917,6 +23917,127 @@ const MUSIC_DATABASE = {
                 }
               }
             }
+          },
+          coldplay: {
+            label: "Coldplay",
+            eq: {
+              name: "Coldplay Master",
+              notes: "Profilo per il sound da stadio epico e anthemico dei Coldplay: sub-kick a 50Hz, calore del pianoforte a 140Hz, dinamica della chitarra di Jonny a 2.2kHz e ariosità a 14kHz.",
+              bands: [
+                { freq: 50, gain: 2, q: 1.2 },
+                { freq: 140, gain: 2, q: 1.2 },
+                { freq: 260, gain: 0.5, q: 1.0 },
+                { freq: 600, gain: -0.5, q: 1.2 },
+                { freq: 2200, gain: 2, q: 1.3 },
+                { freq: 4200, gain: 1, q: 1.2 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              parachutes: {
+                label: "Parachutes (2000)",
+                eq: {
+                  name: "Parachutes Warm",
+                  notes: "La calda intimità acustica di Yellow e Trouble: corpo morbido delle chitarre acustiche e rullante a 150Hz, calore analogico e Chris Martin vicino al microfono a 2.4kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 150, gain: 2.5, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              a_rush_of_blood_to_the_head: {
+                label: "A Rush of Blood to the Head (2002)",
+                eq: {
+                  name: "Rush Of Blood",
+                  notes: "Il capolavoro rock con The Scientist, Clocks e In My Place: martelletti del pianoforte scolpiti a 135Hz, chitarre riverberate epiche a 2.5kHz e piatti spaziali a 14kHz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 620, gain: -0.5, q: 1.2 },
+                    { freq: 2500, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              x_and_y: {
+                label: "X&Y (2005)",
+                eq: {
+                  name: "X&Y Space Rock",
+                  notes: "Sonorità spaziali ed elettro-rock (Fix You, Speed of Sound): sub organico a 45Hz per il celebre organo, kick maestoso, chitarre distorte a 2.2kHz ed espansione aerea.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.3 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.2 },
+                    { freq: 8400, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              viva_la_vida: {
+                label: "Viva la Vida or Death and All His Friends (2008)",
+                eq: {
+                  name: "Viva La Vida EQ",
+                  notes: "La magnifica produzione orchestrale con Brian Eno: timpani e archi pulsanti a 120Hz, campane ed effetti ambientali, melodia gloriosa a 2.6kHz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 700, gain: 0.5, q: 1.1 },
+                    { freq: 2600, gain: 2, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              ghost_stories: {
+                label: "Ghost Stories (2014)",
+                eq: {
+                  name: "Ghost Stories EQ",
+                  notes: "Atmosfere notturne, ambient ed elettroniche (Magic, A Sky Full of Stars): sub pulsante a 42Hz, chitarra e pianoforte intimi a 140Hz, voce sussurrata a 2.3kHz.",
+                  bands: [
+                    { freq: 42, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 260, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -0.5, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              music_of_the_spheres: {
+                label: "Music of the Spheres (2021)",
+                eq: {
+                  name: "Music Of Spheres",
+                  notes: "Spettacolo pop futuristico prodotto da Max Martin (My Universe, Higher Power): punch ritmico modernissimo a 50Hz, synth bass a 115Hz, brillantezza scintillante a 15kHz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -0.5, q: 1.2 },
+                    { freq: 680, gain: 0, q: 1.0 },
+                    { freq: 2700, gain: 2.5, q: 1.4 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
           }
         }
       },
@@ -30234,6 +30355,1608 @@ const MUSIC_DATABASE = {
                     { freq: 4000, gain: 1.5, q: 1.3 },
                     { freq: 8800, gain: 2, q: 1.1 },
                     { freq: 14000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      classic_rock: {
+        label: "Classic Rock & Psychedelic Legends",
+        eq: {
+          name: "Classic Rock",
+          notes: "Calore analogico a nastro, apertura dinamica della batteria e corpo chitarristico vintage",
+          bands: [
+            { freq: 50, gain: 2, q: 1.1 },
+            { freq: 130, gain: 2, q: 1.2 },
+            { freq: 280, gain: 0, q: 1.1 },
+            { freq: 750, gain: 1, q: 1.3 },
+            { freq: 2200, gain: 2, q: 1.2 },
+            { freq: 4200, gain: 1, q: 1.2 },
+            { freq: 8000, gain: 2, q: 1.1 },
+            { freq: 14000, gain: 1, q: 0.9 }
+          ]
+        },
+        artists: {
+          the_beatles: {
+            label: "The Beatles",
+            eq: {
+              name: "The Beatles Sig",
+              notes: "Warm Abbey Road analog balance: Hofner and Rickenbacker bass warmth, rich acoustic guitar body, lush multi-part vocal harmonies, and open EMI console tape sheen.",
+              bands: [
+                { freq: 45, gain: 1.5, q: 1.0 },
+                { freq: 120, gain: 1.5, q: 1.2 },
+                { freq: 280, gain: -0.5, q: 1.1 },
+                { freq: 650, gain: 0.5, q: 1.2 },
+                { freq: 1800, gain: 1.5, q: 1.3 },
+                { freq: 3800, gain: 1, q: 1.2 },
+                { freq: 7500, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 1, q: 0.8 }
+              ]
+            },
+            albums: {
+              rubber_soul: {
+                label: "Rubber Soul (1965)",
+                eq: {
+                  name: "Rubber Soul Warm",
+                  notes: "Folk-rock transition tuning: warm low-end definition for McCartney basslines, rich acoustic body on Norwegian Wood, and silky top end for vocal harmonies.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.0 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 260, gain: 0, q: 1.0 },
+                    { freq: 700, gain: 1, q: 1.1 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 3600, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1, q: 1.0 },
+                    { freq: 13500, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              revolver: {
+                label: "Revolver (1966)",
+                eq: {
+                  name: "Revolver Psych",
+                  notes: "Psychedelic studio innovation: punchy Taxman bass, horn and backwards guitar texture separation, and Lennon Leslie-cabinet vocal presence.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: -0.5, q: 1.2 },
+                    { freq: 600, gain: 1, q: 1.1 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              sgt_pepper: {
+                label: "Sgt. Pepper's Lonely Hearts Club Band (1967)",
+                eq: {
+                  name: "Sgt Pepper Hall",
+                  notes: "Orchestral psychedelic masterpiece: sub depth for A Day in the Life crescendo, clean 4-track decluttering, brass warmth, and hall decay air.",
+                  bands: [
+                    { freq: 40, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: -1, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              the_white_album: {
+                label: "The Beatles (White Album) (1968)",
+                eq: {
+                  name: "White Album Raw",
+                  notes: "Eclectic and raw analog rock: sludge bass on Helter Skelter, intimate acoustic clarity on Blackbird, and cutting bite for fuzz guitars on Revolution.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.0 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.1 },
+                    { freq: 650, gain: 0.5, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              abbey_road: {
+                label: "Abbey Road (1969)",
+                eq: {
+                  name: "Abbey Road Tape",
+                  notes: "Peak solid-state TG12345 console fidelity: deep bass authority on Come Together, sweet sustain on Something, and silky audiophile top-end air.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 240, gain: -0.5, q: 1.0 },
+                    { freq: 800, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 9500, gain: 2, q: 1.0 },
+                    { freq: 15500, gain: 2, q: 0.8 }
+                  ]
+                }
+              },
+              let_it_be: {
+                label: "Let It Be (1970)",
+                eq: {
+                  name: "Let It Be Live",
+                  notes: "Rooftop live vitality and Spector wall-of-sound: solid low-end foundation, Billy Preston electric piano warmth, cutting lead solos, and string shimmer.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.0 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -0.5, q: 1.1 },
+                    { freq: 600, gain: 1, q: 1.2 },
+                    { freq: 1700, gain: 1.5, q: 1.3 },
+                    { freq: 3500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          the_rolling_stones: {
+            label: "The Rolling Stones",
+            eq: {
+              name: "Stones Gritty",
+              notes: "Authentic roots rock drive: punchy kick, solid Bill Wyman bass foundation, open-G Telecaster snarl, Charlie Watts snare bite, and tape air.",
+              bands: [
+                { freq: 45, gain: 1.5, q: 1.1 },
+                { freq: 120, gain: 2, q: 1.2 },
+                { freq: 260, gain: -0.5, q: 1.1 },
+                { freq: 650, gain: 1, q: 1.2 },
+                { freq: 1800, gain: 1.5, q: 1.3 },
+                { freq: 3600, gain: 1.5, q: 1.2 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 1, q: 0.8 }
+              ]
+            },
+            albums: {
+              beggars_banquet: {
+                label: "Beggars Banquet (1968)",
+                eq: {
+                  name: "Beggars Acoustic",
+                  notes: "Acoustic blues and country-rock bite: warm upright bass resonance, overdriven acoustic guitars on Street Fighting Man, conga slaps, and slide sheen.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.0 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 700, gain: 1.5, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1, q: 1.0 },
+                    { freq: 13000, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              let_it_bleed: {
+                label: "Let It Bleed (1969)",
+                eq: {
+                  name: "Let It Bleed EQ",
+                  notes: "Epic hard-blues tension: deep timpani thud, chunky rhythm acoustics on Gimme Shelter, Merry Clayton vocal dynamics, and choir brilliance.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 115, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: -0.5, q: 1.1 },
+                    { freq: 600, gain: 1, q: 1.2 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              sticky_fingers: {
+                label: "Sticky Fingers (1971)",
+                eq: {
+                  name: "Sticky Blues EQ",
+                  notes: "Muscle Shoals swampy magic: fat bass foundation, Mick Taylor melodic Les Paul warmth, expressive vocal nuance on Wild Horses, and Bobby Keys sax bite.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 240, gain: -0.5, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.2 },
+                    { freq: 1800, gain: 1.5, q: 1.3 },
+                    { freq: 3500, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              exile_on_main_st: {
+                label: "Exile on Main St. (1972)",
+                eq: {
+                  name: "Exile Basement",
+                  notes: "Nellcote basement raw grit: murky sub weight, dense analog rock warmth, vocal cut through multi-layered horns, and saturated rhythm guitars.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.0 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.1 },
+                    { freq: 650, gain: 1, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              some_girls: {
+                label: "Some Girls (1978)",
+                eq: {
+                  name: "Some Girls Funk",
+                  notes: "NYC disco and punk fusion: tight sub-bass kick on Miss You, scooped mid clarity, punchy snare crack, and razor-sharp disco hi-hat sizzle.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.1 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -1, q: 1.2 },
+                    { freq: 800, gain: 1, q: 1.2 },
+                    { freq: 2200, gain: 1.5, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          led_zeppelin: {
+            label: "Led Zeppelin",
+            eq: {
+              name: "Led Zep Master",
+              notes: "Thunderous hard rock authority: Bonham 26-inch bass drum boom, John Paul Jones bass solidity, Jimmy Page Les Paul crunch, and soaring Plant vocal cut.",
+              bands: [
+                { freq: 40, gain: 2.5, q: 1.1 },
+                { freq: 115, gain: 2, q: 1.2 },
+                { freq: 250, gain: -0.5, q: 1.1 },
+                { freq: 700, gain: 1, q: 1.2 },
+                { freq: 2000, gain: 2, q: 1.3 },
+                { freq: 3800, gain: 1.5, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 15000, gain: 1.5, q: 0.8 }
+              ]
+            },
+            albums: {
+              led_zeppelin_i: {
+                label: "Led Zeppelin I (1969)",
+                eq: {
+                  name: "Zep I Blues Raw",
+                  notes: "Heavy blues-rock explosion: powerful bass definition on Dazed and Confused, bowed guitar midrange harmonics, and explosive room ambiance.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 650, gain: 1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              led_zeppelin_ii: {
+                label: "Led Zeppelin II (1969)",
+                eq: {
+                  name: "Zep II Hard Riff",
+                  notes: "Overdriven riff power: massive Whole Lotta Love kick and theremin sweeps, driving Heartbreaker bass riffs, and Bonham Moby Dick snare snap.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.1 },
+                    { freq: 110, gain: 2.5, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 800, gain: 1.5, q: 1.2 },
+                    { freq: 2000, gain: 1.5, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              led_zeppelin_iv: {
+                label: "Led Zeppelin IV (1971)",
+                eq: {
+                  name: "Zep IV Stairway",
+                  notes: "Headley Grange stone hall resonance: When the Levee Breaks compressed drum boom, acoustic mandolin clarity, and soaring Stairway solo bite.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 240, gain: -1, q: 1.1 },
+                    { freq: 600, gain: 1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15500, gain: 2, q: 0.8 }
+                  ]
+                }
+              },
+              houses_of_the_holy: {
+                label: "Houses of the Holy (1973)",
+                eq: {
+                  name: "Houses Holy Vibe",
+                  notes: "Dynamic sonic exploration: reggae-funk bounce on D'yer Mak'er, lush Mellotron on The Rain Song, and crystalline arpeggio highs on The Ocean.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.2 },
+                    { freq: 1900, gain: 1.5, q: 1.3 },
+                    { freq: 4200, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              physical_graffiti: {
+                label: "Physical Graffiti (1975)",
+                eq: {
+                  name: "Physical Heavy",
+                  notes: "Monumental double-album depth: colossal Kashmir drum thud and Moroccan strings, Clavinet funk on Trampled Under Foot, and cutting slide guitar.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -0.5, q: 1.1 },
+                    { freq: 700, gain: 1.5, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 3900, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          the_doors: {
+            label: "The Doors",
+            eq: {
+              name: "Doors Sunset EQ",
+              notes: "Sunset Sound psychedelic warmth: Manzarek Rhodes piano bass, swirling Vox Continental organ, Morrison baritone presence, and jazz brush clarity.",
+              bands: [
+                { freq: 45, gain: 1.5, q: 1.0 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 280, gain: 0, q: 1.1 },
+                { freq: 650, gain: 1, q: 1.2 },
+                { freq: 1800, gain: 2, q: 1.3 },
+                { freq: 3600, gain: 1.5, q: 1.2 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 1, q: 0.8 }
+              ]
+            },
+            albums: {
+              the_doors: {
+                label: "The Doors (1967)",
+                eq: {
+                  name: "Doors Debut 67",
+                  notes: "Landmark debut calibration: bossa bass pulse on Break On Through, psychedelic organ whirl on Light My Fire, and dramatic spoken vocal focus on The End.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.0 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.2 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              strange_days: {
+                label: "Strange Days (1967)",
+                eq: {
+                  name: "Strange Days",
+                  notes: "Carnival noir and early Moog synthesizer textures: punchy session bass on People Are Strange, haunting guitar slide, and reedy organ highs.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 750, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3500, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              morrison_hotel: {
+                label: "Morrison Hotel (1970)",
+                eq: {
+                  name: "Morrison Hotel",
+                  notes: "Hard-hitting barroom blues: punchy kick and Lonnie Mack bass on Roadhouse Blues, blues harp resonance, and Morrison raspy, whiskey vocal growl.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 1.5, q: 1.2 },
+                    { freq: 1800, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              la_woman: {
+                label: "L.A. Woman (1971)",
+                eq: {
+                  name: "L.A. Woman Blues",
+                  notes: "Organic blues workshop intimacy: Jerry Scheff walking bass, Rhodes water-drop vibrato, and rain storm thunder realism on Riders on the Storm.",
+                  bands: [
+                    { freq: 40, gain: 2, q: 1.1 },
+                    { freq: 110, gain: 2.5, q: 1.2 },
+                    { freq: 240, gain: -0.5, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.2 },
+                    { freq: 1700, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          jimi_hendrix: {
+            label: "Jimi Hendrix",
+            eq: {
+              name: "Hendrix Voodoo",
+              notes: "Pioneering electric guitar wizardry: sub kick support for Mitch Mitchell jazz fills, Stratocaster single-coil richness, Marshall Plexi fuzz, and phase air.",
+              bands: [
+                { freq: 45, gain: 2, q: 1.1 },
+                { freq: 120, gain: 1.5, q: 1.2 },
+                { freq: 260, gain: -0.5, q: 1.1 },
+                { freq: 750, gain: 1.5, q: 1.2 },
+                { freq: 2200, gain: 2, q: 1.3 },
+                { freq: 4000, gain: 1.5, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 14500, gain: 1.5, q: 0.8 }
+              ]
+            },
+            albums: {
+              are_you_experienced: {
+                label: "Are You Experienced (1967)",
+                eq: {
+                  name: "Experienced 67",
+                  notes: "Debut psychedelic hard rock: driving bass rhythm on Purple Haze and Fire, Fuzz Face clipping crunch on Foxey Lady, and chiming clean Strat harmonics.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.0 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              axis_bold_as_love: {
+                label: "Axis: Bold as Love (1967)",
+                eq: {
+                  name: "Axis Bold Fuzz",
+                  notes: "Lush soul-balladry and revolutionary stereo tape flanging: warm bass foundation on Little Wing, intimate vocal presence, and crystal top end.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 2, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              electric_ladyland: {
+                label: "Electric Ladyland (1968)",
+                eq: {
+                  name: "Elec Ladyland",
+                  notes: "Double-album sonic tour-de-force: deep dub-like sub bass, Steve Winwood Hammond B3 on Voodoo Chile, soaring Watchtower solos, and 3D panning brilliance.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 240, gain: -0.5, q: 1.1 },
+                    { freq: 800, gain: 1.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15500, gain: 2, q: 0.8 }
+                  ]
+                }
+              },
+              band_of_gypsys: {
+                label: "Band of Gypsys (1970)",
+                eq: {
+                  name: "Band of Gypsys",
+                  notes: "Live funk-rock intensity at Fillmore East: heavy Buddy Miles kick bombs, Billy Cox locked bass groove, and agonized guitar dive-bombs on Machine Gun.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.1 },
+                    { freq: 110, gain: 2.5, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          david_bowie: {
+            label: "David Bowie",
+            eq: {
+              name: "Bowie Chameleon",
+              notes: "Versatile art-rock and glam balance: solid rhythmic core, Mick Ronson guitar crunch, Bowie theatrical vocal range from baritone to falsetto, and studio air.",
+              bands: [
+                { freq: 45, gain: 1.5, q: 1.1 },
+                { freq: 120, gain: 1.5, q: 1.2 },
+                { freq: 260, gain: -0.5, q: 1.1 },
+                { freq: 700, gain: 1, q: 1.2 },
+                { freq: 2000, gain: 2, q: 1.3 },
+                { freq: 3800, gain: 1.5, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 14500, gain: 1.5, q: 0.8 }
+              ]
+            },
+            albums: {
+              space_oddity: {
+                label: "Space Oddity (1969)",
+                eq: {
+                  name: "Space Oddity EQ",
+                  notes: "Cosmic acoustic-folk space: Herbie Flowers bass grounding, buzzing Stylophone and Mellotron warmth, Major Tom vocal echo, and string grandeur.",
+                  bands: [
+                    { freq: 50, gain: 1, q: 1.0 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.1 },
+                    { freq: 650, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              hunky_dory: {
+                label: "Hunky Dory (1971)",
+                eq: {
+                  name: "Hunky Dory Folk",
+                  notes: "Cabaret art-pop and piano brilliance: Rick Wakeman grand piano clarity on Life on Mars?, intimate vocal projection, and Mick Ronson sweeping strings.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: -0.5, q: 1.1 },
+                    { freq: 700, gain: 1.5, q: 1.2 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              ziggy_stardust: {
+                label: "The Rise and Fall of Ziggy Stardust (1972)",
+                eq: {
+                  name: "Ziggy Glam Rock",
+                  notes: "Glam-rock anthemic perfection: tight Spiders from Mars rhythm section, cranked Marshall guitar crunch, charismatic vocal presence, and acoustic ring on Starman.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 750, gain: 1.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              heroes: {
+                label: "Heroes (1977)",
+                eq: {
+                  name: "Heroes Berlin",
+                  notes: "Hansa Tonstudio Berlin cold art-rock: electronic sub pulses, Brian Eno synthesizer washes, Robert Fripp sustaining guitar loops, and gated vocal dynamics.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.1 },
+                    { freq: 110, gain: 1.5, q: 1.2 },
+                    { freq: 240, gain: -1, q: 1.1 },
+                    { freq: 800, gain: 1, q: 1.2 },
+                    { freq: 2100, gain: 2.5, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.8 }
+                  ]
+                }
+              },
+              lets_dance: {
+                label: "Let's Dance (1983)",
+                eq: {
+                  name: "Lets Dance 80s",
+                  notes: "Nile Rodgers post-disco pop polish: massive sub kick, punchy funk bass, Stevie Ray Vaughan blues guitar bite, and high-gloss 80s reverb air.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 105, gain: 2.5, q: 1.2 },
+                    { freq: 230, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 1.5, q: 1.3 },
+                    { freq: 4200, gain: 2, q: 1.2 },
+                    { freq: 10000, gain: 2.5, q: 1.1 },
+                    { freq: 16000, gain: 2, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          nirvana: {
+            label: "Nirvana",
+            eq: {
+              name: "Nirvana Grunge",
+              notes: "Definitive grunge power: visceral kick punch, Novoselic Gibson Ripper bass growl, scooped mid-fuzz clarity, Kurt Cobain raspy vocal cry, and explosive snare crack.",
+              bands: [
+                { freq: 40, gain: 2.5, q: 1.1 },
+                { freq: 115, gain: 2.5, q: 1.2 },
+                { freq: 250, gain: -1, q: 1.2 },
+                { freq: 650, gain: 1, q: 1.2 },
+                { freq: 2200, gain: 2, q: 1.3 },
+                { freq: 3800, gain: 1.5, q: 1.2 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 1, q: 0.8 }
+              ]
+            },
+            albums: {
+              bleach: {
+                label: "Bleach (1989)",
+                eq: {
+                  name: "Bleach Sludge EQ",
+                  notes: "Raw $606 Jack Endino Sub Pop sludge: down-tuned heavy bass on Blew, murky punk distortion on School, and screaming Cobain vocals cutting through lo-fi grime.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.0 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.1 },
+                    { freq: 700, gain: 1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1, q: 1.0 },
+                    { freq: 13000, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              nevermind: {
+                label: "Nevermind (1991)",
+                eq: {
+                  name: "Nevermind Punch",
+                  notes: "Butch Vig / Andy Wallace monumental radio polish: gargantuan kick punch, round bass melody on Come As You Are, layered power chords, and chorus shimmer.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 110, gain: 2.5, q: 1.2 },
+                    { freq: 240, gain: -1.5, q: 1.2 },
+                    { freq: 650, gain: 0.5, q: 1.1 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.8 }
+                  ]
+                }
+              },
+              in_utero: {
+                label: "In Utero (1993)",
+                eq: {
+                  name: "In Utero Albini",
+                  notes: "Steve Albini uncompressed room-mic intensity: abrasive bass on Heart-Shaped Box, visceral aluminum guitar bite, raw Cobain vocal agony, and massive drum bleed.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 800, gain: 1.5, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              mtv_unplugged: {
+                label: "MTV Unplugged in New York (1994)",
+                eq: {
+                  name: "Unplugged NYC",
+                  notes: "Acoustic intimacy and haunting fragility: warm Martin D-18E resonance, acoustic bass depth, cello warmth, and unforgettable vocal catharsis on Lead Belly cover.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.2 },
+                    { freq: 250, gain: -0.5, q: 1.1 },
+                    { freq: 600, gain: 1, q: 1.2 },
+                    { freq: 1800, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          fleetwood_mac: {
+            label: "Fleetwood Mac",
+            eq: {
+              name: "Fleetwood Smooth",
+              notes: "Audiophile west-coast rock refinement: punchy kick, John McVie ultra-smooth bassline, surgical mid-scoop, lush three-part vocal harmonies, and silky tape air.",
+              bands: [
+                { freq: 40, gain: 2, q: 1.1 },
+                { freq: 110, gain: 2, q: 1.2 },
+                { freq: 250, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.2 },
+                { freq: 2000, gain: 1.5, q: 1.3 },
+                { freq: 4000, gain: 1.5, q: 1.2 },
+                { freq: 9000, gain: 2.5, q: 1.1 },
+                { freq: 15500, gain: 2, q: 0.8 }
+              ]
+            },
+            albums: {
+              fleetwood_mac_1975: {
+                label: "Fleetwood Mac (1975)",
+                eq: {
+                  name: "Fleetwood 1975",
+                  notes: "Self-titled rebirth: melodic bass warmth on Rhiannon and Say You Love Me, Christine McVie keyboard richness, and Stevie Nicks vocal purity on Landslide.",
+                  bands: [
+                    { freq: 45, gain: 1.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 1, q: 1.2 },
+                    { freq: 1900, gain: 1.5, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              rumours: {
+                label: "Rumours (1977)",
+                eq: {
+                  name: "Rumours Audioph",
+                  notes: "Reference-grade studio masterpiece: deep audiophile kick on Dreams, legendary bass break on The Chain, Dobro resonator snap, and immaculate vocal presence.",
+                  bands: [
+                    { freq: 35, gain: 2.5, q: 1.1 },
+                    { freq: 105, gain: 2.5, q: 1.2 },
+                    { freq: 240, gain: -1.5, q: 1.2 },
+                    { freq: 600, gain: 1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 2, q: 1.2 },
+                    { freq: 9500, gain: 2.5, q: 1.1 },
+                    { freq: 16000, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              },
+              tusk: {
+                label: "Tusk (1979)",
+                eq: {
+                  name: "Tusk Lo-Fi Art",
+                  notes: "Experimental post-punk art-pop: USC marching band low punch on Tusk, home-studio cardboard box percussion warmth, and haunting Stevie Nicks vocals on Sara.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              tango_in_the_night: {
+                label: "Tango in the Night (1987)",
+                eq: {
+                  name: "Tango 80s Pop",
+                  notes: "Glistening 80s synth-pop elegance: deep Fairlight kick and synth-bass on Big Love, DX7 and marimba clarity on Everywhere, and crystalline digital reverb sheen.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 240, gain: -1, q: 1.2 },
+                    { freq: 800, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 10000, gain: 2.5, q: 1.1 },
+                    { freq: 16000, gain: 2, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          u2: {
+            label: "U2",
+            eq: {
+              name: "U2 Arena Anthem",
+              notes: "Spacious arena-scale immersion: stadium-filling sub kick, melodic Adam Clayton bassline, Vox AC30 crunch, Bono soaring lead vocal, and Edge dotted-eighth delay sparkle.",
+              bands: [
+                { freq: 40, gain: 2.5, q: 1.1 },
+                { freq: 110, gain: 2, q: 1.2 },
+                { freq: 250, gain: -1, q: 1.2 },
+                { freq: 700, gain: 1, q: 1.2 },
+                { freq: 2000, gain: 2, q: 1.3 },
+                { freq: 3800, gain: 2, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 15000, gain: 2, q: 0.8 }
+              ]
+            },
+            albums: {
+              war: {
+                label: "War (1983)",
+                eq: {
+                  name: "War Post-Punk",
+                  notes: "Urgent post-punk defiance: militant Larry Mullen snare snaps on Sunday Bloody Sunday, driving bassline on New Year's Day, and passionate Bono political delivery.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              the_joshua_tree: {
+                label: "The Joshua Tree (1987)",
+                eq: {
+                  name: "Joshua Tree EQ",
+                  notes: "Eno/Lanois desert masterpiece: hypnotic bass pulse on With or Without You, Korg SDD-3000 delay chime on Streets, and infinite horizon shimmer reverb.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 240, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2.5, q: 1.2 },
+                    { freq: 9000, gain: 2.5, q: 1.1 },
+                    { freq: 16000, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              },
+              achtung_baby: {
+                label: "Achtung Baby (1991)",
+                eq: {
+                  name: "Achtung Baby EQ",
+                  notes: "Industrial alternative reinvention: distorted hip-hop kick on Mysterious Ways, gritty synth-bass on Zoo Station, Whammy pedal bite, and Berlin Hansa ambiance.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 105, gain: 2.5, q: 1.2 },
+                    { freq: 230, gain: -1.5, q: 1.2 },
+                    { freq: 800, gain: 1.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 9500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.8 }
+                  ]
+                }
+              },
+              all_that_you_cant_leave_behind: {
+                label: "All That You Can't Leave Behind (2000)",
+                eq: {
+                  name: "All That Leave",
+                  notes: "Euphoric pop-rock rebirth: warm contemporary kick on Beautiful Day, reassuring bass melody on Walk On, crystalline guitar delay, and bright top-end air.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -1, q: 1.2 },
+                    { freq: 650, gain: 1, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 15500, gain: 2, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          the_who: {
+            label: "The Who",
+            eq: {
+              name: "The Who Maximum",
+              notes: "Maximum R&B and stadium power: Keith Moon untamed double bass drum energy, Entwistle lead bass growl, Townshend windmill crunch, and mighty Daltrey vocals.",
+              bands: [
+                { freq: 40, gain: 2.5, q: 1.1 },
+                { freq: 120, gain: 2.5, q: 1.2 },
+                { freq: 260, gain: -0.5, q: 1.1 },
+                { freq: 750, gain: 1.5, q: 1.2 },
+                { freq: 2000, gain: 2, q: 1.3 },
+                { freq: 3800, gain: 2, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 14500, gain: 1.5, q: 0.8 }
+              ]
+            },
+            albums: {
+              my_generation: {
+                label: "My Generation (1965)",
+                eq: {
+                  name: "My Generation",
+                  notes: "Mod anthem explosion: groundbreaking Entwistle fuzz bass solo, Townshend Rickenbacker stuttering feedback, Daltrey vocal urgency, and manic Moon drumming.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.0 },
+                    { freq: 130, gain: 2.5, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.1 },
+                    { freq: 700, gain: 1.5, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1, q: 1.0 },
+                    { freq: 13000, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              tommy: {
+                label: "Tommy (1969)",
+                eq: {
+                  name: "Tommy Rock Opera",
+                  notes: "Rock opera overture dynamics: timpani resonance, French horn warmth, Gibson J-200 acoustic body on Pinball Wizard, and theatrical vocal clarity.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.1 },
+                    { freq: 650, gain: 1.5, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              whos_next: {
+                label: "Who's Next (1971)",
+                eq: {
+                  name: "Whos Next Synth",
+                  notes: "Glyn Johns benchmark analog production: Won't Get Fooled Again compressed kick, Lowrey organ pulse on Baba O'Riley, and Dave Arbus electric violin brilliance.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 110, gain: 2.5, q: 1.2 },
+                    { freq: 240, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 9000, gain: 2.5, q: 1.1 },
+                    { freq: 15500, gain: 2, q: 0.8 }
+                  ]
+                }
+              },
+              quadrophenia: {
+                label: "Quadrophenia (1973)",
+                eq: {
+                  name: "Quadrophenia",
+                  notes: "Epic cinematic wall of sound: roaring ocean surf sub rumble, Entwistle multi-tracked bass on The Real Me, and soaring Daltrey vocals on Love Reign O'er Me.",
+                  bands: [
+                    { freq: 35, gain: 3, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 250, gain: -0.5, q: 1.1 },
+                    { freq: 750, gain: 1.5, q: 1.2 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.2 },
+                    { freq: 9000, gain: 2.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      pop_punk: {
+        label: "Pop-Punk & 2000s Alternative Rock",
+        eq: {
+          name: "Pop-Punk Master",
+          notes: "Attacco netto del rullante, chitarre distorte graffianti e voci energiche in primo piano",
+          bands: [
+            { freq: 55, gain: 2, q: 1.2 },
+            { freq: 140, gain: 2, q: 1.1 },
+            { freq: 250, gain: -1, q: 1.3 },
+            { freq: 800, gain: 1, q: 1.2 },
+            { freq: 2400, gain: 2, q: 1.3 },
+            { freq: 4500, gain: 1, q: 1.2 },
+            { freq: 8000, gain: 2, q: 1.1 },
+            { freq: 14000, gain: 1, q: 1.0 }
+          ]
+        },
+        artists: {
+          green_day: {
+            label: "Green Day",
+            eq: {
+              name: "Green Day Raw",
+              notes: "Punchy pop-punk signature: tight 55Hz kick, articulate Dirnt P-bass growl at 130Hz, cleaned mud at 300Hz, and biting Marshall crunch.",
+              bands: [
+                { freq: 55, gain: 2.5, q: 1.2 },
+                { freq: 130, gain: 2, q: 1.3 },
+                { freq: 300, gain: -1.5, q: 1.1 },
+                { freq: 650, gain: -0.5, q: 1.0 },
+                { freq: 1800, gain: 2, q: 1.4 },
+                { freq: 3600, gain: 2.5, q: 1.5 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 14000, gain: 0.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              dookie: {
+                label: "Dookie (1994)",
+                eq: {
+                  name: "Dookie 1994",
+                  notes: "Iconic 1994 breakthrough: dry punchy kick drum, woody snare crack, scooped mid-bass mud, and raw overdriven rhythm guitars.",
+                  bands: [
+                    { freq: 60, gain: 2, q: 1.3 },
+                    { freq: 140, gain: 2.5, q: 1.2 },
+                    { freq: 350, gain: -2, q: 1.2 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2000, gain: 2.5, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.4 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 13500, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              nimrod: {
+                label: "Nimrod (1997)",
+                eq: {
+                  name: "Nimrod 1997",
+                  notes: "Eclectic alt-punk sound: warm low-end weight, vintage amp saturation, acoustic body enhancement, and smooth treble roll-off.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.0 },
+                    { freq: 600, gain: 0.5, q: 1.1 },
+                    { freq: 1600, gain: 1.5, q: 1.2 },
+                    { freq: 3400, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 14500, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              american_idiot: {
+                label: "American Idiot (2004)",
+                eq: {
+                  name: "American Idiot",
+                  notes: "Massive stadium punk-opera: heavy sub kick, colossal rhythm guitar wall, biting vocal edge, and expansive high-frequency air.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.3 },
+                    { freq: 115, gain: 2.5, q: 1.4 },
+                    { freq: 260, gain: -1.5, q: 1.2 },
+                    { freq: 750, gain: -0.5, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.5 },
+                    { freq: 4200, gain: 2.5, q: 1.4 },
+                    { freq: 9000, gain: 2, q: 1.3 },
+                    { freq: 15000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              "21st_century_breakdown": {
+                label: "21st Century Breakdown (2009)",
+                eq: {
+                  name: "21st Century",
+                  notes: "Polished Butch Vig arena rock: surgical sub-bass focus, articulate multi-tracked guitar balance, and crystal-clear stereo highs.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 270, gain: -1, q: 1.1 },
+                    { freq: 680, gain: 0, q: 1.0 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 16000, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              saviors: {
+                label: "Saviors (2024)",
+                eq: {
+                  name: "Saviors 2024",
+                  notes: "Modern analog-warmth reunion with Rob Cavallo: dynamic punchy drums, thick melodic bassline, crunchy guitars, and refined top.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.3 },
+                    { freq: 310, gain: -1.5, q: 1.1 },
+                    { freq: 620, gain: 0, q: 1.0 },
+                    { freq: 1850, gain: 2, q: 1.3 },
+                    { freq: 3700, gain: 2, q: 1.4 },
+                    { freq: 8200, gain: 1.5, q: 1.2 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          blink_182: {
+            label: "Blink-182",
+            eq: {
+              name: "Blink Pop Punk",
+              notes: "Signature Southern California pop-punk: lightning snare snap, punchy 120Hz bass drive, cleaned 300Hz boxiness, and crystalline cymbal shimmer.",
+              bands: [
+                { freq: 58, gain: 2.5, q: 1.2 },
+                { freq: 120, gain: 2, q: 1.3 },
+                { freq: 290, gain: -1.5, q: 1.2 },
+                { freq: 680, gain: -0.5, q: 1.0 },
+                { freq: 2100, gain: 2, q: 1.4 },
+                { freq: 3800, gain: 2.5, q: 1.5 },
+                { freq: 8500, gain: 2, q: 1.2 },
+                { freq: 14500, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              enema_of_the_state: {
+                label: "Enema of the State (1999)",
+                eq: {
+                  name: "Enema State",
+                  notes: "Jerry Finn benchmark pop-punk mastering: surgical kick thump, iconic crack of Barker's OCDP snare, scooped midrange, and ultra-glossy highs.",
+                  bands: [
+                    { freq: 58, gain: 2.5, q: 1.3 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 320, gain: -2, q: 1.2 },
+                    { freq: 720, gain: -0.5, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.4 },
+                    { freq: 4000, gain: 2.5, q: 1.5 },
+                    { freq: 9000, gain: 2.5, q: 1.3 },
+                    { freq: 15000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              take_off_your_pants_and_jacket: {
+                label: "Take Off Your Pants and Jacket (2001)",
+                eq: {
+                  name: "Take Off Pants",
+                  notes: "Heavier guitar bite and punchier drums: aggressive 110Hz bass impact, crunchy rhythm overdrive, crisp vocal cut, and shimmering cymbals.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 110, gain: 2.5, q: 1.4 },
+                    { freq: 280, gain: -1.5, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3700, gain: 2.5, q: 1.4 },
+                    { freq: 8200, gain: 2, q: 1.2 },
+                    { freq: 14000, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              blink_182: {
+                label: "Blink-182 (2003)",
+                eq: {
+                  name: "Untitled 2003",
+                  notes: "Atmospheric post-punk and experimental rock: deeper sub-bass extension, roomy ambient drum acoustics, lush guitar textures, and silky top air.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.1 },
+                    { freq: 115, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.0 },
+                    { freq: 580, gain: 1, q: 1.1 },
+                    { freq: 1700, gain: 1.5, q: 1.2 },
+                    { freq: 3400, gain: 1.5, q: 1.3 },
+                    { freq: 8000, gain: 2, q: 1.2 },
+                    { freq: 16000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              one_more_time: {
+                label: "One More Time... (2023)",
+                eq: {
+                  name: "One More Time",
+                  notes: "Modern high-impact comeback: colossal drum transient delivery, thick bass foundation, prominent emotional vocals, and detailed modern air.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.3 },
+                    { freq: 300, gain: -1, q: 1.1 },
+                    { freq: 640, gain: 0, q: 1.0 },
+                    { freq: 1900, gain: 2, q: 1.4 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 1.5, q: 1.2 },
+                    { freq: 15000, gain: 1, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          paramore: {
+            label: "Paramore",
+            eq: {
+              name: "Paramore Power",
+              notes: "Dynamic rock profile: deep tight low-end, punchy snare body, soaring vocal intimacy in the 2-4kHz band, and pristine treble sheen.",
+              bands: [
+                { freq: 50, gain: 2.5, q: 1.2 },
+                { freq: 125, gain: 2, q: 1.3 },
+                { freq: 280, gain: -1, q: 1.1 },
+                { freq: 650, gain: 0, q: 1.0 },
+                { freq: 2200, gain: 2.5, q: 1.4 },
+                { freq: 4200, gain: 2, q: 1.3 },
+                { freq: 8500, gain: 2, q: 1.2 },
+                { freq: 15000, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              riot: {
+                label: "Riot! (2007)",
+                eq: {
+                  name: "Riot! Punch",
+                  notes: "High-octane 2000s emo-pop-punk: hard-hitting kick punch at 60Hz, driving bass overdrive, upfront Hayley vocals, and stinging lead guitars.",
+                  bands: [
+                    { freq: 60, gain: 2.5, q: 1.3 },
+                    { freq: 130, gain: 2, q: 1.3 },
+                    { freq: 320, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: -0.5, q: 1.0 },
+                    { freq: 2400, gain: 3, q: 1.4 },
+                    { freq: 4500, gain: 2.5, q: 1.4 },
+                    { freq: 8000, gain: 1.5, q: 1.2 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              brand_new_eyes: {
+                label: "Brand New Eyes (2009)",
+                eq: {
+                  name: "Brand New Eyes",
+                  notes: "Rob Cavallo rich analog production: warm drum saturation, deep acoustic-electric dynamic range, articulate mids, and silky vocal clarity.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 600, gain: 0.5, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 8800, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              after_laughter: {
+                label: "After Laughter (2017)",
+                eq: {
+                  name: "After Laughter",
+                  notes: "80s synth-pop and Afrobeat guitar influence: bouncy round bassline at 110Hz, crisp marimbas and percussive claps, sparkling airy treble.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 250, gain: -0.5, q: 1.0 },
+                    { freq: 550, gain: 0.5, q: 1.1 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.3 },
+                    { freq: 9500, gain: 2.5, q: 1.3 },
+                    { freq: 16000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              this_is_why: {
+                label: "This Is Why (2023)",
+                eq: {
+                  name: "This Is Why",
+                  notes: "Angular post-punk and dance-rock: punchy dry kick drum, aggressive melodic bass riffs, jagged guitar bite, and direct intimate vocal presence.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.4 },
+                    { freq: 290, gain: -1, q: 1.1 },
+                    { freq: 680, gain: 0, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 2, q: 1.4 },
+                    { freq: 8000, gain: 1.5, q: 1.2 },
+                    { freq: 14500, gain: 1, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          the_offspring: {
+            label: "The Offspring",
+            eq: {
+              name: "SoCal SkatePunk",
+              notes: "Blistering skate-punk profile: rapid-fire kick punch, driving picked bass presence, roaring rhythm guitars, and piercing Dexter Holland vocals.",
+              bands: [
+                { freq: 55, gain: 2.5, q: 1.2 },
+                { freq: 130, gain: 2, q: 1.3 },
+                { freq: 300, gain: -1.5, q: 1.1 },
+                { freq: 650, gain: 0, q: 1.0 },
+                { freq: 2000, gain: 2.5, q: 1.4 },
+                { freq: 3800, gain: 2.5, q: 1.5 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 13500, gain: 0.5, q: 0.8 }
+              ]
+            },
+            albums: {
+              smash: {
+                label: "Smash (1994)",
+                eq: {
+                  name: "Smash Raw 1994",
+                  notes: "Historic independent punk landmark: raw aggressive 90s garage tone, punchy 130Hz bass chunk, raspy vocal bite, and energetic cymbal wash.",
+                  bands: [
+                    { freq: 62, gain: 2, q: 1.3 },
+                    { freq: 135, gain: 2.5, q: 1.3 },
+                    { freq: 340, gain: -2, q: 1.2 },
+                    { freq: 720, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.4 },
+                    { freq: 3900, gain: 2.5, q: 1.5 },
+                    { freq: 7800, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              ixnay_on_the_hombre: {
+                label: "Ixnay on the Hombre (1997)",
+                eq: {
+                  name: "Ixnay Grunge",
+                  notes: "Darker, heavier hard rock and post-grunge edge: deeper 50Hz sub thump, thick guitar saturation, clear snare cut, and controlled high frequencies.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 280, gain: -1, q: 1.0 },
+                    { freq: 620, gain: 0.5, q: 1.1 },
+                    { freq: 1800, gain: 2, q: 1.3 },
+                    { freq: 3500, gain: 2, q: 1.4 },
+                    { freq: 8200, gain: 1.5, q: 1.2 },
+                    { freq: 14000, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              americana: {
+                label: "Americana (1998)",
+                eq: {
+                  name: "Americana Pop",
+                  notes: "Huge anthemic crossover mix: punchy commercial kick-snare impact, vibrant driving bass, upfront satirical vocals, and bright energetic treble.",
+                  bands: [
+                    { freq: 56, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.3 },
+                    { freq: 310, gain: -1.5, q: 1.1 },
+                    { freq: 680, gain: -0.5, q: 1.0 },
+                    { freq: 2100, gain: 2.5, q: 1.4 },
+                    { freq: 4000, gain: 2.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 14500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              conspiracy_of_one: {
+                label: "Conspiracy of One (2000)",
+                eq: {
+                  name: "Conspiracy One",
+                  notes: "Polished high-velocity skate punk: tight sub-bass discipline, crunchy dual-tracked rhythm guitars, cracking snare, and crisp modern sheen.",
+                  bands: [
+                    { freq: 54, gain: 2.5, q: 1.2 },
+                    { freq: 128, gain: 2, q: 1.3 },
+                    { freq: 290, gain: -1, q: 1.1 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 1950, gain: 2, q: 1.3 },
+                    { freq: 3700, gain: 2, q: 1.4 },
+                    { freq: 8400, gain: 1.5, q: 1.2 },
+                    { freq: 14000, gain: 1, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          my_chemical_romance: {
+            label: "My Chemical Romance",
+            eq: {
+              name: "MCR Theatrical",
+              notes: "Dramatic rock opera tuning: visceral low-end kick impact, punchy aggressive rhythm guitar wall, razor-sharp vocal presence, and wide atmospheric air.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.2 },
+                { freq: 120, gain: 2, q: 1.3 },
+                { freq: 270, gain: -1, q: 1.1 },
+                { freq: 620, gain: 0.5, q: 1.0 },
+                { freq: 2000, gain: 2.5, q: 1.4 },
+                { freq: 3800, gain: 2.5, q: 1.4 },
+                { freq: 8500, gain: 2, q: 1.2 },
+                { freq: 15000, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              three_cheers_for_sweet_revenge: {
+                label: "Three Cheers for Sweet Revenge (2004)",
+                eq: {
+                  name: "Three Cheers",
+                  notes: "Visceral post-hardcore and emo fury: punchy fast drums, cutting guitar distortion, upfront raspy vocals, and tight aggressive treble.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.3 },
+                    { freq: 130, gain: 2, q: 1.3 },
+                    { freq: 310, gain: -1.5, q: 1.2 },
+                    { freq: 680, gain: 0, q: 1.0 },
+                    { freq: 2300, gain: 3, q: 1.4 },
+                    { freq: 4200, gain: 2.5, q: 1.4 },
+                    { freq: 8000, gain: 1.5, q: 1.2 },
+                    { freq: 13500, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              the_black_parade: {
+                label: "The Black Parade (2006)",
+                eq: {
+                  name: "The Black Parade",
+                  notes: "Rob Cavallo produced rock masterpiece: epic orchestral low end, huge snare body, layered Queen-style guitar harmonies, and majestic air.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 250, gain: -1, q: 1.1 },
+                    { freq: 600, gain: 0.5, q: 1.0 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 2.5, q: 1.4 },
+                    { freq: 9000, gain: 2.5, q: 1.3 },
+                    { freq: 16000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              danger_days: {
+                label: "Danger Days: The True Lives of the Fabulous Killjoys (2010)",
+                eq: {
+                  name: "Danger Days",
+                  notes: "Futuristic neon-punk & synth-rock: driving synth bass sub at 44Hz, punchy electronic drums, vibrant technicolor guitars, and crisp treble sheen.",
+                  bands: [
+                    { freq: 44, gain: 3, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 280, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          the_killers: {
+            label: "The Killers",
+            eq: {
+              name: "Vegas Alt Rock",
+              notes: "Glittering anthemic rock: driving melodic bassline at 120Hz, shimmering 80s synthesizers, soaring vocal cut, and stadium reverb headroom.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.2 },
+                { freq: 120, gain: 2.5, q: 1.3 },
+                { freq: 270, gain: -1, q: 1.1 },
+                { freq: 600, gain: 0, q: 1.0 },
+                { freq: 1900, gain: 2, q: 1.3 },
+                { freq: 3600, gain: 2, q: 1.4 },
+                { freq: 8500, gain: 2.5, q: 1.3 },
+                { freq: 15000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              hot_fuss: {
+                label: "Hot Fuss (2004)",
+                eq: {
+                  name: "Hot Fuss Glam",
+                  notes: "Indie-disco classic: iconic driving bass punch in Mr Brightside, fast hi-hat articulation, shimmering synth leads, and raw energetic vocal cut.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 125, gain: 3, q: 1.4 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 680, gain: -0.5, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.4 },
+                    { freq: 4200, gain: 2.5, q: 1.5 },
+                    { freq: 9000, gain: 2.5, q: 1.3 },
+                    { freq: 14500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              sams_town: {
+                label: "Sam's Town (2006)",
+                eq: {
+                  name: "Sam's Town Rock",
+                  notes: "Heartland rock grandeur produced by Flood & Alan Moulder: thunderous room drums, warm analog overdrive, rich mid-tones, and soaring choruses.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 115, gain: 2, q: 1.3 },
+                    { freq: 260, gain: -0.5, q: 1.0 },
+                    { freq: 580, gain: 1, q: 1.1 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3400, gain: 2, q: 1.3 },
+                    { freq: 8000, gain: 2, q: 1.2 },
+                    { freq: 14000, gain: 1, q: 0.9 }
+                  ]
+                }
+              },
+              day_and_age: {
+                label: "Day & Age (2008)",
+                eq: {
+                  name: "Day and Age",
+                  notes: "Stuart Price glossy synth-pop production: punchy danceable four-on-the-floor kick, silky bass guitar, saxophone sparkle, and crystalline highs.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 280, gain: -1, q: 1.1 },
+                    { freq: 620, gain: 0, q: 1.0 },
+                    { freq: 1900, gain: 1.5, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 9200, gain: 2.5, q: 1.3 },
+                    { freq: 16000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              pressure_machine: {
+                label: "Pressure Machine (2021)",
+                eq: {
+                  name: "Pressure Machine",
+                  notes: "Intimate acoustic storytelling: warm folk-rock low end, resonant acoustic guitar strums, heartfelt vocal warmth, and gentle top-end detail.",
+                  bands: [
+                    { freq: 42, gain: 2, q: 1.0 },
+                    { freq: 110, gain: 1.5, q: 1.2 },
+                    { freq: 240, gain: 0.5, q: 1.0 },
+                    { freq: 520, gain: 0.5, q: 1.0 },
+                    { freq: 1600, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          fall_out_boy: {
+            label: "Fall Out Boy",
+            eq: {
+              name: "FOB Emo Anthem",
+              notes: "Massive pop-rock profile: punchy sub-bass drop impact, thick driving picked bass, soaring vocal acrobatics at 2-4kHz, and polished high-end sheen.",
+              bands: [
+                { freq: 50, gain: 2.5, q: 1.2 },
+                { freq: 125, gain: 2, q: 1.3 },
+                { freq: 280, gain: -1, q: 1.1 },
+                { freq: 650, gain: 0, q: 1.0 },
+                { freq: 2100, gain: 2.5, q: 1.4 },
+                { freq: 3900, gain: 2, q: 1.4 },
+                { freq: 8500, gain: 2, q: 1.2 },
+                { freq: 15000, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              from_under_the_cork_tree: {
+                label: "From Under the Cork Tree (2005)",
+                eq: {
+                  name: "Cork Tree Emo",
+                  notes: "Mid-2000s breakout sound: aggressive pop-punk drums, punchy bass groove in Sugar We're Goin Down, biting crunchy guitars, and emotional vocals.",
+                  bands: [
+                    { freq: 56, gain: 2.5, q: 1.3 },
+                    { freq: 130, gain: 2, q: 1.3 },
+                    { freq: 310, gain: -1.5, q: 1.2 },
+                    { freq: 680, gain: -0.5, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.4 },
+                    { freq: 4000, gain: 2.5, q: 1.5 },
+                    { freq: 8200, gain: 1.5, q: 1.2 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              infinity_on_high: {
+                label: "Infinity on High (2007)",
+                eq: {
+                  name: "Infinity High",
+                  notes: "R&B-infused alt-rock grandeur: Jay-Z intro weight, punchy hip-hop kick punch, lush orchestral strings, soaring falsettos, and sparkling air.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 118, gain: 2, q: 1.3 },
+                    { freq: 260, gain: -1, q: 1.1 },
+                    { freq: 600, gain: 0.5, q: 1.0 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3700, gain: 2, q: 1.4 },
+                    { freq: 8800, gain: 2.5, q: 1.3 },
+                    { freq: 15500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              folie_a_deux: {
+                label: "Folie à Deux (2008)",
+                eq: {
+                  name: "Folie a Deux",
+                  notes: "Complex theatrical arrangements: rich brass and string depth, tight funky bassline, Patrick's soulful vocal mastery, and open stereophony.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -0.5, q: 1.0 },
+                    { freq: 550, gain: 1, q: 1.1 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.3 },
+                    { freq: 8200, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              so_much_for_stardust: {
+                label: "So Much (for) Stardust (2023)",
+                eq: {
+                  name: "Stardust Return",
+                  notes: "Neal Avron reunion production: thunderous drum kit, massive rock guitar punch, cinematic symphonic layers, and modern crystal highs.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.3 },
+                    { freq: 270, gain: -1, q: 1.1 },
+                    { freq: 620, gain: 0, q: 1.0 },
+                    { freq: 1950, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 16000, gain: 1.5, q: 0.9 }
                   ]
                 }
               }
@@ -38106,6 +39829,948 @@ const MUSIC_DATABASE = {
                     { freq: 5000, gain: 1, q: 1.2 },
                     { freq: 9400, gain: 2, q: 1.1 },
                     { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          central_cee: {
+            label: "Central Cee",
+            eq: {
+              name: "UK Drill Master",
+              notes: "Tailored for London drill: deep 42Hz sub control, fast 135Hz punch, crisp 2.2kHz vocal bite, and 14kHz hi-hat sheen.",
+              bands: [
+                { freq: 42, gain: 3.5, q: 1.2 },
+                { freq: 135, gain: 1, q: 1.1 },
+                { freq: 260, gain: -1.5, q: 1.4 },
+                { freq: 700, gain: -0.5, q: 1.2 },
+                { freq: 2200, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 1.5, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              wild_west: {
+                label: "Wild West (2021)",
+                eq: {
+                  name: "Wild West Raw",
+                  notes: "Gritty UK drill mixtape sound with aggressive sliding sub-bass at 40Hz, snappy snares at 2.4kHz, and controlled warmth.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.3 },
+                    { freq: 130, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -2, q: 1.3 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.2 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              twenty_three: {
+                label: "23 (2022)",
+                eq: {
+                  name: "23 Clean Drill",
+                  notes: "Refined commercial drill engineering: punchy basslines, transparent mid-scoop at 300Hz, and sparkling top-end transients.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.1 },
+                    { freq: 140, gain: 1, q: 1.2 },
+                    { freq: 300, gain: -1.5, q: 1.4 },
+                    { freq: 750, gain: -0.5, q: 1.1 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 2, q: 1.2 },
+                    { freq: 9000, gain: 2.5, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.9 }
+                  ]
+                }
+              },
+              split_decision: {
+                label: "Split Decision (2023)",
+                eq: {
+                  name: "Split Flow 808",
+                  notes: "Collaborative dynamic soundstage tuned for dual UK rap vocals, heavy low-end power, and surgical high-frequency separation.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.2 },
+                    { freq: 125, gain: 1.2, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 680, gain: -0.5, q: 1.0 },
+                    { freq: 2300, gain: 2.2, q: 1.2 },
+                    { freq: 4600, gain: 1.8, q: 1.1 },
+                    { freq: 8800, gain: 2.2, q: 1.0 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          metro_boomin: {
+            label: "Metro Boomin",
+            eq: {
+              name: "Cinematic Trap",
+              notes: "Signature Metro Boomin aesthetic: subterranean 38Hz weight, razor-sharp hat sizzle at 9kHz, and cinematic spatial depth.",
+              bands: [
+                { freq: 38, gain: 4.5, q: 1.3 },
+                { freq: 110, gain: 1.5, q: 1.1 },
+                { freq: 250, gain: -2, q: 1.4 },
+                { freq: 600, gain: 0, q: 1.0 },
+                { freq: 2000, gain: 1.5, q: 1.2 },
+                { freq: 4500, gain: 2, q: 1.3 },
+                { freq: 9000, gain: 3, q: 1.1 },
+                { freq: 15000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              not_all_heroes: {
+                label: "Not All Heroes Wear Capes (2018)",
+                eq: {
+                  name: "Heroic Sub Bass",
+                  notes: "Monumental dark orchestral trap: heavy sub-bass lift at 36Hz, warm brass harmonics, and crystal flute/synth presence.",
+                  bands: [
+                    { freq: 36, gain: 4.5, q: 1.3 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1.8, q: 1.3 },
+                    { freq: 650, gain: 0.5, q: 1.0 },
+                    { freq: 1900, gain: 1.5, q: 1.2 },
+                    { freq: 4200, gain: 1.8, q: 1.1 },
+                    { freq: 8800, gain: 2.5, q: 1.2 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              savage_mode_2: {
+                label: "Savage Mode II (2020)",
+                eq: {
+                  name: "Savage Noir 808",
+                  notes: "Morbid noir trap: tight sinister 808 hits at 42Hz, precise 21 Savage vocal presence at 2.4kHz, and eerie analog atmosphere.",
+                  bands: [
+                    { freq: 42, gain: 4, q: 1.4 },
+                    { freq: 115, gain: 1.2, q: 1.2 },
+                    { freq: 240, gain: -2.2, q: 1.5 },
+                    { freq: 580, gain: -0.5, q: 1.1 },
+                    { freq: 2400, gain: 2.2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 9200, gain: 2.8, q: 1.1 },
+                    { freq: 14500, gain: 2.2, q: 1.0 }
+                  ]
+                }
+              },
+              heroes_and_villains: {
+                label: "Heroes & Villains (2022)",
+                eq: {
+                  name: "Villain Symphony",
+                  notes: "Blockbuster cinematic mixing: seismic rumble below 40Hz, expansive stereo imaging, and pristine transient definition.",
+                  bands: [
+                    { freq: 37, gain: 5, q: 1.2 },
+                    { freq: 118, gain: 1.8, q: 1.1 },
+                    { freq: 260, gain: -1.5, q: 1.3 },
+                    { freq: 720, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4600, gain: 2.2, q: 1.2 },
+                    { freq: 9500, gain: 3, q: 1.0 },
+                    { freq: 15500, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              we_dont_trust_you: {
+                label: "We Don't Trust You (2024)",
+                eq: {
+                  name: "Trust No One EQ",
+                  notes: "Hypnotic Future & Metro collaboration: aggressive distorted 808s, forward vocal clarity, and surgical hi-hat roll decay.",
+                  bands: [
+                    { freq: 39, gain: 4.5, q: 1.3 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1.8, q: 1.4 },
+                    { freq: 650, gain: -0.5, q: 1.0 },
+                    { freq: 2100, gain: 2.2, q: 1.3 },
+                    { freq: 4400, gain: 1.8, q: 1.2 },
+                    { freq: 8600, gain: 2.5, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          j_cole: {
+            label: "J. Cole",
+            eq: {
+              name: "Dreamville Soul",
+              notes: "Balanced organic hip-hop: warm acoustic bass body, vocal intimacy at 1.8kHz, and subtle analog air at 13.5kHz.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.0 },
+                { freq: 270, gain: 0.5, q: 1.1 },
+                { freq: 650, gain: -1, q: 1.2 },
+                { freq: 1800, gain: 2.2, q: 1.2 },
+                { freq: 3800, gain: 1.5, q: 1.1 },
+                { freq: 7500, gain: 1.8, q: 1.0 },
+                { freq: 13500, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              forest_hills_drive: {
+                label: "2014 Forest Hills Drive (2014)",
+                eq: {
+                  name: "2014 FHD Warm",
+                  notes: "Warm nostalgic production: round kick thud at 52Hz, lush sampled strings, and emotional vocal presence.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.0 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 290, gain: 0.8, q: 1.0 },
+                    { freq: 600, gain: -0.8, q: 1.2 },
+                    { freq: 1700, gain: 2, q: 1.2 },
+                    { freq: 3600, gain: 1.2, q: 1.1 },
+                    { freq: 7200, gain: 1.5, q: 1.0 },
+                    { freq: 13000, gain: 1.8, q: 0.9 }
+                  ]
+                }
+              },
+              four_your_eyez_only: {
+                label: "4 Your Eyez Only (2016)",
+                eq: {
+                  name: "Intimate JazzRap",
+                  notes: "Subdued jazz-rap atmosphere: upright acoustic bass definition, gentle horn warmth, and close-mic spoken narrative.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 0.9 },
+                    { freq: 140, gain: 1.8, q: 1.0 },
+                    { freq: 320, gain: 0.5, q: 1.1 },
+                    { freq: 750, gain: -1, q: 1.3 },
+                    { freq: 1600, gain: 2.2, q: 1.2 },
+                    { freq: 3500, gain: 1, q: 1.0 },
+                    { freq: 7000, gain: 1.2, q: 1.1 },
+                    { freq: 12500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              kod: {
+                label: "KOD (2018)",
+                eq: {
+                  name: "KOD Trap Bounce",
+                  notes: "Modern minimalist 808 bounce combined with pitch-shifted vocal experiments and clear snare snap.",
+                  bands: [
+                    { freq: 44, gain: 3.2, q: 1.3 },
+                    { freq: 120, gain: 1.2, q: 1.1 },
+                    { freq: 260, gain: -1.5, q: 1.3 },
+                    { freq: 680, gain: -0.5, q: 1.1 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1.8, q: 1.2 },
+                    { freq: 8500, gain: 2.2, q: 1.1 },
+                    { freq: 14000, gain: 2.2, q: 0.9 }
+                  ]
+                }
+              },
+              the_off_season: {
+                label: "The Off-Season (2021)",
+                eq: {
+                  name: "Off Season Punch",
+                  notes: "Hard-hitting lyrical showcase: razor-sharp flow clarity at 2.4kHz, deep resonant 808s, and snappy modern drums.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.2 },
+                    { freq: 128, gain: 1.5, q: 1.1 },
+                    { freq: 280, gain: -1.2, q: 1.3 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.8, q: 1.2 },
+                    { freq: 8800, gain: 2.2, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          tupac: {
+            label: "2Pac",
+            eq: {
+              name: "2Pac Thug Master",
+              notes: "Engineered for Shakur's fierce delivery: authoritative chest punch at 120Hz, aggressive 2.5kHz presence, and open G-funk highs.",
+              bands: [
+                { freq: 46, gain: 2.5, q: 1.0 },
+                { freq: 120, gain: 2.8, q: 1.1 },
+                { freq: 260, gain: 1, q: 1.1 },
+                { freq: 620, gain: -1.2, q: 1.3 },
+                { freq: 2500, gain: 3, q: 1.3 },
+                { freq: 4500, gain: 1.8, q: 1.2 },
+                { freq: 8000, gain: 2.2, q: 1.1 },
+                { freq: 13000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              me_against_the_world: {
+                label: "Me Against the World (1995)",
+                eq: {
+                  name: "Me Against World",
+                  notes: "Dark, somber mid-90s master: heavy bass warmth, emotive acoustic guitar layers, and raw vocal vulnerability.",
+                  bands: [
+                    { freq: 50, gain: 2.2, q: 1.0 },
+                    { freq: 125, gain: 2.5, q: 1.1 },
+                    { freq: 300, gain: 1.2, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4000, gain: 1.5, q: 1.1 },
+                    { freq: 7800, gain: 1.8, q: 1.0 },
+                    { freq: 12500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              all_eyez_on_me: {
+                label: "All Eyez on Me (1996)",
+                eq: {
+                  name: "All Eyez G-Funk",
+                  notes: "Death Row sound at its peak: massive synth bass grooves, sparkling West Coast whistles, and booming California kicks.",
+                  bands: [
+                    { freq: 45, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 250, gain: -1, q: 1.3 },
+                    { freq: 600, gain: 0, q: 1.0 },
+                    { freq: 2600, gain: 3.2, q: 1.3 },
+                    { freq: 4800, gain: 2.2, q: 1.2 },
+                    { freq: 8500, gain: 2.5, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              makaveli_seven_day: {
+                label: "The Don Killuminati: The 7 Day Theory (1996)",
+                eq: {
+                  name: "Makaveli 7 Day",
+                  notes: "Haunting urgency and military drums: tight punchy kick attack, biting vocal bite at 2.8kHz, and brooding low-end presence.",
+                  bands: [
+                    { freq: 48, gain: 2.8, q: 1.1 },
+                    { freq: 122, gain: 2.2, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.2 },
+                    { freq: 650, gain: -0.8, q: 1.1 },
+                    { freq: 2800, gain: 3, q: 1.3 },
+                    { freq: 4500, gain: 2, q: 1.2 },
+                    { freq: 8200, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 1.8, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          notorious_big: {
+            label: "The Notorious B.I.G.",
+            eq: {
+              name: "Biggie Boom Bap",
+              notes: "Tuned for Biggie's booming baritone: rich 250Hz chest body, fat 100Hz kick thud, and smooth analog top end.",
+              bands: [
+                { freq: 50, gain: 2.5, q: 1.0 },
+                { freq: 105, gain: 3, q: 1.1 },
+                { freq: 250, gain: 2.2, q: 1.1 },
+                { freq: 650, gain: -1.5, q: 1.3 },
+                { freq: 2000, gain: 2.2, q: 1.2 },
+                { freq: 3800, gain: 1.5, q: 1.1 },
+                { freq: 7500, gain: 1.8, q: 1.0 },
+                { freq: 13000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              ready_to_die: {
+                label: "Ready to Die (1994)",
+                eq: {
+                  name: "Ready to Die Raw",
+                  notes: "Gritty Brooklyn boom-bap recorded at D&D Studios: crunchy SP-1200 drum samples, deep upright bass, and in-your-face vocals.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.0 },
+                    { freq: 110, gain: 3.2, q: 1.1 },
+                    { freq: 260, gain: 2.5, q: 1.0 },
+                    { freq: 700, gain: -1.2, q: 1.3 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 3600, gain: 1.2, q: 1.1 },
+                    { freq: 7200, gain: 1.5, q: 1.0 },
+                    { freq: 12500, gain: 1.8, q: 0.9 }
+                  ]
+                }
+              },
+              life_after_death: {
+                label: "Life After Death (1997)",
+                eq: {
+                  name: "Life After Death",
+                  notes: "Polished Bad Boy hitmaker sound: huge lush low-end, glossy string arrangements, and crystalline party hi-hats.",
+                  bands: [
+                    { freq: 45, gain: 3.2, q: 1.1 },
+                    { freq: 115, gain: 2.8, q: 1.1 },
+                    { freq: 240, gain: 1.5, q: 1.2 },
+                    { freq: 600, gain: -0.8, q: 1.2 },
+                    { freq: 2400, gain: 2.8, q: 1.3 },
+                    { freq: 4500, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 2.5, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              born_again: {
+                label: "Born Again (1999)",
+                eq: {
+                  name: "Born Again Mix",
+                  notes: "Posthumous late-90s production: modernized bass bounce, sharp vocal restoration, and punchy commercial club beats.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.2 },
+                    { freq: 118, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: 1, q: 1.2 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2.4, q: 1.2 },
+                    { freq: 4200, gain: 1.8, q: 1.1 },
+                    { freq: 8000, gain: 2.2, q: 1.1 },
+                    { freq: 13500, gain: 2.2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          dr_dre: {
+            label: "Dr. Dre",
+            eq: {
+              name: "Dre Studio Spec",
+              notes: "Reference studio monitor tuning: surgically controlled 42Hz subs, signature live bass slap, razor clean snare snaps, and airy extension.",
+              bands: [
+                { freq: 42, gain: 3, q: 1.2 },
+                { freq: 115, gain: 2.5, q: 1.1 },
+                { freq: 250, gain: -1.2, q: 1.3 },
+                { freq: 650, gain: 0, q: 1.0 },
+                { freq: 2300, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 2, q: 1.2 },
+                { freq: 8800, gain: 2.5, q: 1.1 },
+                { freq: 15000, gain: 2.8, q: 0.9 }
+              ]
+            },
+            albums: {
+              the_chronic: {
+                label: "The Chronic (1992)",
+                eq: {
+                  name: "The Chronic Funk",
+                  notes: "The birth of G-funk: warm live bass guitar, Moog synthesizer leads at 3.5kHz, and punchy SP-1200 drum breaks.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.1 },
+                    { freq: 120, gain: 2.8, q: 1.1 },
+                    { freq: 270, gain: 0.8, q: 1.1 },
+                    { freq: 620, gain: -0.8, q: 1.2 },
+                    { freq: 2200, gain: 2.2, q: 1.2 },
+                    { freq: 3500, gain: 2.2, q: 1.2 },
+                    { freq: 7800, gain: 2, q: 1.1 },
+                    { freq: 13000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              chronic_2001: {
+                label: "2001 (1999)",
+                eq: {
+                  name: "2001 High Def",
+                  notes: "The gold standard of hip-hop mastering: thunderous tight kick, razor sharp pizzicato strings, and sparkling clarity.",
+                  bands: [
+                    { freq: 40, gain: 3.8, q: 1.3 },
+                    { freq: 112, gain: 2.2, q: 1.2 },
+                    { freq: 240, gain: -1.5, q: 1.4 },
+                    { freq: 700, gain: 0.2, q: 1.1 },
+                    { freq: 2500, gain: 3, q: 1.3 },
+                    { freq: 4800, gain: 2.5, q: 1.2 },
+                    { freq: 9000, gain: 3, q: 1.1 },
+                    { freq: 16000, gain: 3, q: 0.8 }
+                  ]
+                }
+              },
+              compton: {
+                label: "Compton (2015)",
+                eq: {
+                  name: "Compton Modern",
+                  notes: "Modern sonic tour de force: subterranean low-frequency density, massive cinematic transients, and crystal vocal presence.",
+                  bands: [
+                    { freq: 38, gain: 4, q: 1.3 },
+                    { freq: 118, gain: 2, q: 1.1 },
+                    { freq: 260, gain: -1.2, q: 1.3 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2.8, q: 1.2 },
+                    { freq: 4600, gain: 2.2, q: 1.2 },
+                    { freq: 8600, gain: 2.5, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          snoop_dogg: {
+            label: "Snoop Dogg",
+            eq: {
+              name: "Doggfather Chill",
+              notes: "Laid-back West Coast signature: elastic melodic basslines at 115Hz, vocal smoothness at 2.1kHz, and silky open top-end sheen.",
+              bands: [
+                { freq: 45, gain: 3, q: 1.1 },
+                { freq: 115, gain: 2.5, q: 1.1 },
+                { freq: 260, gain: 0.5, q: 1.2 },
+                { freq: 650, gain: -1, q: 1.2 },
+                { freq: 2100, gain: 2, q: 1.2 },
+                { freq: 4200, gain: 1.5, q: 1.1 },
+                { freq: 8200, gain: 2.2, q: 1.1 },
+                { freq: 13800, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              doggystyle: {
+                label: "Doggystyle (1993)",
+                eq: {
+                  name: "Doggystyle Funk",
+                  notes: "Dr. Dre's iconic 1993 G-funk production: deep rolling synth bass, funk guitar strums, and Snoop's silky conversational flow.",
+                  bands: [
+                    { freq: 46, gain: 3.2, q: 1.1 },
+                    { freq: 118, gain: 2.6, q: 1.1 },
+                    { freq: 275, gain: 0.8, q: 1.1 },
+                    { freq: 620, gain: -0.8, q: 1.2 },
+                    { freq: 2100, gain: 2.2, q: 1.2 },
+                    { freq: 3800, gain: 1.8, q: 1.1 },
+                    { freq: 7800, gain: 2, q: 1.0 },
+                    { freq: 13200, gain: 2.2, q: 0.9 }
+                  ]
+                }
+              },
+              tha_doggfather: {
+                label: "Tha Doggfather (1996)",
+                eq: {
+                  name: "Tha Doggfather",
+                  notes: "Smoothed-out funk-laden grooves: heavy round low-end, warm Fender Rhodes chords, and intimate vocal resonance.",
+                  bands: [
+                    { freq: 48, gain: 2.8, q: 1.0 },
+                    { freq: 125, gain: 2.2, q: 1.1 },
+                    { freq: 290, gain: 1, q: 1.1 },
+                    { freq: 680, gain: -1, q: 1.2 },
+                    { freq: 1900, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1.2, q: 1.0 },
+                    { freq: 8000, gain: 1.8, q: 1.0 },
+                    { freq: 13000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              rhythm_and_gangsta: {
+                label: "R&G (Rhythm & Gangsta): The Masterpiece (2004)",
+                eq: {
+                  name: "Drop It Pop Funk",
+                  notes: "The Neptunes club mastery: punchy minimal bass snaps, crisp percussive tongue-clicks, and ultra-wide bright highs.",
+                  bands: [
+                    { freq: 44, gain: 2.8, q: 1.2 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 240, gain: -1.5, q: 1.4 },
+                    { freq: 720, gain: 0.5, q: 1.1 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4800, gain: 2.2, q: 1.2 },
+                    { freq: 9000, gain: 2.8, q: 1.1 },
+                    { freq: 14500, gain: 2.8, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          "50_cent": {
+            label: "50 Cent",
+            eq: {
+              name: "G-Unit Iron Beat",
+              notes: "Punchy aggressive 2000s club hip-hop: muscular 110Hz kick thump, commanding vocal bite at 2.4kHz, and razor crisp hi-hat sizzle.",
+              bands: [
+                { freq: 44, gain: 3.2, q: 1.2 },
+                { freq: 110, gain: 3, q: 1.2 },
+                { freq: 250, gain: -1, q: 1.3 },
+                { freq: 650, gain: 0, q: 1.1 },
+                { freq: 2400, gain: 2.6, q: 1.3 },
+                { freq: 4500, gain: 2, q: 1.2 },
+                { freq: 8500, gain: 2.4, q: 1.1 },
+                { freq: 14000, gain: 2.2, q: 0.9 }
+              ]
+            },
+            albums: {
+              get_rich_or_die_tryin: {
+                label: "Get Rich or Die Tryin' (2003)",
+                eq: {
+                  name: "Get Rich Punch",
+                  notes: "Monumental Dre & Em production: earth-shaking sub-bass drops, chest-hitting snare cracks, and bulletproof vocal presence.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.2 },
+                    { freq: 112, gain: 3.2, q: 1.2 },
+                    { freq: 240, gain: -1.2, q: 1.4 },
+                    { freq: 680, gain: 0.2, q: 1.1 },
+                    { freq: 2500, gain: 2.8, q: 1.3 },
+                    { freq: 4600, gain: 2.2, q: 1.2 },
+                    { freq: 8800, gain: 2.5, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              the_massacre: {
+                label: "The Massacre (2005)",
+                eq: {
+                  name: "Massacre Banger",
+                  notes: "Massive polished club rap: subterranean low-end swell at 40Hz, vibrant synth melodies, and aggressive hook cut.",
+                  bands: [
+                    { freq: 40, gain: 3.8, q: 1.2 },
+                    { freq: 115, gain: 2.8, q: 1.1 },
+                    { freq: 260, gain: -1.5, q: 1.3 },
+                    { freq: 650, gain: -0.2, q: 1.0 },
+                    { freq: 2300, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 2.2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              curtis: {
+                label: "Curtis (2007)",
+                eq: {
+                  name: "Curtis Electro",
+                  notes: "Late-2000s electro-hip-hop crossover: tight synthesizer basslines, bright vocal autotune edge, and airy pop shimmer.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.1 },
+                    { freq: 120, gain: 2.2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.3 },
+                    { freq: 700, gain: 0.5, q: 1.1 },
+                    { freq: 2200, gain: 2.2, q: 1.2 },
+                    { freq: 4800, gain: 2.2, q: 1.2 },
+                    { freq: 9000, gain: 2.8, q: 1.1 },
+                    { freq: 15000, gain: 2.8, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          lil_wayne: {
+            label: "Lil Wayne",
+            eq: {
+              name: "Weezy F Vocal",
+              notes: "Engineered for Wayne's unique raspy cadence: high-mid cut at 2.6kHz, controlled low-end bounce, and open airy treble.",
+              bands: [
+                { freq: 44, gain: 3.2, q: 1.2 },
+                { freq: 125, gain: 2, q: 1.1 },
+                { freq: 270, gain: -0.8, q: 1.2 },
+                { freq: 650, gain: -0.5, q: 1.1 },
+                { freq: 2600, gain: 3, q: 1.3 },
+                { freq: 4600, gain: 2, q: 1.2 },
+                { freq: 8600, gain: 2.4, q: 1.1 },
+                { freq: 14000, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              tha_carter_ii: {
+                label: "Tha Carter II (2005)",
+                eq: {
+                  name: "Carter II Pure",
+                  notes: "Prime southern lyricism and raw 808s: warm soul samples, deep southern bass rumble, and dry commanding vocal presence.",
+                  bands: [
+                    { freq: 46, gain: 3.2, q: 1.1 },
+                    { freq: 120, gain: 2.4, q: 1.1 },
+                    { freq: 280, gain: 0.5, q: 1.1 },
+                    { freq: 650, gain: -1, q: 1.2 },
+                    { freq: 2400, gain: 2.8, q: 1.2 },
+                    { freq: 4200, gain: 1.6, q: 1.1 },
+                    { freq: 8000, gain: 2, q: 1.0 },
+                    { freq: 13500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              tha_carter_iii: {
+                label: "Tha Carter III (2008)",
+                eq: {
+                  name: "Carter III Gold",
+                  notes: "Blockbuster cultural zenith: seismic 808 bass boom at 42Hz, lush vocal vocoder textures, and pristine pop-rap gloss.",
+                  bands: [
+                    { freq: 42, gain: 3.8, q: 1.2 },
+                    { freq: 115, gain: 2.2, q: 1.2 },
+                    { freq: 250, gain: -1.2, q: 1.3 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2600, gain: 3.2, q: 1.3 },
+                    { freq: 4800, gain: 2.2, q: 1.2 },
+                    { freq: 9000, gain: 2.8, q: 1.1 },
+                    { freq: 15000, gain: 2.8, q: 0.9 }
+                  ]
+                }
+              },
+              tha_carter_iv: {
+                label: "Tha Carter IV (2011)",
+                eq: {
+                  name: "Carter IV Boom",
+                  notes: "Stadium-scale bangers: heavy stadium 808 kicks, crisp claps at 1.8kHz, and aggressive cutting vocal definition.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.3 },
+                    { freq: 118, gain: 2, q: 1.1 },
+                    { freq: 260, gain: -1.5, q: 1.3 },
+                    { freq: 650, gain: -0.5, q: 1.1 },
+                    { freq: 2500, gain: 2.8, q: 1.2 },
+                    { freq: 4500, gain: 2.2, q: 1.2 },
+                    { freq: 8800, gain: 2.5, q: 1.1 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              tha_carter_v: {
+                label: "Tha Carter V (2018)",
+                eq: {
+                  name: "Carter V Emotion",
+                  notes: "Reflective mature trap masterpiece: cavernous 808 sub-bass, expressive vocal warmth, and detailed acoustic/sampled nuance.",
+                  bands: [
+                    { freq: 38, gain: 3.8, q: 1.2 },
+                    { freq: 125, gain: 1.8, q: 1.1 },
+                    { freq: 280, gain: -0.8, q: 1.2 },
+                    { freq: 620, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2.5, q: 1.2 },
+                    { freq: 4400, gain: 1.8, q: 1.1 },
+                    { freq: 8500, gain: 2.2, q: 1.1 },
+                    { freq: 14000, gain: 2.2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          nicki_minaj: {
+            label: "Nicki Minaj",
+            eq: {
+              name: "Barbie Rap Vocal",
+              notes: "Showcases Nicki's rapid-fire dynamics: pristine female rap clarity at 2.8kHz, powerful clean sub bounce, and glittering airy highs.",
+              bands: [
+                { freq: 44, gain: 3.2, q: 1.2 },
+                { freq: 120, gain: 1.8, q: 1.1 },
+                { freq: 260, gain: -1.2, q: 1.3 },
+                { freq: 680, gain: 0, q: 1.0 },
+                { freq: 2800, gain: 3.2, q: 1.3 },
+                { freq: 5000, gain: 2.2, q: 1.2 },
+                { freq: 9200, gain: 2.8, q: 1.1 },
+                { freq: 15000, gain: 3, q: 0.8 }
+              ]
+            },
+            albums: {
+              pink_friday: {
+                label: "Pink Friday (2010)",
+                eq: {
+                  name: "Pink Friday Pop",
+                  notes: "Electrifying debut fusion of pop-rap hooks and hardcore verses: punchy kicks, bright lead synths, and soaring highs.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.3 },
+                    { freq: 700, gain: 0.2, q: 1.0 },
+                    { freq: 2600, gain: 3, q: 1.3 },
+                    { freq: 4800, gain: 2.2, q: 1.2 },
+                    { freq: 9000, gain: 2.8, q: 1.1 },
+                    { freq: 14500, gain: 2.8, q: 0.9 }
+                  ]
+                }
+              },
+              the_pinkprint: {
+                label: "The Pinkprint (2014)",
+                eq: {
+                  name: "Pinkprint Deep",
+                  notes: "Introspective, bass-heavy tour de force: subterranean 808 depths, vulnerable vocal body, and crisp acoustic piano accents.",
+                  bands: [
+                    { freq: 40, gain: 4, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 250, gain: -1.5, q: 1.4 },
+                    { freq: 650, gain: -0.2, q: 1.1 },
+                    { freq: 2500, gain: 2.8, q: 1.3 },
+                    { freq: 4500, gain: 1.8, q: 1.2 },
+                    { freq: 8800, gain: 2.5, q: 1.1 },
+                    { freq: 14000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              queen: {
+                label: "Queen (2018)",
+                eq: {
+                  name: "Queen Royalty EQ",
+                  notes: "Regal boom-bap and trap anthems: hard-slapping snares, punchy sub hits at 42Hz, and commanding forward vocal presence.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.2 },
+                    { freq: 120, gain: 2.2, q: 1.1 },
+                    { freq: 270, gain: -1, q: 1.3 },
+                    { freq: 620, gain: 0, q: 1.0 },
+                    { freq: 2700, gain: 3, q: 1.3 },
+                    { freq: 4600, gain: 2, q: 1.2 },
+                    { freq: 8600, gain: 2.5, q: 1.1 },
+                    { freq: 14500, gain: 2.6, q: 0.9 }
+                  ]
+                }
+              },
+              pink_friday_2: {
+                label: "Pink Friday 2 (2023)",
+                eq: {
+                  name: "Pink Friday 2",
+                  notes: "Modern sonic spectacle: huge 808 rumble, lush sampled textures, and hyper-detailed modern pop-rap vocal clarity.",
+                  bands: [
+                    { freq: 39, gain: 4.2, q: 1.3 },
+                    { freq: 118, gain: 1.8, q: 1.2 },
+                    { freq: 260, gain: -1.5, q: 1.4 },
+                    { freq: 720, gain: 0, q: 1.1 },
+                    { freq: 2800, gain: 3, q: 1.2 },
+                    { freq: 5000, gain: 2.5, q: 1.2 },
+                    { freq: 9500, gain: 3, q: 1.0 },
+                    { freq: 15500, gain: 3, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          ice_spice: {
+            label: "Ice Spice",
+            eq: {
+              name: "Bronx Drill Pop",
+              notes: "Tuned for Bronx drill bounce: bouncy 45Hz sub-bass, clean vocal articulation at 2.4kHz, and sparkling modern trap hi-hats.",
+              bands: [
+                { freq: 45, gain: 4, q: 1.3 },
+                { freq: 130, gain: 1.5, q: 1.1 },
+                { freq: 270, gain: -1.8, q: 1.4 },
+                { freq: 650, gain: -0.5, q: 1.1 },
+                { freq: 2400, gain: 2.8, q: 1.2 },
+                { freq: 4500, gain: 2, q: 1.2 },
+                { freq: 9000, gain: 2.8, q: 1.1 },
+                { freq: 14500, gain: 3, q: 0.9 }
+              ]
+            },
+            albums: {
+              like_ep: {
+                label: "Like..? (2023)",
+                eq: {
+                  name: "Like Drill Wave",
+                  notes: "Breakout NYC drill sound: heavy sliding 808 subs at 44Hz, snappy sample flips, and calm up-front vocal delivery.",
+                  bands: [
+                    { freq: 44, gain: 4.2, q: 1.3 },
+                    { freq: 128, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -2, q: 1.4 },
+                    { freq: 680, gain: -0.5, q: 1.0 },
+                    { freq: 2300, gain: 2.6, q: 1.2 },
+                    { freq: 4400, gain: 1.8, q: 1.1 },
+                    { freq: 8800, gain: 2.5, q: 1.1 },
+                    { freq: 14000, gain: 2.8, q: 0.9 }
+                  ]
+                }
+              },
+              y2k_album: {
+                label: "Y2K! (2024)",
+                eq: {
+                  name: "Y2K High Energy",
+                  notes: "Fast-paced club and drill synthesis: relentless punchy kick, hyper-bright percussive rolls, and crystal-clear vocal pop.",
+                  bands: [
+                    { freq: 46, gain: 3.8, q: 1.2 },
+                    { freq: 135, gain: 1.8, q: 1.1 },
+                    { freq: 260, gain: -1.5, q: 1.3 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2500, gain: 3, q: 1.3 },
+                    { freq: 4800, gain: 2.2, q: 1.2 },
+                    { freq: 9200, gain: 3, q: 1.1 },
+                    { freq: 15000, gain: 3, q: 0.9 }
+                  ]
+                }
+              },
+              like_deluxe: {
+                label: "Like..? (Deluxe) (2023)",
+                eq: {
+                  name: "Like Deluxe 808",
+                  notes: "Expanded low-end authority: subterranean bass extensions, refined high-frequency air, and crisp vocal stereo imaging.",
+                  bands: [
+                    { freq: 42, gain: 4.5, q: 1.3 },
+                    { freq: 125, gain: 1.5, q: 1.1 },
+                    { freq: 275, gain: -1.6, q: 1.4 },
+                    { freq: 640, gain: -0.4, q: 1.1 },
+                    { freq: 2400, gain: 2.8, q: 1.2 },
+                    { freq: 4600, gain: 2, q: 1.2 },
+                    { freq: 8900, gain: 2.8, q: 1.1 },
+                    { freq: 14500, gain: 3, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          mac_miller: {
+            label: "Mac Miller",
+            eq: {
+              name: "Swimming Soul EQ",
+              notes: "Warm, organic multi-instrumental tuning: deep analog bass guitar, rich vocal nuance at 1.8kHz, and velvety vintage air.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.1 },
+                { freq: 125, gain: 2, q: 1.0 },
+                { freq: 280, gain: 0.5, q: 1.1 },
+                { freq: 650, gain: -1, q: 1.2 },
+                { freq: 1800, gain: 2.2, q: 1.2 },
+                { freq: 3800, gain: 1.5, q: 1.1 },
+                { freq: 7800, gain: 2, q: 1.0 },
+                { freq: 13500, gain: 2.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              watching_movies: {
+                label: "Watching Movies with the Sound Off (2013)",
+                eq: {
+                  name: "Watching Movies",
+                  notes: "Psychedelic experimental rap: detuned 808 rumble, surreal vocal filters, and brooding atmospheric depth.",
+                  bands: [
+                    { freq: 44, gain: 3.2, q: 1.2 },
+                    { freq: 118, gain: 1.8, q: 1.1 },
+                    { freq: 260, gain: -1.2, q: 1.3 },
+                    { freq: 680, gain: 0, q: 1.0 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1.5, q: 1.1 },
+                    { freq: 8200, gain: 2.2, q: 1.1 },
+                    { freq: 13800, gain: 2.2, q: 0.9 }
+                  ]
+                }
+              },
+              faces: {
+                label: "Faces (2014)",
+                eq: {
+                  name: "Faces Jazz Noir",
+                  notes: "Masterwork mixtape of jazz-infused darkness: warm upright bass, intricate live percussion, and intimate confessional vocals.",
+                  bands: [
+                    { freq: 52, gain: 2.8, q: 1.0 },
+                    { freq: 130, gain: 2.2, q: 1.1 },
+                    { freq: 310, gain: 0.8, q: 1.0 },
+                    { freq: 720, gain: -0.8, q: 1.2 },
+                    { freq: 1900, gain: 2.2, q: 1.2 },
+                    { freq: 3600, gain: 1.4, q: 1.1 },
+                    { freq: 7500, gain: 1.8, q: 1.0 },
+                    { freq: 13000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              good_am: {
+                label: "GO:OD AM (2015)",
+                eq: {
+                  name: "GO:OD AM Morning",
+                  notes: "Energetic, revitalized hip-hop sound: punchy kick attack, vibrant keyboard harmonies, and commanding vocal clarity.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.1 },
+                    { freq: 120, gain: 2.4, q: 1.1 },
+                    { freq: 270, gain: -0.5, q: 1.2 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2300, gain: 2.4, q: 1.2 },
+                    { freq: 4500, gain: 1.8, q: 1.1 },
+                    { freq: 8500, gain: 2.2, q: 1.1 },
+                    { freq: 14000, gain: 2.2, q: 0.9 }
+                  ]
+                }
+              },
+              swimming: {
+                label: "Swimming (2018)",
+                eq: {
+                  name: "Swimming Ocean",
+                  notes: "Lush neo-soul masterpiece: gorgeous Thundercat basslines, sweeping strings, and gentle breathy vocal intimacy.",
+                  bands: [
+                    { freq: 50, gain: 2.8, q: 1.0 },
+                    { freq: 128, gain: 2.5, q: 1.0 },
+                    { freq: 290, gain: 0.8, q: 1.1 },
+                    { freq: 600, gain: -1.2, q: 1.3 },
+                    { freq: 1700, gain: 2.4, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.1 },
+                    { freq: 7500, gain: 2, q: 1.0 },
+                    { freq: 13500, gain: 2.8, q: 0.9 }
+                  ]
+                }
+              },
+              circles: {
+                label: "Circles (2020)",
+                eq: {
+                  name: "Circles Acoustic",
+                  notes: "Jon Brion co-produced acoustic folk-pop beauty: warm analog roundness, intimate close-mic vocals, and gentle natural shimmer.",
+                  bands: [
+                    { freq: 55, gain: 2.2, q: 0.9 },
+                    { freq: 135, gain: 2, q: 1.0 },
+                    { freq: 320, gain: 0.5, q: 1.1 },
+                    { freq: 700, gain: -1, q: 1.3 },
+                    { freq: 1600, gain: 2.2, q: 1.2 },
+                    { freq: 3400, gain: 1.2, q: 1.0 },
+                    { freq: 7200, gain: 1.6, q: 1.0 },
+                    { freq: 13000, gain: 2.2, q: 0.9 }
                   ]
                 }
               }
@@ -46089,6 +48754,1014 @@ const MUSIC_DATABASE = {
                 }
               }
             }
+          },
+          raye: {
+            label: "RAYE",
+            eq: {
+              name: "RAYE Signature",
+              notes: "EQ master per la voce potente e le produzioni orchestrali-urban di RAYE: sub controllato a 48Hz, corpo vocale a 140Hz, pulizia fango a 280Hz, apertura del timbro vocale a 2.4kHz e ariosità setosa a 13.5kHz.",
+              bands: [
+                { freq: 48, gain: 2, q: 1.2 },
+                { freq: 140, gain: 1.5, q: 1.1 },
+                { freq: 280, gain: -1, q: 1.3 },
+                { freq: 650, gain: 0.5, q: 1.0 },
+                { freq: 2400, gain: 2.5, q: 1.3 },
+                { freq: 4600, gain: 1, q: 1.2 },
+                { freq: 8200, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              my_21st_century_blues: {
+                label: "My 21st Century Blues (2023)",
+                eq: {
+                  name: "21st Cent Blues",
+                  notes: "Taratura chirurgica per hit come Escapism e Oscar Winning Tears: sub-bass profondo a 44Hz, rullanti incisivi a 220Hz, voce drammatica in primo piano a 2.6kHz e levigatezza sulle sibilanti a 7.8kHz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.3 },
+                    { freq: 130, gain: 1, q: 1.2 },
+                    { freq: 220, gain: 1.5, q: 1.1 },
+                    { freq: 550, gain: -1, q: 1.3 },
+                    { freq: 2600, gain: 2, q: 1.4 },
+                    { freq: 4800, gain: 1, q: 1.2 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              euphoric_sad_songs: {
+                label: "Euphoric Sad Songs (2020)",
+                eq: {
+                  name: "Euphoric Pop",
+                  notes: "Dance-pop emotivo ed elettronico: cassa four-on-the-floor pulsante a 55Hz, calore del sinth-bass a 125Hz, chiarezza delle armonie vocali a 2.2kHz e sparkle moderno sui piatti a 13kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 125, gain: 1.5, q: 1.1 },
+                    { freq: 260, gain: -0.5, q: 1.2 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              my_21st_century_symphony: {
+                label: "My 21st Century Symphony (2024)",
+                eq: {
+                  name: "21st Symphony",
+                  notes: "Registrazione live con orchestra alla Royal Albert Hall: estensione della sezione ottoni e archi, spazialità acustica, corpo del contrabbasso a 120Hz e palcoscenico aereo a 15kHz.",
+                  bands: [
+                    { freq: 42, gain: 1.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: 0.5, q: 1.1 },
+                    { freq: 2100, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          teddy_swims: {
+            label: "Teddy Swims",
+            eq: {
+              name: "Teddy Soul Voice",
+              notes: "Calibrazione incentrata sul timbro baritonale ruggente: spinta fondamentale a 145Hz, corpo al rullante a 240Hz, controllo del nasale a 750Hz e presenza calda a 2.3kHz senza asprezze.",
+              bands: [
+                { freq: 50, gain: 2, q: 1.2 },
+                { freq: 145, gain: 2.5, q: 1.2 },
+                { freq: 240, gain: 1, q: 1.1 },
+                { freq: 750, gain: -1, q: 1.3 },
+                { freq: 2300, gain: 2, q: 1.3 },
+                { freq: 4500, gain: 1, q: 1.2 },
+                { freq: 7200, gain: 1.5, q: 1.1 },
+                { freq: 13000, gain: 1.5, q: 1.0 }
+              ]
+            },
+            albums: {
+              ive_tried_everything_part1: {
+                label: "I've Tried Everything But Therapy (Part 1) (2023)",
+                eq: {
+                  name: "Therapy Part 1",
+                  notes: "Profilo per capolavori come Lose Control: kick profondo a 46Hz, calore analogico del basso a 135Hz, mordente del graffiato a 2.5kHz e setosità sulle alte frequenze a 14kHz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.1 },
+                    { freq: 680, gain: -1, q: 1.3 },
+                    { freq: 2500, gain: 2.5, q: 1.4 },
+                    { freq: 4600, gain: 1, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              ive_tried_everything_part2: {
+                label: "I've Tried Everything But Therapy (Part 2) (2025)",
+                eq: {
+                  name: "Therapy Part 2",
+                  notes: "Evoluzione sonora con venature funk/soul moderno: groove articolato a 120Hz, separazione delle sezioni fiati a 800Hz, voce intima e brillante a 2.8kHz e rifinitura velluto a 13.5kHz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.1 },
+                    { freq: 260, gain: -0.5, q: 1.2 },
+                    { freq: 800, gain: 1, q: 1.1 },
+                    { freq: 2800, gain: 2, q: 1.3 },
+                    { freq: 4400, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              tough_love: {
+                label: "Tough Love (2022)",
+                eq: {
+                  name: "Tough Love EP",
+                  notes: "R&B crudo e sincero: risonanza vocale corposa a 150Hz, eliminazione del boxiness a 480Hz, definizione delle chitarre elettriche a 2.2kHz e lucentezza aerea.",
+                  bands: [
+                    { freq: 48, gain: 1.5, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 480, gain: -1.5, q: 1.4 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7000, gain: 1.5, q: 1.1 },
+                    { freq: 12500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              sleep_talking: {
+                label: "Sleep Talking (2022)",
+                eq: {
+                  name: "Sleep Talking",
+                  notes: "Ballate confessionali ed eleganti: sub avvolgente a 42Hz, chitarra acustica vellutata a 110Hz, voce intima ravvicinata a 2.4kHz e rifinitura setosa a 14.5kHz.",
+                  bands: [
+                    { freq: 42, gain: 1.5, q: 1.1 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 230, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          benson_boone: {
+            label: "Benson Boone",
+            eq: {
+              name: "Benson Dynamics",
+              notes: "Profilo per esaltare l'ampia escursione dinamica: bassi controllati a 50Hz, calore del pianoforte a 180Hz, apertura sui medi superiori per l'esplosione vocale a 2.7kHz e treble cristallino a 14kHz.",
+              bands: [
+                { freq: 50, gain: 2, q: 1.2 },
+                { freq: 130, gain: 1.5, q: 1.1 },
+                { freq: 240, gain: 1, q: 1.2 },
+                { freq: 580, gain: -1, q: 1.3 },
+                { freq: 2700, gain: 2.5, q: 1.4 },
+                { freq: 4800, gain: 1.5, q: 1.2 },
+                { freq: 8400, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              fireworks_and_rollerblades: {
+                label: "Fireworks & Rollerblades (2024)",
+                eq: {
+                  name: "Fireworks Boone",
+                  notes: "Taratura specifica per hit mondiali come Beautiful Things e Slow It Down: sub profondo ma compatto a 45Hz, peso del pianoforte a 140Hz, brillantezza e proiezione vocale a 2.8kHz e trasparenza a 15kHz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 1.5, q: 1.1 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 620, gain: -1, q: 1.3 },
+                    { freq: 2800, gain: 3, q: 1.4 },
+                    { freq: 5000, gain: 1.5, q: 1.2 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              walk_me_home: {
+                label: "Walk Me Home... (2022)",
+                eq: {
+                  name: "Walk Me Home",
+                  notes: "Ballate pop intime come GHOST TOWN e In the Stars: risonanza dolce della chitarra e del piano a 125Hz, voce naturale ed emotiva a 2.3kHz ed eliminazione delle sibilanti a 7.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 500, gain: -0.5, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 7200, gain: 1, q: 1.2 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              pulse: {
+                label: "Pulse (2023)",
+                eq: {
+                  name: "Pulse Pop Rock",
+                  notes: "Sonorità uptempo e ritmiche incalzanti: kick d'impatto a 52Hz, basso scattante a 135Hz, chitarre d'accompagnamento energiche a 2.5kHz ed enfasi sui dettagli ritmici a 8kHz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 260, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          hozier: {
+            label: "Hozier",
+            eq: {
+              name: "Hozier Master",
+              notes: "Ottimizzazione per il sound gospel-roots maestoso di Hozier: fondamenta percussive a 48Hz, corpo baritonale a 130Hz, controllo del riverbero a 320Hz e trasparenza sui dettagli acustici a 13.5kHz.",
+              bands: [
+                { freq: 48, gain: 2, q: 1.2 },
+                { freq: 130, gain: 2.5, q: 1.2 },
+                { freq: 320, gain: -1, q: 1.3 },
+                { freq: 650, gain: 0.5, q: 1.0 },
+                { freq: 2200, gain: 2, q: 1.2 },
+                { freq: 4200, gain: 1, q: 1.2 },
+                { freq: 7800, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              hozier_self_titled: {
+                label: "Hozier (2014)",
+                eq: {
+                  name: "Hozier Debut",
+                  notes: "Profilo per Take Me to Church e Cherry Wine: impatto corale grandioso, chitarre acustiche risonanti a 140Hz, spazialità della stanza e voce ieratica messa a fuoco a 2.4kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -0.5, q: 1.2 },
+                    { freq: 600, gain: 0.5, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              wasteland_baby: {
+                label: "Wasteland, Baby! (2019)",
+                eq: {
+                  name: "Wasteland Sound",
+                  notes: "Sonorità soul-blues calde e viscerali: sub rotondo a 45Hz, calore del basso a 125Hz, apertura alle voci femminili di supporto a 2.6kHz e levigatezza naturale sulle alte frequenze.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.2 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 300, gain: -0.5, q: 1.1 },
+                    { freq: 700, gain: 0.5, q: 1.0 },
+                    { freq: 2600, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              unreal_unearth: {
+                label: "Unreal Unearth (2023)",
+                eq: {
+                  name: "Unreal Unearth",
+                  notes: "Ispirato all'Inferno di Dante: produzione sinfonica e rock moderno, sub massiccio per Too Sweet a 44Hz, archi drammatici a 1.8kHz e ariosità eterea a 15kHz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.3 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 260, gain: 0.5, q: 1.1 },
+                    { freq: 580, gain: -1, q: 1.3 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.2 },
+                    { freq: 8200, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              unaired: {
+                label: "Unaired (2024)",
+                eq: {
+                  name: "Unaired EP Tone",
+                  notes: "Taratura per brani come Too Sweet: basso funk ipnotico a 115Hz, transienti di cassa netti a 55Hz, voce setosa a 2.5kHz e brillantezza morbida sui cembali.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: -0.5, q: 1.2 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          noah_kahan: {
+            label: "Noah Kahan",
+            eq: {
+              name: "Noah Folk Pop",
+              notes: "Equilibrio tra il picking acustico cristallino e il calore della cassa folk: estensione controllata a 50Hz, risonanza delle corde a 135Hz, brillantezza del banjo a 3.2kHz e ariosità a 14kHz.",
+              bands: [
+                { freq: 50, gain: 2, q: 1.2 },
+                { freq: 135, gain: 1.5, q: 1.1 },
+                { freq: 260, gain: 0.5, q: 1.0 },
+                { freq: 600, gain: -0.5, q: 1.2 },
+                { freq: 2200, gain: 2, q: 1.3 },
+                { freq: 3600, gain: 1.5, q: 1.2 },
+                { freq: 8000, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              busyhead: {
+                label: "Busyhead (2019)",
+                eq: {
+                  name: "Busyhead Pop",
+                  notes: "Produzione indie-pop brillante di debutto: cassa scattante a 58Hz, linea vocale giovane e diretta a 2.4kHz, controllo del medio-basso per evitare ingombri timbrici.",
+                  bands: [
+                    { freq: 58, gain: 1.5, q: 1.1 },
+                    { freq: 125, gain: 1.5, q: 1.1 },
+                    { freq: 250, gain: -0.5, q: 1.2 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.1 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              i_was_i_am: {
+                label: "I Was / I Am (2021)",
+                eq: {
+                  name: "I Was I Am Folk",
+                  notes: "Maturazione sonora più acustica e stratificata: risonanza della cassa a 52Hz, calore delle chitarre a 140Hz, separazione delle armonie a 2.5kHz e smusso delle alte frequenze.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              stick_season: {
+                label: "Stick Season (2022)",
+                eq: {
+                  name: "Stick Season",
+                  notes: "Capolavoro folk-rock: cassa stomping potente a 46Hz, risonanza delle corde Martin acustiche a 130Hz, attacco del banjo e mordente vocale a 2.8kHz e spazialità del New England.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.3 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: -1, q: 1.3 },
+                    { freq: 2800, gain: 2.5, q: 1.4 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              stick_season_forever: {
+                label: "Stick Season (Forever) (2024)",
+                eq: {
+                  name: "Stick Forever",
+                  notes: "Edizione ampliata con duetti eccellenti (Post Malone, Kacey Musgraves): calibrazione perfetta della doppia voce a 2.4kHz, bassi caldi e ariosità estesa a 15kHz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 620, gain: -0.5, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8400, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          tate_mcrae: {
+            label: "Tate McRae",
+            eq: {
+              name: "Tate Pop Punch",
+              notes: "Scolpito per le produzioni club-pop moderne: bassi 808 profondi e precisi a 45Hz, kick snap a 110Hz, ripulitura a 300Hz, voce presente e cristallina a 2.8kHz e lucentezza ultra-moderna a 14kHz.",
+              bands: [
+                { freq: 45, gain: 3, q: 1.3 },
+                { freq: 110, gain: 2, q: 1.2 },
+                { freq: 300, gain: -1, q: 1.3 },
+                { freq: 680, gain: 0, q: 1.0 },
+                { freq: 2800, gain: 2.5, q: 1.4 },
+                { freq: 4600, gain: 1.5, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              i_used_to_think_i_could_fly: {
+                label: "I Used to Think I Could Fly (2022)",
+                eq: {
+                  name: "Fly Pop Sound",
+                  notes: "Debut album dal piglio pop-punk e trap-pop: punch di cassa netto a 52Hz, presenza vocale intima a 2.5kHz ed enfasi sulle chitarre scure e synth.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 1.5, q: 1.1 },
+                    { freq: 250, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -0.5, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              think_later: {
+                label: "Think Later (2023)",
+                eq: {
+                  name: "Think Later Pop",
+                  notes: "Ottimizzato per super hit mondiali come Greedy ed Exes: sub-bass esplosivo a 42Hz, attacco percussivo a 125Hz, voce forward senza sibilanti a 2.9kHz e high-end brillante.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.4 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.3 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2900, gain: 2.5, q: 1.4 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 8800, gain: 2, q: 1.2 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              too_young_to_be_sad: {
+                label: "Too Young to Be Sad (2021)",
+                eq: {
+                  name: "Too Young Sad",
+                  notes: "EP dell'esplosione globale con You Broke Me First: 808 cupo a 48Hz, riverbero vocale controllato a 350Hz, emotività vocale esaltata a 2.4kHz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.3 },
+                    { freq: 115, gain: 1.5, q: 1.1 },
+                    { freq: 350, gain: -1, q: 1.3 },
+                    { freq: 750, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              one_day: {
+                label: "One Day (2020)",
+                eq: {
+                  name: "One Day Acoustic",
+                  notes: "Primi successi intimi piano e voce: calore delle tastiere a 130Hz, voce cristallina e delicata a 2.2kHz e trasparenza naturale senza enfasi artificiali.",
+                  bands: [
+                    { freq: 58, gain: 1, q: 1.0 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7600, gain: 1, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          lana_del_rey: {
+            label: "Lana Del Rey",
+            eq: {
+              name: "Lana Cinematic",
+              notes: "Suono vintage e maestoso: calore profondo a 50Hz, corpo setoso della voce a 140Hz, attenuazione dei medi aspri a 800Hz, dolcezza vellutata a 2.2kHz e ariosità aperta a 13kHz.",
+              bands: [
+                { freq: 50, gain: 2, q: 1.1 },
+                { freq: 140, gain: 2.5, q: 1.2 },
+                { freq: 270, gain: 0.5, q: 1.0 },
+                { freq: 800, gain: -1, q: 1.2 },
+                { freq: 2200, gain: 1.5, q: 1.2 },
+                { freq: 4200, gain: 0.5, q: 1.1 },
+                { freq: 7800, gain: 1, q: 1.1 },
+                { freq: 13000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              born_to_die: {
+                label: "Born to Die (2012)",
+                eq: {
+                  name: "Born To Die LDR",
+                  notes: "La pietra miliare del sad-core orchestrale e hip-hop beat: bassi 808 cinematografici a 45Hz, archi dorati a 1.8kHz, voce seducente e controllo delle consonanti aspre a 7kHz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 260, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 7200, gain: 1, q: 1.2 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              ultraviolence: {
+                label: "Ultraviolence (2014)",
+                eq: {
+                  name: "Ultraviolence",
+                  notes: "Produzione analogica e psichedelica curata da Dan Auerbach: chitarre cariche di riverbero primaverile, corpo caldo a 150Hz, spazialità californiana e alti morbidi a nastro.",
+                  bands: [
+                    { freq: 52, gain: 1.5, q: 1.1 },
+                    { freq: 150, gain: 2.5, q: 1.2 },
+                    { freq: 300, gain: 0, q: 1.0 },
+                    { freq: 600, gain: 0.5, q: 1.1 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 0.5, q: 1.2 },
+                    { freq: 7000, gain: 1, q: 1.1 },
+                    { freq: 12500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              honeymoon: {
+                label: "Honeymoon (2015)",
+                eq: {
+                  name: "Honeymoon Dream",
+                  notes: "Atmosfere jazz/barocche rallentate e sontuose: sub ovattato a 42Hz, archi avvolgenti a 125Hz, voce bisbigliata ravvicinata a 2.4kHz e riverbero d'ambiente a 14kHz.",
+                  bands: [
+                    { freq: 42, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2.5, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 720, gain: -0.5, q: 1.2 },
+                    { freq: 2400, gain: 1.5, q: 1.2 },
+                    { freq: 4000, gain: 0.5, q: 1.1 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              lust_for_life: {
+                label: "Lust for Life (2017)",
+                eq: {
+                  name: "Lust For Life",
+                  notes: "Contaminazioni trap e pop stellare: cassa definita a 50Hz, calore analogico a 130Hz, duetti con The Weeknd e Stevie Nicks ben bilanciati a 2.3kHz e rifinitura trasparente.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 250, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              norman_fucking_rockwell: {
+                label: "Norman Fucking Rockwell! (2019)",
+                eq: {
+                  name: "NFR Folk Master",
+                  notes: "La vetta acclamata dalla critica con Jack Antonoff: pianoforte acustico nitido a 140Hz, chitarra folk gentile, purezza vocale totale a 2.5kHz e totale assenza di affaticamento d'ascolto.",
+                  bands: [
+                    { freq: 48, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 550, gain: -0.5, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              ocean_blvd: {
+                label: "Did You Know That There's a Tunnel Under Ocean Blvd (2023)",
+                eq: {
+                  name: "Ocean Blvd Lana",
+                  notes: "Opera intima e confessionale: sub vellutato per A&W a 40Hz, corpo intimo del canto a 130Hz, sfumature gospel sui cori a 2.2kHz e naturalezza d'ascolto ai massimi livelli.",
+                  bands: [
+                    { freq: 40, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.1 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          rihanna: {
+            label: "Rihanna",
+            eq: {
+              name: "Rihanna Master",
+              notes: "Taratura per l'impatto esplosivo di Rihanna: sub potente e solido a 45Hz, punch del rullante a 130Hz, controllo del medio a 600Hz, voce penetrante e carismatica a 2.5kHz e brillantezza moderna a 13.5kHz.",
+              bands: [
+                { freq: 45, gain: 2.5, q: 1.3 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 260, gain: -0.5, q: 1.2 },
+                { freq: 600, gain: 0, q: 1.0 },
+                { freq: 2500, gain: 2.5, q: 1.4 },
+                { freq: 4600, gain: 1, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 13500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              good_girl_gone_bad: {
+                label: "Good Girl Gone Bad (2007)",
+                eq: {
+                  name: "Good Girl Bad",
+                  notes: "L'era di Umbrella e Don't Stop the Music: cassa da club definita a 52Hz, synth bass pulito a 120Hz, voce squillante inconfondibile a 2.6kHz e high-end cristallino a 14kHz.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 1.5, q: 1.1 },
+                    { freq: 240, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2600, gain: 2.5, q: 1.4 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 8800, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              loud: {
+                label: "Loud (2010)",
+                eq: {
+                  name: "Loud Dance Pop",
+                  notes: "Energia pura dance-pop ed EDM con Only Girl e S&M: sub esplosivo a 48Hz, corpo della cassa a 115Hz, mordente sui ritornelli a 2.8kHz e lucentezza brillante a 13kHz.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1, q: 1.3 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2800, gain: 2.5, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 13000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              talk_that_talk: {
+                label: "Talk That Talk (2011)",
+                eq: {
+                  name: "Talk That Talk",
+                  notes: "La collaborazione immortale con Calvin Harris in We Found Love: synth trance aperti, sub-bass serrato a 44Hz, voce chiara e brillante a 2.7kHz.",
+                  bands: [
+                    { freq: 44, gain: 2.5, q: 1.3 },
+                    { freq: 125, gain: 1.5, q: 1.1 },
+                    { freq: 250, gain: -0.5, q: 1.2 },
+                    { freq: 600, gain: 0, q: 1.0 },
+                    { freq: 2700, gain: 2, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.2 },
+                    { freq: 8600, gain: 2, q: 1.1 },
+                    { freq: 13500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              unapologetic: {
+                label: "Unapologetic (2012)",
+                eq: {
+                  name: "Unapologetic Rih",
+                  notes: "Da Diamonds a Stay: profondità dei bassi a 46Hz, calore del pianoforte a 140Hz, estensione vocale emotiva a 2.4kHz e ariosità aperta a 14.5kHz.",
+                  bands: [
+                    { freq: 46, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 580, gain: -0.5, q: 1.2 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4400, gain: 1, q: 1.2 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              anti: {
+                label: "Anti (2016)",
+                eq: {
+                  name: "Anti Soul Pop",
+                  notes: "Il capolavoro maturo di Rihanna (Work, Love on the Brain): 808 morbido e corposo a 42Hz, calore analogico soul a 135Hz, voce passionale ricca di armoniche a 2.2kHz e zero fatica.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.3 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0.5, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2.5, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          miley_cyrus: {
+            label: "Miley Cyrus",
+            eq: {
+              name: "Miley Rock Pop",
+              notes: "Esaltazione del celebre graffiato vocale e dell'impatto ritmico: cassa vigorosa a 50Hz, calore del petto a 150Hz, eliminazione del fango a 350Hz, mordente del grit a 2.6kHz e piatti aperti a 13.5kHz.",
+              bands: [
+                { freq: 50, gain: 2, q: 1.2 },
+                { freq: 150, gain: 2, q: 1.2 },
+                { freq: 350, gain: -1, q: 1.3 },
+                { freq: 700, gain: 0, q: 1.0 },
+                { freq: 2600, gain: 2.5, q: 1.3 },
+                { freq: 4500, gain: 1.5, q: 1.2 },
+                { freq: 8200, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              bangerz: {
+                label: "Bangerz (2013)",
+                eq: {
+                  name: "Bangerz Trap Pop",
+                  notes: "La svolta trap-pop con Mike WiLL Made-It (Wrecking Ball, We Can't Stop): 808 ultra-profondo a 44Hz, voce cristallina in primo piano a 2.5kHz ed enfasi sulle esplosioni ritmiche.",
+                  bands: [
+                    { freq: 44, gain: 3, q: 1.3 },
+                    { freq: 120, gain: 1.5, q: 1.1 },
+                    { freq: 260, gain: -0.5, q: 1.2 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2500, gain: 2.5, q: 1.4 },
+                    { freq: 4400, gain: 1, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              plastic_hearts: {
+                label: "Plastic Hearts (2020)",
+                eq: {
+                  name: "Plastic Hearts",
+                  notes: "Il tributo glam-rock e new wave (Midnight Sky, Prisoner): chitarre graffianti a 1.9kHz, corpo del rullante anni '80 a 200Hz, voce roca favolosa a 2.8kHz e piatti squillanti.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 200, gain: 1.5, q: 1.2 },
+                    { freq: 600, gain: -0.5, q: 1.2 },
+                    { freq: 2800, gain: 2.5, q: 1.3 },
+                    { freq: 4600, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              endless_summer_vacation: {
+                label: "Endless Summer Vacation (2023)",
+                eq: {
+                  name: "Endless Summer",
+                  notes: "L'era trionfale di Flowers: groove di basso funk-pop lussuoso a 115Hz, cassa bilanciata a 50Hz, voce radiosa a 2.4kHz e finitura estiva setosa a 15kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.2 },
+                    { freq: 8400, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              cant_be_tamed: {
+                label: "Can't Be Tamed (2010)",
+                eq: {
+                  name: "Cant Be Tamed",
+                  notes: "Synth-pop aggressivo ed elettronico: kick teso a 55Hz, pulsazione dei sintetizzatori a 130Hz, voce squillante a 2.7kHz ed energia sui medio-alti.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 250, gain: 0, q: 1.0 },
+                    { freq: 700, gain: -0.5, q: 1.2 },
+                    { freq: 2700, gain: 2, q: 1.3 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 8600, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              younger_now: {
+                label: "Younger Now (2017)",
+                eq: {
+                  name: "Younger Now Pop",
+                  notes: "Sonorità country-pop e acustiche (Malibu): calore delle chitarre a 140Hz, kick morbido a 52Hz, voce solare e rilassata a 2.2kHz e trasparenza naturale.",
+                  bands: [
+                    { freq: 52, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 280, gain: 0, q: 1.0 },
+                    { freq: 600, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          justin_bieber: {
+            label: "Justin Bieber",
+            eq: {
+              name: "Bieber Pop R&B",
+              notes: "Ottimizzazione per il pop moderno e R&B: sub-basso profondo e pulito a 46Hz, cassa scattante a 115Hz, pulizia a 300Hz, voce vellutata e ariosa a 2.6kHz e levigatezza sulle alte.",
+              bands: [
+                { freq: 46, gain: 2.5, q: 1.3 },
+                { freq: 115, gain: 2, q: 1.2 },
+                { freq: 300, gain: -1, q: 1.3 },
+                { freq: 700, gain: 0, q: 1.0 },
+                { freq: 2600, gain: 2.5, q: 1.4 },
+                { freq: 4500, gain: 1, q: 1.2 },
+                { freq: 8500, gain: 2, q: 1.1 },
+                { freq: 14000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              purpose: {
+                label: "Purpose (2015)",
+                eq: {
+                  name: "Purpose EDM Pop",
+                  notes: "La rinascita tropical-house ed EDM (Sorry, What Do You Mean?, Love Yourself): sub morbido a 45Hz, kick snap preciso a 110Hz, voce calda e limpida a 2.7kHz e spazialità high-end.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.3 },
+                    { freq: 110, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -0.5, q: 1.2 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2700, gain: 2.5, q: 1.4 },
+                    { freq: 4600, gain: 1.5, q: 1.2 },
+                    { freq: 8600, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              changes: {
+                label: "Changes (2020)",
+                eq: {
+                  name: "Changes R&B",
+                  notes: "R&B rilassato e intimo (Yummy, Intentions): 808 morbido a 42Hz, calore del cantato a 140Hz, assenza di asprezze medie e atmosfera vellutata sulle cuffie Nothing.",
+                  bands: [
+                    { freq: 42, gain: 2.5, q: 1.2 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 600, gain: -0.5, q: 1.2 },
+                    { freq: 2300, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              justice: {
+                label: "Justice (2021)",
+                eq: {
+                  name: "Justice Master",
+                  notes: "La consacrazione con Peaches e Ghost: groove funk-pop vivace a 120Hz, sub-kick a 50Hz, brillantezza vocale radiosa a 2.8kHz e ariosità aperta a 15kHz.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.2 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2800, gain: 2.5, q: 1.4 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              believe: {
+                label: "Believe (2012)",
+                eq: {
+                  name: "Believe Dance",
+                  notes: "La transizione pop matura (Boyfriend, As Long as You Love Me): kick elettronico teso a 55Hz, pulsazione dei synth a 130Hz, voce definita a 2.5kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 250, gain: 0, q: 1.0 },
+                    { freq: 650, gain: -0.5, q: 1.2 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1, q: 1.2 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              my_world_2_0: {
+                label: "My World 2.0 (2010)",
+                eq: {
+                  name: "My World Pop",
+                  notes: "Il debutto mondiale storico (Baby): chiarezza sulle medie per la voce adolescente a 2.4kHz, bassi caldi e controllo degli acuti per un ascolto spensierato.",
+                  bands: [
+                    { freq: 60, gain: 1.5, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.1 },
+                    { freq: 270, gain: 0, q: 1.0 },
+                    { freq: 600, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 7800, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          sam_smith: {
+            label: "Sam Smith",
+            eq: {
+              name: "Sam Smith Master",
+              notes: "Esaltazione del falsetto angelico e del calore vocale: bassi orchestrali a 48Hz, risonanza del petto a 140Hz, voce emotiva vellutata a 2.3kHz ed estensione aerea sui cori a 14kHz.",
+              bands: [
+                { freq: 48, gain: 2, q: 1.2 },
+                { freq: 140, gain: 2.5, q: 1.2 },
+                { freq: 280, gain: 0, q: 1.0 },
+                { freq: 650, gain: 0, q: 1.0 },
+                { freq: 2300, gain: 2.5, q: 1.3 },
+                { freq: 4400, gain: 1, q: 1.1 },
+                { freq: 8000, gain: 1.5, q: 1.1 },
+                { freq: 14000, gain: 2, q: 0.9 }
+              ]
+            },
+            albums: {
+              in_the_lonely_hour: {
+                label: "In the Lonely Hour (2014)",
+                eq: {
+                  name: "Lonely Hour Soul",
+                  notes: "Il debutto trionfale (Stay With Me, I'm Not the Only One): pianoforte a coda e cori gospel esaltati a 150Hz, voce confessionale al centro a 2.4kHz e riverbero naturale.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.2 },
+                    { freq: 150, gain: 2.5, q: 1.2 },
+                    { freq: 260, gain: 0.5, q: 1.0 },
+                    { freq: 600, gain: 0, q: 1.0 },
+                    { freq: 2400, gain: 2.5, q: 1.3 },
+                    { freq: 4200, gain: 1, q: 1.1 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              the_thrill_of_it_all: {
+                label: "The Thrill of It All (2017)",
+                eq: {
+                  name: "Thrill Of It All",
+                  notes: "Atmosfere gospel e soul classiche (Too Good at Goodbyes): calore organico delle sezioni acustiche, enfasi corale a 1.8kHz e controllo morbido delle alte frequenze.",
+                  bands: [
+                    { freq: 46, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 680, gain: 0.5, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              love_goes: {
+                label: "Love Goes (2020)",
+                eq: {
+                  name: "Love Goes Pop",
+                  notes: "Fusione di soul e dance-pop sofisticato (Dancing with a Stranger, How Do You Sleep?): beat elettronico scolpito a 48Hz, groove pulito a 125Hz e voce setosa.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.3 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.2 },
+                    { freq: 650, gain: 0, q: 1.0 },
+                    { freq: 2500, gain: 2, q: 1.3 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              gloria: {
+                label: "Gloria (2023)",
+                eq: {
+                  name: "Gloria Club Pop",
+                  notes: "La svolta audace e clubbing con Unholy: bassi carichi e minacciosi a 44Hz, cori gregoriani e synth industriali scolpiti a 2.6kHz con impatto sonoro moderno.",
+                  bands: [
+                    { freq: 44, gain: 3, q: 1.3 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.3 },
+                    { freq: 700, gain: 0.5, q: 1.1 },
+                    { freq: 2600, gain: 2.5, q: 1.4 },
+                    { freq: 4800, gain: 1.5, q: 1.2 },
+                    { freq: 8800, gain: 2, q: 1.2 },
+                    { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
           }
         }
       },
@@ -50153,6 +53826,670 @@ const MUSIC_DATABASE = {
                     { freq: 4700, gain: 1, q: 1.2 },
                     { freq: 9000, gain: 1, q: 1.1 },
                     { freq: 14500, gain: 2, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      classic_soul_funk: {
+        label: "Classic Soul, Funk & Motown",
+        eq: {
+          name: "Soul Funk Master",
+          notes: "Groove vellutato di basso elettrico, ottoni brillanti e calore vocale avvolgente",
+          bands: [
+            { freq: 50, gain: 2, q: 1.1 },
+            { freq: 130, gain: 2, q: 1.2 },
+            { freq: 300, gain: 0, q: 1.2 },
+            { freq: 750, gain: 1, q: 1.1 },
+            { freq: 2000, gain: 2, q: 1.3 },
+            { freq: 4200, gain: 1, q: 1.2 },
+            { freq: 8000, gain: 2, q: 1.1 },
+            { freq: 14000, gain: 1, q: 1.0 }
+          ]
+        },
+        artists: {
+          stevie_wonder: {
+            label: "Stevie Wonder",
+            eq: {
+              name: "Wonder Clavinet",
+              notes: "Classic Stevie funk master: deep analog Moog bass synthesis, bite on the Hohner Clavinet D6, expressive vocal presence, and sparkling percussion.",
+              bands: [
+                { freq: 50, gain: 3, q: 1.1 },
+                { freq: 130, gain: 2, q: 1.2 },
+                { freq: 280, gain: -0.5, q: 1.0 },
+                { freq: 650, gain: 0.5, q: 1.1 },
+                { freq: 1800, gain: 2, q: 1.3 },
+                { freq: 3600, gain: 2, q: 1.3 },
+                { freq: 8000, gain: 2, q: 1.2 },
+                { freq: 14000, gain: 1.5, q: 0.9 }
+              ]
+            },
+            albums: {
+              talking_book: {
+                label: "Talking Book (1972)",
+                eq: {
+                  name: "Talking Book",
+                  notes: "Birth of classic funk-soul era: biting Superstition clavinet slap at 2.4kHz, warm Fender Rhodes warmth, tight drums, and warm vocal richness.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.3 },
+                    { freq: 290, gain: -1, q: 1.0 },
+                    { freq: 700, gain: 0.5, q: 1.1 },
+                    { freq: 2400, gain: 2.5, q: 1.4 },
+                    { freq: 3800, gain: 1.5, q: 1.3 },
+                    { freq: 7500, gain: 1.5, q: 1.2 },
+                    { freq: 13500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              innervisions: {
+                label: "Innervisions (1973)",
+                eq: {
+                  name: "Innervisions",
+                  notes: "TONTO synthesizer milestone: deep 45Hz sub-bass, punchy Living for the City kick, articulate harmonica leads, and breathtaking stereo soundstage.",
+                  bands: [
+                    { freq: 45, gain: 3.5, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.0 },
+                    { freq: 600, gain: 0.5, q: 1.1 },
+                    { freq: 1700, gain: 1.5, q: 1.2 },
+                    { freq: 3400, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              fulfillingness_first_finale: {
+                label: "Fulfillingness' First Finale (1974)",
+                eq: {
+                  name: "FFF Warmth",
+                  notes: "Reflective, intimate soul masterwork: warm round bass body at 115Hz, rich electric piano chords, smooth vocal timbre, and velvety delicate highs.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: 0.5, q: 1.0 },
+                    { freq: 1600, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 1.5, q: 1.2 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              songs_in_the_key_of_life: {
+                label: "Songs in the Key of Life (1976)",
+                eq: {
+                  name: "Key of Life",
+                  notes: "Magnificent magnum opus: Sir Duke horn punch, I Wish driving bassline, lush orchestral arrangements, and soaring open treble brilliance.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 125, gain: 2.5, q: 1.3 },
+                    { freq: 270, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: 0.5, q: 1.1 },
+                    { freq: 2000, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 2.5, q: 1.3 },
+                    { freq: 16000, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          prince: {
+            label: "Prince",
+            eq: {
+              name: "MinneapolisSound",
+              notes: "The Minneapolis Sound: punchy LinnDrum kick-snare snap, funky slap bass articulation, gated reverb sheen, and searing lead guitar highs.",
+              bands: [
+                { freq: 50, gain: 3, q: 1.2 },
+                { freq: 125, gain: 2, q: 1.3 },
+                { freq: 280, gain: -1, q: 1.1 },
+                { freq: 650, gain: 0, q: 1.0 },
+                { freq: 2100, gain: 2.5, q: 1.4 },
+                { freq: 3900, gain: 2.5, q: 1.4 },
+                { freq: 8800, gain: 2.5, q: 1.3 },
+                { freq: 15000, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              "1999": {
+                label: "1999 (1982)",
+                eq: {
+                  name: "1999 Electro",
+                  notes: "Electro-funk revolution: punchy LM-1 drum machine kick at 55Hz, synthetic bass bounce, Oberheim synthesizer bite, and ultra-crisp highs.",
+                  bands: [
+                    { freq: 55, gain: 3, q: 1.3 },
+                    { freq: 130, gain: 2, q: 1.3 },
+                    { freq: 300, gain: -1.5, q: 1.2 },
+                    { freq: 700, gain: 0, q: 1.0 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2.5, q: 1.4 },
+                    { freq: 9000, gain: 2.5, q: 1.3 },
+                    { freq: 15500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              purple_rain: {
+                label: "Purple Rain (1984)",
+                eq: {
+                  name: "Purple Rain",
+                  notes: "Epic pop-rock-funk fusion: bass-heavy kick punch (bassless When Doves Cry balanced), soaring Hohner Madcat guitar solos, and emotional vocals.",
+                  bands: [
+                    { freq: 48, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2, q: 1.3 },
+                    { freq: 270, gain: -0.5, q: 1.0 },
+                    { freq: 620, gain: 0.5, q: 1.1 },
+                    { freq: 2000, gain: 2.5, q: 1.4 },
+                    { freq: 3800, gain: 2.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 16000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              sign_o_the_times: {
+                label: "Sign o' the Times (1987)",
+                eq: {
+                  name: "Sign O The Times",
+                  notes: "Fairlight CMI sampler innovation: sparse minimalist drum kicks, sub-bass pressure, dry punchy rhythm guitars, and hyper-detailed highs.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.2 },
+                    { freq: 110, gain: 2, q: 1.3 },
+                    { freq: 250, gain: -1, q: 1.1 },
+                    { freq: 580, gain: 0, q: 1.0 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.3 },
+                    { freq: 8200, gain: 2, q: 1.2 },
+                    { freq: 14500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              diamonds_and_pearls: {
+                label: "Diamonds and Pearls (1991)",
+                eq: {
+                  name: "Diamonds Pearls",
+                  notes: "NPG era blend of new jack swing and funk: rich deep 90s R&B low end, punchy horns, sparkling acoustic piano, and silky vocal harmonies.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 260, gain: -0.5, q: 1.0 },
+                    { freq: 640, gain: 0.5, q: 1.1 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 3700, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          marvin_gaye: {
+            label: "Marvin Gaye",
+            eq: {
+              name: "Motown Gaye Soul",
+              notes: "Velvety Motown & quiet storm soul: warm James Jamerson melodic bass foundation, luscious string cushioning, intimate lead vocals, and silky highs.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.1 },
+                { freq: 120, gain: 2.5, q: 1.2 },
+                { freq: 250, gain: 0, q: 1.0 },
+                { freq: 580, gain: 0.5, q: 1.1 },
+                { freq: 1700, gain: 1.5, q: 1.2 },
+                { freq: 3400, gain: 1.5, q: 1.2 },
+                { freq: 7800, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 1, q: 0.8 }
+              ]
+            },
+            albums: {
+              whats_going_on: {
+                label: "What's Going On (1971)",
+                eq: {
+                  name: "Whats Going On",
+                  notes: "Soul symphony benchmark: iconic James Jamerson upright-electric bass, percussion bongo pocket, lush Detroit Symphony strings, and layered vocals.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.1 },
+                    { freq: 125, gain: 3, q: 1.3 },
+                    { freq: 260, gain: 0, q: 1.0 },
+                    { freq: 600, gain: 0.5, q: 1.1 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3300, gain: 1.5, q: 1.2 },
+                    { freq: 7500, gain: 1.5, q: 1.1 },
+                    { freq: 13000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              lets_get_it_on: {
+                label: "Let's Get It On (1973)",
+                eq: {
+                  name: "Lets Get It On",
+                  notes: "Sensual romantic soul masterclass: deep warm bass warmth, sultry wah-wah guitar rhythm, upfront breathy vocals, and smooth acoustic air.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.1 },
+                    { freq: 115, gain: 2.5, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: 0.5, q: 1.0 },
+                    { freq: 1600, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              i_want_you: {
+                label: "I Want You (1976)",
+                eq: {
+                  name: "I Want You Funk",
+                  notes: "Leon Ware sensual disco-soul production: fluid basslines, lush horn swells, hypnotic conga rhythms, and seductive multi-tracked falsettos.",
+                  bands: [
+                    { freq: 42, gain: 3, q: 1.2 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 240, gain: 0, q: 1.0 },
+                    { freq: 580, gain: 0.5, q: 1.1 },
+                    { freq: 1750, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              midnight_love: {
+                label: "Midnight Love (1982)",
+                eq: {
+                  name: "Sexual Healing",
+                  notes: "Electronic soul masterpiece: iconic Roland TR-808 sub-kick, warm Roland Jupiter synth bass, bells, and Marvin's sublime vocal harmonies.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.2 },
+                    { freq: 105, gain: 2, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.0 },
+                    { freq: 620, gain: 0, q: 1.0 },
+                    { freq: 1900, gain: 1.5, q: 1.2 },
+                    { freq: 3600, gain: 1.5, q: 1.3 },
+                    { freq: 9000, gain: 2, q: 1.2 },
+                    { freq: 16000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              }
+            }
+          },
+          aretha_franklin: {
+            label: "Aretha Franklin",
+            eq: {
+              name: "Queen of Soul",
+              notes: "Gospel-soul royal tuning: warm Muscle Shoals rhythm section, rich acoustic grand piano body, soaring vocal dynamic clarity, and open room ambiance.",
+              bands: [
+                { freq: 52, gain: 2, q: 1.1 },
+                { freq: 125, gain: 2, q: 1.2 },
+                { freq: 270, gain: 0.5, q: 1.0 },
+                { freq: 650, gain: 0.5, q: 1.1 },
+                { freq: 2000, gain: 2, q: 1.3 },
+                { freq: 3800, gain: 2, q: 1.3 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 14000, gain: 1, q: 0.8 }
+              ]
+            },
+            albums: {
+              i_never_loved_a_man: {
+                label: "I Never Loved a Man the Way I Love You (1967)",
+                eq: {
+                  name: "Never Loved Man",
+                  notes: "Atlantic Records & FAME Studios triumph: punchy brass stabs, Tommy Cogbill's iconic bass, Wurlitzer electric piano, and raw powerhouse vocals.",
+                  bands: [
+                    { freq: 58, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 2.5, q: 1.3 },
+                    { freq: 290, gain: 0, q: 1.0 },
+                    { freq: 680, gain: 0.5, q: 1.1 },
+                    { freq: 2200, gain: 2.5, q: 1.4 },
+                    { freq: 3900, gain: 1.5, q: 1.3 },
+                    { freq: 7500, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              lady_soul: {
+                label: "Lady Soul (1968)",
+                eq: {
+                  name: "Lady Soul Warmth",
+                  notes: "Soul perfection: Chain of Fools tremolo guitar, driving soul bassline, punchy Sweet Inspirations harmonies, and soaring, resonant lead vocal.",
+                  bands: [
+                    { freq: 54, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2.5, q: 1.3 },
+                    { freq: 270, gain: -0.5, q: 1.0 },
+                    { freq: 640, gain: 0.5, q: 1.1 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 3700, gain: 2, q: 1.3 },
+                    { freq: 8000, gain: 1.5, q: 1.2 },
+                    { freq: 13500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              young_gifted_and_black: {
+                label: "Young, Gifted and Black (1972)",
+                eq: {
+                  name: "Young Gifted Blk",
+                  notes: "70s conscious soul: Bernard Purdie's deep funk shuffle, warm Fender Rhodes layers, Donny Hathaway arrangements, and rich vocal warmth.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.1 },
+                    { freq: 118, gain: 2, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 580, gain: 0.5, q: 1.0 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.2 },
+                    { freq: 8200, gain: 2, q: 1.2 },
+                    { freq: 14500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              amazing_grace: {
+                label: "Amazing Grace (1972)",
+                eq: {
+                  name: "Amazing Grace",
+                  notes: "Legendary New Temple Missionary Baptist Church live recording: thunderous gospel choir acoustics, James Cleveland piano, and transcendent vocal dynamics.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.0 },
+                    { freq: 110, gain: 1.5, q: 1.1 },
+                    { freq: 240, gain: 1, q: 1.0 },
+                    { freq: 520, gain: 1, q: 1.1 },
+                    { freq: 1700, gain: 2, q: 1.3 },
+                    { freq: 3400, gain: 2, q: 1.3 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          },
+          earth_wind_and_fire: {
+            label: "Earth, Wind & Fire",
+            eq: {
+              name: "EWF Horn Groove",
+              notes: "All-star funk orchestra: punchy Verdine White melodic bass, sizzling Phenix Horns, intricate percussion, and uplifting falsetto brilliance.",
+              bands: [
+                { freq: 50, gain: 3, q: 1.2 },
+                { freq: 125, gain: 2.5, q: 1.3 },
+                { freq: 280, gain: -0.5, q: 1.0 },
+                { freq: 650, gain: 0.5, q: 1.1 },
+                { freq: 2000, gain: 2, q: 1.3 },
+                { freq: 3800, gain: 2.5, q: 1.4 },
+                { freq: 8800, gain: 2.5, q: 1.3 },
+                { freq: 15500, gain: 2, q: 1.0 }
+              ]
+            },
+            albums: {
+              thats_the_way_of_the_world: {
+                label: "That's the Way of the World (1975)",
+                eq: {
+                  name: "Way of the World",
+                  notes: "Shining Star funk perfection: tight driving bassline, razor-sharp rhythm guitar scratches, vibrant brass section, and sweet vocal harmonies.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 125, gain: 2.5, q: 1.3 },
+                    { freq: 270, gain: -0.5, q: 1.0 },
+                    { freq: 620, gain: 0.5, q: 1.1 },
+                    { freq: 2100, gain: 2, q: 1.3 },
+                    { freq: 4000, gain: 2.5, q: 1.4 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 14500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              spirit: {
+                label: "Spirit (1976)",
+                eq: {
+                  name: "Spirit Soul",
+                  notes: "Warm, uplifting soul-jazz fusion: Getaway rapid-fire bass tempo, Charles Stepney strings, kalimba textures, and silky vocal highs.",
+                  bands: [
+                    { freq: 48, gain: 2.5, q: 1.1 },
+                    { freq: 120, gain: 2, q: 1.2 },
+                    { freq: 260, gain: 0, q: 1.0 },
+                    { freq: 580, gain: 0.5, q: 1.0 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 2, q: 1.3 },
+                    { freq: 8200, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              all_n_all: {
+                label: "All 'N All (1977)",
+                eq: {
+                  name: "All N All Cosmic",
+                  notes: "Fantasy & Serpentine Fire: cosmic synth sweeps, piercing Phenix Horn stabs, deep driving bassline, and shimmering high-frequency air.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 250, gain: -0.5, q: 1.0 },
+                    { freq: 650, gain: 0.5, q: 1.1 },
+                    { freq: 2200, gain: 2.5, q: 1.4 },
+                    { freq: 4200, gain: 2.5, q: 1.4 },
+                    { freq: 9000, gain: 2.5, q: 1.3 },
+                    { freq: 16000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              i_am: {
+                label: "I Am (1979)",
+                eq: {
+                  name: "I Am Boogie",
+                  notes: "Boogie Wonderland & After the Love Has Gone: polished disco-funk low-end punch, David Foster pop gloss, and pristine treble sheen.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.2 },
+                    { freq: 120, gain: 2.5, q: 1.3 },
+                    { freq: 270, gain: -1, q: 1.1 },
+                    { freq: 600, gain: 0, q: 1.0 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 9200, gain: 2.5, q: 1.3 },
+                    { freq: 15500, gain: 2, q: 1.0 }
+                  ]
+                }
+              }
+            }
+          },
+          amy_winehouse: {
+            label: "Amy Winehouse",
+            eq: {
+              name: "Neo Soul Velvet",
+              notes: "Smoky vintage soul & jazz: warm acoustic upright and Motown electric bass, snapping dry snare, rich baritone horns, and intimate raw vocal delivery.",
+              bands: [
+                { freq: 48, gain: 2.5, q: 1.1 },
+                { freq: 120, gain: 2.5, q: 1.2 },
+                { freq: 260, gain: 0, q: 1.0 },
+                { freq: 620, gain: 0.5, q: 1.1 },
+                { freq: 1800, gain: 2, q: 1.3 },
+                { freq: 3600, gain: 2, q: 1.3 },
+                { freq: 8000, gain: 1.5, q: 1.2 },
+                { freq: 14000, gain: 1, q: 0.8 }
+              ]
+            },
+            albums: {
+              frank: {
+                label: "Frank (2003)",
+                eq: {
+                  name: "Frank Jazz Soul",
+                  notes: "Salaam Remi hip-hop and jazz fusion: deep round bass thumps, jazzy hollow-body guitar chords, smoky vocal intimacy, and crisp percussive rimshots.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 250, gain: 0, q: 1.0 },
+                    { freq: 580, gain: 0.5, q: 1.1 },
+                    { freq: 1700, gain: 1.5, q: 1.2 },
+                    { freq: 3300, gain: 1.5, q: 1.2 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              back_to_black: {
+                label: "Back to Black (2006)",
+                eq: {
+                  name: "Back To Black",
+                  notes: "Mark Ronson & Dap-Kings 60s Wall of Sound: punchy vintage drums, soulful baritone sax, gritty spring reverb, and Amy's heartbroken vocal punch.",
+                  bands: [
+                    { freq: 52, gain: 2.5, q: 1.2 },
+                    { freq: 130, gain: 2.5, q: 1.3 },
+                    { freq: 290, gain: -0.5, q: 1.0 },
+                    { freq: 680, gain: 0.5, q: 1.1 },
+                    { freq: 2200, gain: 2.5, q: 1.4 },
+                    { freq: 3900, gain: 2, q: 1.3 },
+                    { freq: 8200, gain: 1.5, q: 1.2 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              lioness_hidden_treasures: {
+                label: "Lioness: Hidden Treasures (2011)",
+                eq: {
+                  name: "Lioness Vintage",
+                  notes: "Heartfelt posthumous collection: warm bossa nova and ska rhythms, deep acoustic bass, raw unadorned vocal takes, and gentle top-end headroom.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 118, gain: 2, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: 0.5, q: 1.0 },
+                    { freq: 1750, gain: 1.5, q: 1.2 },
+                    { freq: 3400, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 1, q: 0.8 }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      reggae: {
+        label: "Roots Reggae & Dub",
+        eq: {
+          name: "Roots Reggae",
+          notes: "Sub-bass profondo e rotondo, rimshot percussivo in levare e medio-alti morbidi",
+          bands: [
+            { freq: 45, gain: 3, q: 1.2 },
+            { freq: 120, gain: 2, q: 1.1 },
+            { freq: 250, gain: 0, q: 1.2 },
+            { freq: 650, gain: 1, q: 1.1 },
+            { freq: 2000, gain: 1, q: 1.2 },
+            { freq: 4000, gain: 1, q: 1.2 },
+            { freq: 7500, gain: 2, q: 1.1 },
+            { freq: 13500, gain: 1, q: 1.0 }
+          ]
+        },
+        artists: {
+          bob_marley: {
+            label: "Bob Marley & The Wailers",
+            eq: {
+              name: "Roots Reggae Sub",
+              notes: "Quintessential roots reggae: massive sub-bass foundation from Aston 'Family Man' Barrett, Carlton Barrett rimshot snare, skank guitar, and vocal warmth.",
+              bands: [
+                { freq: 45, gain: 3.5, q: 1.2 },
+                { freq: 110, gain: 2.5, q: 1.3 },
+                { freq: 240, gain: 0, q: 1.0 },
+                { freq: 550, gain: 0.5, q: 1.1 },
+                { freq: 1700, gain: 1.5, q: 1.2 },
+                { freq: 3300, gain: 1.5, q: 1.2 },
+                { freq: 7800, gain: 1.5, q: 1.1 },
+                { freq: 13500, gain: 1, q: 0.8 }
+              ]
+            },
+            albums: {
+              catch_a_fire: {
+                label: "Catch a Fire (1973)",
+                eq: {
+                  name: "Catch A Fire",
+                  notes: "Historic Island Records crossover: deep roots Trenchtown bass foundation, Wayne Perkins blues-rock lead guitars, and warm vocal harmony spreads.",
+                  bands: [
+                    { freq: 48, gain: 3.5, q: 1.2 },
+                    { freq: 115, gain: 2.5, q: 1.3 },
+                    { freq: 250, gain: 0, q: 1.0 },
+                    { freq: 580, gain: 0.5, q: 1.1 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3400, gain: 1.5, q: 1.3 },
+                    { freq: 7600, gain: 1, q: 1.1 },
+                    { freq: 13000, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              burnin: {
+                label: "Burnin' (1973)",
+                eq: {
+                  name: "Burnin Roots",
+                  notes: "Uncompromising militant reggae: I Shot the Sheriff & Get Up Stand Up, heavy dub low-end pressure, organ bubble clarity, and sharp percussion clicks.",
+                  bands: [
+                    { freq: 45, gain: 4, q: 1.3 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 240, gain: -0.5, q: 1.0 },
+                    { freq: 550, gain: 0.5, q: 1.1 },
+                    { freq: 1750, gain: 1.5, q: 1.2 },
+                    { freq: 3500, gain: 1.5, q: 1.3 },
+                    { freq: 8000, gain: 1.5, q: 1.2 },
+                    { freq: 13500, gain: 0.5, q: 0.8 }
+                  ]
+                }
+              },
+              rastaman_vibration: {
+                label: "Rastaman Vibration (1976)",
+                eq: {
+                  name: "Rastaman Vib",
+                  notes: "High-fidelity American studio production: War & Roots Rock Reggae, warm punchy sub punch, crisp synthesizer melodies, and silky vocal air.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.2 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 250, gain: 0, q: 1.0 },
+                    { freq: 600, gain: 0.5, q: 1.1 },
+                    { freq: 1800, gain: 1.5, q: 1.2 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 8200, gain: 2, q: 1.2 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              exodus: {
+                label: "Exodus (1977)",
+                eq: {
+                  name: "Exodus Movement",
+                  notes: "Album of the Century (Time): hypnotic pulsing bass groove, uplifting horn section stabs, I-Threes angelic harmonies, and immaculate rhythmic drive.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.2 },
+                    { freq: 110, gain: 2.5, q: 1.3 },
+                    { freq: 240, gain: -0.5, q: 1.0 },
+                    { freq: 620, gain: 0.5, q: 1.1 },
+                    { freq: 1900, gain: 2, q: 1.3 },
+                    { freq: 3800, gain: 2, q: 1.3 },
+                    { freq: 8500, gain: 2, q: 1.2 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              kaya: {
+                label: "Kaya (1978)",
+                eq: {
+                  name: "Kaya Mellow Dub",
+                  notes: "Gentle, romantic roots & acoustic soul: Is This Love warm pillowy low end, relaxed percussion rimshots, sweet brass, and mellow vocal serenity.",
+                  bands: [
+                    { freq: 46, gain: 3, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 250, gain: 0.5, q: 1.0 },
+                    { freq: 550, gain: 0.5, q: 1.0 },
+                    { freq: 1650, gain: 1.5, q: 1.2 },
+                    { freq: 3200, gain: 1.5, q: 1.2 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              survival: {
+                label: "Survival (1979)",
+                eq: {
+                  name: "Survival Roots",
+                  notes: "Urgent Pan-African rallying cry: punchy Zimbabwe rhythm section, driving horn fanfares, incisive guitar skanks, and commanding lead vocals.",
+                  bands: [
+                    { freq: 44, gain: 3.5, q: 1.2 },
+                    { freq: 112, gain: 2.5, q: 1.3 },
+                    { freq: 245, gain: 0, q: 1.0 },
+                    { freq: 600, gain: 0.5, q: 1.1 },
+                    { freq: 1850, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 2, q: 1.3 },
+                    { freq: 8200, gain: 2, q: 1.2 },
+                    { freq: 14500, gain: 1, q: 0.9 }
                   ]
                 }
               }
