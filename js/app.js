@@ -125,6 +125,51 @@
         { dGain: 0, dQ: 0.0 }    // CH8 (12000-20000 Hz)
       ]
     },
+    nothing_ear_note: {
+      name: "Nothing Ear (note)",
+      badge: "NOTHING EAR (NOTE)",
+      description: "Calibrazione Nothing Ear (note): Profilo Hi-Res bilanciato preliminare per auricolari AI Super Mic (pulizia risonanza medio-bassi a 220Hz -1 dB, definizione vocale a 3.3kHz +1 dB e aria a 13.2kHz +1 dB).",
+      offsets: [
+        { freq: 55,    dGain:  0, dQ: 0.0 },   // CH1 (20-99 Hz)
+        { freq: 110,   dGain:  0, dQ: 0.0 },   // CH2 (100-199 Hz)
+        { freq: 220,   dGain: -1, dQ: 0.1 },   // CH3 (200-399 Hz)
+        { freq: 440,   dGain:  0, dQ: 0.0 },   // CH4 (400-999 Hz)
+        { freq: 1320,  dGain:  0, dQ: 0.0 },   // CH5 (1000-2999 Hz)
+        { freq: 3300,  dGain:  1, dQ: 0.0 },   // CH6 (3000-5999 Hz)
+        { freq: 6600,  dGain:  0, dQ: 0.0 },   // CH7 (6000-11999 Hz)
+        { freq: 13200, dGain:  1, dQ: 0.0 }    // CH8 (12000-20000 Hz)
+      ]
+    },
+    nothing_ear_3: {
+      name: "Nothing Ear (3)",
+      badge: "NOTHING EAR (3)",
+      description: "Calibrazione Nothing Ear (3): Driver 12mm PMI+TPU. Controlla l'enfasi bassi di +8 dB (-3 dB a 55Hz, -2 dB a 140Hz), recupera il corpo dei medi (+1 dB a 280Hz e 500Hz) e smussa gli high-mids spinti (-1 dB a 3.3kHz).",
+      offsets: [
+        { freq: 55,    dGain: -3, dQ: 0.1 },   // CH1 (20-99 Hz)
+        { freq: 140,   dGain: -2, dQ: 0.2 },   // CH2 (100-199 Hz)
+        { freq: 280,   dGain:  1, dQ: 0.2 },   // CH3 (200-399 Hz)
+        { freq: 500,   dGain:  1, dQ: 0.0 },   // CH4 (400-999 Hz)
+        { freq: 1400,  dGain:  0, dQ: 0.0 },   // CH5 (1000-2999 Hz)
+        { freq: 3300,  dGain: -1, dQ: 0.2 },   // CH6 (3000-5999 Hz)
+        { freq: 6600,  dGain:  0, dQ: 0.0 },   // CH7 (6000-11999 Hz)
+        { freq: 13200, dGain:  0, dQ: 0.0 }    // CH8 (12000-20000 Hz)
+      ]
+    },
+    nothing_ear_3a: {
+      name: "Nothing Ear (3a)",
+      badge: "NOTHING EAR (3A)",
+      description: "Calibrazione Nothing Ear (3a): Driver 12mm PMI+TPU LDAC. Doma l'enfasi bassi di +8 dB (-3 dB a 55Hz, -2 dB a 140Hz) e compensa il leggero calo sugli acuti (+1 dB a 4.2kHz, 8kHz e 13.2kHz).",
+      offsets: [
+        { freq: 55,    dGain: -3, dQ: 0.1 },   // CH1 (20-99 Hz)
+        { freq: 140,   dGain: -2, dQ: 0.2 },   // CH2 (100-199 Hz)
+        { freq: 260,   dGain:  0, dQ: 0.0 },   // CH3 (200-399 Hz)
+        { freq: 500,   dGain:  0, dQ: 0.0 },   // CH4 (400-999 Hz)
+        { freq: 1400,  dGain:  0, dQ: 0.0 },   // CH5 (1000-2999 Hz)
+        { freq: 4200,  dGain:  1, dQ: 0.2 },   // CH6 (3000-5999 Hz)
+        { freq: 8000,  dGain:  1, dQ: 0.1 },   // CH7 (6000-11999 Hz)
+        { freq: 13200, dGain:  1, dQ: 0.0 }    // CH8 (12000-20000 Hz)
+      ]
+    },
     nothing_ear_2024: {
       name: "Nothing Ear (2024)",
       badge: "NOTHING EAR (2024)",
@@ -258,6 +303,21 @@
         { dGain: 0, dQ: 0.0 },   // CH6 (3000-5999 Hz)
         { dGain: 0, dQ: 0.0 },   // CH7 (6000-11999 Hz)
         { dGain: 0, dQ: 0.0 }    // CH8 (12000-20000 Hz)
+      ]
+    },
+    cmf_buds_neo: {
+      name: "CMF Buds Neo",
+      badge: "CMF BUDS NEO",
+      description: "Calibrazione CMF Buds Neo: Driver 12.4mm PET Titanio. Attenua il basso consumer (-2 dB a 55Hz, -1 dB a 140Hz), mantiene le voci naturali e compensa il roll-off sugli acuti (+1 dB a 4.2kHz, +2 dB a 8kHz, +1 dB a 13.2kHz).",
+      offsets: [
+        { freq: 55,    dGain: -2, dQ: 0.1 },   // CH1 (20-99 Hz)
+        { freq: 140,   dGain: -1, dQ: 0.2 },   // CH2 (100-199 Hz)
+        { freq: 240,   dGain:  0, dQ: 0.0 },   // CH3 (200-399 Hz)
+        { freq: 500,   dGain:  0, dQ: 0.0 },   // CH4 (400-999 Hz)
+        { freq: 1400,  dGain:  0, dQ: 0.0 },   // CH5 (1000-2999 Hz)
+        { freq: 4200,  dGain:  1, dQ: 0.2 },   // CH6 (3000-5999 Hz)
+        { freq: 8000,  dGain:  2, dQ: 0.2 },   // CH7 (6000-11999 Hz)
+        { freq: 13200, dGain:  1, dQ: 0.0 }    // CH8 (12000-20000 Hz)
       ]
     },
     cmf_neckband_pro: {
@@ -1673,12 +1733,12 @@
       text: b64,
       width: qrSize,
       height: qrSize,
-      colorDark: "#0d0d12",
+      colorDark: "#000000",
       colorLight: "#ffffff",
       correctLevel: QRCode.CorrectLevel.H
     });
 
-  // Post-process canvas to add Teenage Engineering / Nothing OS central mixer badge
+  // Post-process canvas to add Teenage Engineering / Nothing OS central mixer badge (iOS-safe ~7% radius)
   setTimeout(() => {
     const canvas = container.querySelector("canvas");
     if (!canvas) return;
@@ -1689,7 +1749,7 @@
     const h = canvas.height;
     const cx = w / 2;
     const cy = h / 2;
-    const badgeR = Math.round(w * 0.11); // ~24px
+    const badgeR = Math.round(w * 0.07); // ~15px (safe ECC margin for Apple Vision)
 
     drawMixerBadge(ctx, cx, cy, badgeR);
 
@@ -1748,7 +1808,7 @@
         ctx.arcTo(x + w, y, x + w, y + h, r);
         ctx.arcTo(x + w, y + h, x, y + h, r);
         ctx.arcTo(x, y + h, x, y, r);
-        ctx.arcTo(x, y + x + w, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
         ctx.closePath();
       }
     }
@@ -1843,20 +1903,46 @@
       ctx.fill();
       ctx.restore();
 
-      // 3c. Draw QR code inside white frame with padding
-      const pad = 24;
-      const qrInnerSize = frameSize - (pad * 2);
+      // 3c. Draw crisp, native high-res pure QR code inside white frame with >=4-module quiet zone
+      const pad = 44;
+      const qrInnerSize = frameSize - (pad * 2); // 400px
       const qrInnerX = frameX + pad;
       const qrInnerY = frameY + pad;
 
+      let cleanQRSource = qrSource;
+      if (typeof window.generateNothingXQR === "function" && typeof QRCode === "function") {
+        try {
+          const tempDiv = document.createElement("div");
+          tempDiv.style.display = "none";
+          document.body.appendChild(tempDiv);
+          const pNameRaw = profileNameInput ? profileNameInput.value : "Custom";
+          const b64 = window.generateNothingXQR(currentBands, pNameRaw);
+          new QRCode(tempDiv, {
+            text: b64,
+            width: qrInnerSize,
+            height: qrInnerSize,
+            colorDark: "#000000",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          const freshCanvas = tempDiv.querySelector("canvas");
+          if (freshCanvas && freshCanvas.width > 0) {
+            cleanQRSource = freshCanvas;
+          }
+          document.body.removeChild(tempDiv);
+        } catch (qrErr) {
+          console.warn("High-res QR fallback to DOM source:", qrErr);
+        }
+      }
+
       ctx.imageSmoothingEnabled = false;
-      ctx.drawImage(qrSource, qrInnerX, qrInnerY, qrInnerSize, qrInnerSize);
+      ctx.drawImage(cleanQRSource, qrInnerX, qrInnerY, qrInnerSize, qrInnerSize);
       ctx.imageSmoothingEnabled = true;
 
-      // 3d. Draw High-Resolution Vector Mixer Badge in exact center of QR frame
+      // 3d. Draw High-Resolution Vector Mixer Badge in exact center (iOS-safe ~7% radius, single pass)
       const cx = frameX + (frameSize / 2);
       const cy = frameY + (frameSize / 2);
-      const badgeR = Math.round(qrInnerSize * 0.11);
+      const badgeR = Math.round(qrInnerSize * 0.07);
       drawMixerBadge(ctx, cx, cy, badgeR);
 
       // 4. Divider above footer

@@ -17,12 +17,21 @@
   ];
 
   function generateNothingXQR(bands, name) {
-    const safeName = (name || "Custom").trim().substring(0, 16);
-    const nameBytes = new TextEncoder().encode(safeName);
+    let safeName = (name || "Custom").trim() || "Custom";
+    const encoder = new TextEncoder();
+    let nameBytes = encoder.encode(safeName);
+    while (nameBytes.length > 16) {
+      safeName = safeName.slice(0, -1).trimEnd();
+      nameBytes = encoder.encode(safeName || "Custom");
+    }
+    if (nameBytes.length === 0) {
+      safeName = "Custom";
+      nameBytes = encoder.encode(safeName);
+    }
 
     // Structure TLV:
     // Tag 0x00: EQ Block (0x60 = 96 bytes = 8 bands * 3 parameters * 4 bytes float LE)
-    // Tag 0x01: Name Block
+    // Tag 0x01: Name Block (strictly <= 16 bytes UTF-8)
     const totalLen = 2 + 96 + 2 + nameBytes.length;
     const buffer = new Uint8Array(totalLen);
     const dv = new DataView(buffer.buffer);
@@ -34,10 +43,10 @@
     let offset = 2;
     for (let i = 0; i < 8; i++) {
       const b = bands[i] || { freq: BAND_RANGES[i].default, gain: 0, q: 1.0 };
-      const gain = Math.max(-6, Math.min(6, Number(b.gain) || 0));
+      const gain = Math.max(-6, Math.min(6, Math.round(Number(b.gain) || 0)));
       const rawFreq = Number(b.freq) || BAND_RANGES[i].default;
       const freq = Math.max(BAND_RANGES[i].min, Math.min(BAND_RANGES[i].max, Math.round(rawFreq)));
-      const q = Math.max(0.1, Math.min(10.0, Number(b.q) || 1.0));
+      const q = Math.round(Math.max(0.1, Math.min(10.0, Number(b.q) || 1.0)) * 10) / 10;
 
       // 32-bit Little-Endian IEEE 754 float
       dv.setFloat32(offset, gain, true);
