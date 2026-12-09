@@ -1,6 +1,6 @@
 ﻿// js/database.js - Surgically Calibrated PEQ Database for Nothing X
 // Catalogo ampliato: Superstelle Mondiali & Leggende Eterne + Musica Italiana + Elettronica, Jazz, Metal, Pop, Rock, Rap, Soul, Reggae
-// Totale Artisti: 599 | Totale Album in Studio: 3617 | Profili PEQ Calibrati: 4216
+// Totale Artisti: 599 | Totale Album in Studio: 3622 | Profili PEQ Calibrati: 4221
 const MUSIC_DATABASE = {
   metal: {
     label: "Metal",
@@ -35490,6 +35490,91 @@ const MUSIC_DATABASE = {
                     { freq: 4600, gain: 1, q: 1.1 },
                     { freq: 8500, gain: 1.5, q: 1.1 },
                     { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              buble_christmas_2011: {
+                label: "Christmas (2011)",
+                eq: {
+                  name: "Buble Christmas",
+                  notes: "Big band natalizia e crooning caldo: contrabbasso rotondo a 130Hz, voce baritonale avvolgente a 1.9kHz e brillantezza setosa di archi e campanelli a 8.5kHz.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 130, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -0.5, q: 1.1 },
+                    { freq: 720, gain: 1, q: 1.2 },
+                    { freq: 1900, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              buble_tobeloved_2013: {
+                label: "To Be Loved (2013)",
+                eq: {
+                  name: "To Be Loved",
+                  notes: "Pop-swing moderno prodotto da Bob Rock: punch ritmico a 115Hz, ottoni brillanti e presenza vocale nitida a 2.2kHz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.1 },
+                    { freq: 115, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 1, q: 1.1 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              buble_nobodybutme_2016: {
+                label: "Nobody but Me (2016)",
+                eq: {
+                  name: "Nobody But Me",
+                  notes: "Swing contemporaneo con sfumature soul-pop: sub controllato a 45Hz, basso groovy a 125Hz e grande definizione sulle sezioni fiati.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 290, gain: -0.5, q: 1.2 },
+                    { freq: 700, gain: 0.5, q: 1.1 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.2 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              buble_love_2018: {
+                label: "Love (2018)",
+                eq: {
+                  name: "Buble Love 2018",
+                  notes: "Standard jazz classici e ballad orchestrali: timbrica calda e vellutata a 140Hz, respiro naturale della voce a 1.8kHz e ariosità a 13.5kHz.",
+                  bands: [
+                    { freq: 52, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 310, gain: 0, q: 1.1 },
+                    { freq: 780, gain: 1, q: 1.2 },
+                    { freq: 1800, gain: 2, q: 1.2 },
+                    { freq: 3900, gain: 1, q: 1.1 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 13500, gain: 1.5, q: 0.9 }
+                  ]
+                }
+              },
+              buble_higher_2022: {
+                label: "Higher (2022)",
+                eq: {
+                  name: "Buble Higher",
+                  notes: "Produzione moderna tra pop, soul e orchestrale (con Greg Wells e Paul McCartney): sub profondo a 46Hz, calore vocale e dettagli cristallini a 8.5kHz.",
+                  bands: [
+                    { freq: 46, gain: 2.5, q: 1.1 },
+                    { freq: 120, gain: 1.5, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 740, gain: 1, q: 1.1 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4300, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 1.0 }
                   ]
                 }
               }
