@@ -1,6 +1,6 @@
 ﻿// js/database.js - Surgically Calibrated PEQ Database for Nothing X
 // Catalogo ampliato: Superstelle Mondiali & Leggende Eterne + Musica Italiana + Elettronica, Jazz, Metal, Pop, Rock, Rap, Soul, Reggae
-// Totale Artisti: 599 | Totale Album in Studio: 3604 | Profili PEQ Calibrati: 4203
+// Totale Artisti: 599 | Totale Album in Studio: 3610 | Profili PEQ Calibrati: 4209
 const MUSIC_DATABASE = {
   metal: {
     label: "Metal",
@@ -6423,6 +6423,23 @@ const MUSIC_DATABASE = {
                     { freq: 4450, gain: 1, q: 1.3 },
                     { freq: 8500, gain: 2, q: 1.3 },
                     { freq: 15500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              archspire_toofast_2026: {
+                label: "Too Fast to Die (2026)",
+                eq: {
+                  name: "Archspire 2026",
+                  notes: "Technical death metal iper-veloce: kick triggerato chirurgico a 55Hz, taglio sulle medie impastate a 320Hz e attacco estremo dei sweep di chitarra a 3.6kHz.",
+                  bands: [
+                    { freq: 55, gain: 2.5, q: 1.3 },
+                    { freq: 130, gain: 1, q: 1.2 },
+                    { freq: 320, gain: -2, q: 1.4 },
+                    { freq: 750, gain: -0.5, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 3600, gain: 2.5, q: 1.2 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 14500, gain: 1, q: 1.0 }
                   ]
                 }
               }
@@ -20750,6 +20767,40 @@ const MUSIC_DATABASE = {
                     { freq: 4250, gain: 1, q: 1.3 },
                     { freq: 8150, gain: 2, q: 1.2 },
                     { freq: 14800, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              tfk_love_2025: {
+                label: "Love (2025)",
+                eq: {
+                  name: "TFK Love 2025",
+                  notes: "Prog rock sinfonico caldo e avvolgente: corpo di organo Hammond e basso Rickenbacker a 140Hz, apertura armonica delle chitarre a 2.4kHz e aria sulle tastiere.",
+                  bands: [
+                    { freq: 50, gain: 1.5, q: 1.1 },
+                    { freq: 140, gain: 2, q: 1.2 },
+                    { freq: 300, gain: 0.5, q: 1.1 },
+                    { freq: 720, gain: 1, q: 1.2 },
+                    { freq: 2400, gain: 2, q: 1.3 },
+                    { freq: 4200, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              tfk_hope_2026: {
+                label: "Hope (2026)",
+                eq: {
+                  name: "TFK Hope 2026",
+                  notes: "Suite progressive epiche dal respiro orchestrale: estensione profonda a 48Hz, controllo sulle basse-medie e definizione cristallina di piatti e cori a 9kHz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 1.5, q: 1.2 },
+                    { freq: 260, gain: -0.5, q: 1.2 },
+                    { freq: 780, gain: 1, q: 1.1 },
+                    { freq: 2100, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 9000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 1.0 }
                   ]
                 }
               }
@@ -39228,6 +39279,23 @@ const MUSIC_DATABASE = {
                     { freq: 14500, gain: 2, q: 1.1 }
                   ]
                 }
+              },
+              alfamist_roulette_2025: {
+                label: "Roulette (2025)",
+                eq: {
+                  name: "Roulette 2025",
+                  notes: "Nu-jazz cinematografico e beat hip-hop organici: sub morbido a 45Hz, calore del Rhodes e contrabbasso a 150Hz, dettaglio di rullante e fiati a 2.3kHz.",
+                  bands: [
+                    { freq: 45, gain: 2.5, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 310, gain: 0, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.2 },
+                    { freq: 2300, gain: 1.5, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.2 },
+                    { freq: 8200, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -39366,6 +39434,23 @@ const MUSIC_DATABASE = {
                     { freq: 4500, gain: 2, q: 1.2 },
                     { freq: 9200, gain: 2.5, q: 1.2 },
                     { freq: 15000, gain: 2.5, q: 1.1 }
+                  ]
+                }
+              },
+              ezra_hope_2026: {
+                label: "Here Because of Hope (2026)",
+                eq: {
+                  name: "Ezra Hope 2026",
+                  notes: "Afro-jazz britannico esplosivo e ritmico: basso elettrico pulsante a 125Hz, ottoni luminosi a 2.5kHz e spazialita naturale delle percussioni.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 1.1 },
+                    { freq: 125, gain: 2.5, q: 1.2 },
+                    { freq: 270, gain: -0.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.1 },
+                    { freq: 2500, gain: 2, q: 1.2 },
+                    { freq: 4600, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 1.0 }
                   ]
                 }
               }
@@ -60368,6 +60453,23 @@ const MUSIC_DATABASE = {
                     { freq: 4600, gain: 2, q: 1.2 },
                     { freq: 9500, gain: 3, q: 1.2 },
                     { freq: 16000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              summit_ctrlescape_2026: {
+                label: "CTRL ESCAPE (2026)",
+                eq: {
+                  name: "CTRL ESCAPE",
+                  notes: "Tech-house e club pop ad alto impatto: sub-bass da festival a 42Hz, punch della cassa a 115Hz e brillantezza vocale e synth a 8.5kHz.",
+                  bands: [
+                    { freq: 42, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -1.5, q: 1.3 },
+                    { freq: 680, gain: 0, q: 1.0 },
+                    { freq: 2100, gain: 1.5, q: 1.2 },
+                    { freq: 4400, gain: 2, q: 1.2 },
+                    { freq: 8500, gain: 2.5, q: 1.1 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
                   ]
                 }
               }
