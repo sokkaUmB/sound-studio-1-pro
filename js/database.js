@@ -1,6 +1,6 @@
 ﻿// js/database.js - Surgically Calibrated PEQ Database for Nothing X
 // Catalogo ampliato: Superstelle Mondiali & Leggende Eterne + Musica Italiana + Elettronica, Jazz, Metal, Pop, Rock, Rap, Soul, Reggae
-// Totale Artisti: 599 | Totale Album in Studio: 3592 | Profili PEQ Calibrati: 4191
+// Totale Artisti: 599 | Totale Album in Studio: 3604 | Profili PEQ Calibrati: 4203
 const MUSIC_DATABASE = {
   metal: {
     label: "Metal",
@@ -14577,6 +14577,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 1, q: 1.0 }
                   ]
                 }
+              },
+              enslaved_mid_2026: {
+                label: "Mið (2026)",
+                eq: {
+                  name: "Enslaved Mið",
+                  notes: "Controllo sui sub profondi, corpo su cassa e tom, taglio leggero sul fango medio-basso e dolcezza sulle chitarre tremolo per un ascolto prog-black arioso e privo di fatica.",
+                  bands: [
+                    { freq: 52, gain: 1.8, q: 0.9 },
+                    { freq: 115, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: -1.6, q: 1.4 },
+                    { freq: 850, gain: 1, q: 1.1 },
+                    { freq: 2100, gain: 1.4, q: 1.3 },
+                    { freq: 4500, gain: -1.4, q: 1.8 },
+                    { freq: 8800, gain: 1.1, q: 1.2 },
+                    { freq: 14000, gain: 1.5, q: 0.8 }
+                  ]
+                }
               }
             }
           },
@@ -24071,6 +24088,23 @@ const MUSIC_DATABASE = {
                     { freq: 15500, gain: 2, q: 1.1 }
                   ]
                 }
+              },
+              fontaines_dopamine_2026: {
+                label: "Dopamine Chamber (2026)",
+                eq: {
+                  name: "Fontaines DC",
+                  notes: "Spinta ruvida su basso e cassa post-punk, controllo della inscatolatura a 270 Hz, presenza graffiante su chitarre e voce baritonale senza asprezza.",
+                  bands: [
+                    { freq: 62, gain: 1.7, q: 0.9 },
+                    { freq: 140, gain: 1.4, q: 1.2 },
+                    { freq: 270, gain: -1.5, q: 1.4 },
+                    { freq: 920, gain: 1.3, q: 1.1 },
+                    { freq: 2400, gain: 1.6, q: 1.3 },
+                    { freq: 4200, gain: -0.9, q: 1.6 },
+                    { freq: 8200, gain: 1.1, q: 1.2 },
+                    { freq: 13200, gain: 1.4, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -26623,6 +26657,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 1, q: 1.0 }
                   ]
                 }
+              },
+              plini_unnamable_2026: {
+                label: "An Unnamable Desire (2026)",
+                eq: {
+                  name: "Plini Desire",
+                  notes: "Equilibrio caldo e trasparente per il prog strumentale: basso rotondo, taglio chirurgico a 290 Hz, cantabilità sulle chitarre soliste e piatti setosi.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 0.9 },
+                    { freq: 130, gain: 1, q: 1.1 },
+                    { freq: 290, gain: -1.4, q: 1.5 },
+                    { freq: 900, gain: 1.2, q: 1.1 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 4000, gain: 0.6, q: 1.4 },
+                    { freq: 8800, gain: 1.3, q: 1.1 },
+                    { freq: 14000, gain: 1.7, q: 0.8 }
+                  ]
+                }
               }
             }
           },
@@ -26812,6 +26863,23 @@ const MUSIC_DATABASE = {
                     { freq: 4400, gain: 1, q: 1.3 },
                     { freq: 8350, gain: 2, q: 1.3 },
                     { freq: 15500, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              polyphia_benotafraid_2026: {
+                label: "Be Not Afraid (2026)",
+                eq: {
+                  name: "Polyphia BNA",
+                  notes: "808 tesi e profondi, attacco cristallino su chitarre hybrid-picking e armonici naturali, medio-bassi asciutti e brillantezza superiore definita.",
+                  bands: [
+                    { freq: 45, gain: 2.3, q: 0.9 },
+                    { freq: 135, gain: 1.1, q: 1.2 },
+                    { freq: 320, gain: -1.7, q: 1.4 },
+                    { freq: 820, gain: 0.8, q: 1.1 },
+                    { freq: 2200, gain: 1.9, q: 1.3 },
+                    { freq: 4800, gain: 1.3, q: 1.5 },
+                    { freq: 9500, gain: 1.6, q: 1.1 },
+                    { freq: 15000, gain: 2.1, q: 0.8 }
                   ]
                 }
               }
@@ -29776,6 +29844,23 @@ const MUSIC_DATABASE = {
                     { freq: 3600, gain: 2, q: 1.3 },
                     { freq: 9200, gain: 2, q: 1.1 },
                     { freq: 15000, gain: 2.5, q: 1.0 }
+                  ]
+                }
+              },
+              subsonica_terrerare_2026: {
+                label: "Terre Rare (2026)",
+                eq: {
+                  name: "Subsonica TR",
+                  notes: "Synth-bass compatto e cassa elettronica precisa, medio-bassi puliti, chiarezza su arpeggi e voce e brillantezza moderna sulle alte frequenze.",
+                  bands: [
+                    { freq: 50, gain: 2, q: 0.9 },
+                    { freq: 120, gain: 1.3, q: 1.2 },
+                    { freq: 260, gain: -1.4, q: 1.3 },
+                    { freq: 780, gain: 0.6, q: 1.1 },
+                    { freq: 1700, gain: 1.5, q: 1.2 },
+                    { freq: 3900, gain: 1.1, q: 1.5 },
+                    { freq: 8600, gain: 1.4, q: 1.1 },
+                    { freq: 14500, gain: 1.8, q: 0.9 }
                   ]
                 }
               }
@@ -41843,6 +41928,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 2, q: 0.9 }
                   ]
                 }
+              },
+              capa_orbitorbit_2025: {
+                label: "Orbit Orbit (2025)",
+                eq: {
+                  name: "Caparezza Orbit",
+                  notes: "Punch hip-hop su cassa e basso, dizione vocale incisiva tra 1.4 e 3.6 kHz, controllo delle sibilanti e ariosità bilanciata per arrangiamenti crossover.",
+                  bands: [
+                    { freq: 52, gain: 1.9, q: 0.9 },
+                    { freq: 118, gain: 1.5, q: 1.2 },
+                    { freq: 280, gain: -1.6, q: 1.4 },
+                    { freq: 820, gain: 0.9, q: 1.1 },
+                    { freq: 1450, gain: 1.6, q: 1.3 },
+                    { freq: 3600, gain: 1.2, q: 1.4 },
+                    { freq: 7800, gain: -1, q: 2.0 },
+                    { freq: 13500, gain: 1.6, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -44216,6 +44318,23 @@ const MUSIC_DATABASE = {
                     { freq: 13800, gain: 2, q: 0.9 }
                   ]
                 }
+              },
+              noyz_funnygames_2025: {
+                label: "Funny Games (2025)",
+                eq: {
+                  name: "Noyz FunnyGames",
+                  notes: "Sub profondo per beat hardcore/trap, cassa pesante a 112 Hz, taglio netto sul fango a 250 Hz, timbro vocale grezzo in avanti e de-essing mirato.",
+                  bands: [
+                    { freq: 44, gain: 2.7, q: 0.9 },
+                    { freq: 112, gain: 1.8, q: 1.3 },
+                    { freq: 250, gain: -1.8, q: 1.5 },
+                    { freq: 760, gain: 0.7, q: 1.1 },
+                    { freq: 1350, gain: 1.7, q: 1.3 },
+                    { freq: 3400, gain: 1.3, q: 1.5 },
+                    { freq: 7200, gain: -1.3, q: 2.2 },
+                    { freq: 13000, gain: 1.5, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -44664,6 +44783,23 @@ const MUSIC_DATABASE = {
                     { freq: 4200, gain: 1, q: 1.3 },
                     { freq: 8800, gain: 1.5, q: 1.1 },
                     { freq: 14000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              nitro_incubi_2025: {
+                label: "Incubi (2025)",
+                eq: {
+                  name: "Nitro Incubi",
+                  notes: "Basso 808 imponente e oscuro, attacco rapido per il flow serrato tra 1.8 e 4.1 kHz, controllo delle sibilanti a 7.5 kHz e dettaglio tagliente in alto.",
+                  bands: [
+                    { freq: 40, gain: 2.9, q: 0.9 },
+                    { freq: 125, gain: 1.6, q: 1.2 },
+                    { freq: 290, gain: -1.7, q: 1.4 },
+                    { freq: 800, gain: 0.8, q: 1.1 },
+                    { freq: 1800, gain: 1.8, q: 1.3 },
+                    { freq: 4100, gain: 1.1, q: 1.6 },
+                    { freq: 7500, gain: -1.2, q: 2.1 },
+                    { freq: 14000, gain: 1.7, q: 0.9 }
                   ]
                 }
               }
@@ -60637,6 +60773,23 @@ const MUSIC_DATABASE = {
                     { freq: 13500, gain: 1, q: 1.0 }
                   ]
                 }
+              },
+              subtronics_fibonacci_2025: {
+                label: "FIBONACCI (2025)",
+                eq: {
+                  name: "Subtronics Fib",
+                  notes: "Sub-bass fisico e pulito sotto i 50 Hz, punch sui mid-bass, attenuazione chirurgica delle risonanze aggressive a 4 kHz e transiente del rullante definito.",
+                  bands: [
+                    { freq: 42, gain: 3.2, q: 0.8 },
+                    { freq: 130, gain: 1.2, q: 1.3 },
+                    { freq: 270, gain: -1.8, q: 1.5 },
+                    { freq: 780, gain: 1.1, q: 1.2 },
+                    { freq: 1950, gain: 1.6, q: 1.4 },
+                    { freq: 4100, gain: -2, q: 2.1 },
+                    { freq: 8600, gain: 1.4, q: 1.3 },
+                    { freq: 14500, gain: 1.8, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -62871,6 +63024,23 @@ const MUSIC_DATABASE = {
                     { freq: 4800, gain: 2.4, q: 1.4 },
                     { freq: 9200, gain: 2, q: 1.2 },
                     { freq: 16000, gain: 2.6, q: 1.1 }
+                  ]
+                }
+              },
+              wilkinson_infinity_2026: {
+                label: "Infinity (2026)",
+                eq: {
+                  name: "Wilkinson Inf",
+                  notes: "Peso sub lineare per le bassline DnB, impatto secco sul rullante a 160 Hz, pulizia nei medio-bassi e brillantezza ariosa su synth e hi-hat.",
+                  bands: [
+                    { freq: 48, gain: 2.6, q: 0.9 },
+                    { freq: 160, gain: 1.5, q: 1.4 },
+                    { freq: 285, gain: -1.5, q: 1.3 },
+                    { freq: 720, gain: -0.6, q: 1.1 },
+                    { freq: 1800, gain: 1.4, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.5 },
+                    { freq: 9200, gain: 1.8, q: 1.1 },
+                    { freq: 14800, gain: 2, q: 0.8 }
                   ]
                 }
               }
@@ -65489,6 +65659,23 @@ const MUSIC_DATABASE = {
                     { freq: 15500, gain: 3, q: 0.8 }
                   ]
                 }
+              },
+              bonobo_distance_2026: {
+                label: "Distance in Static (2026)",
+                eq: {
+                  name: "Bonobo Static",
+                  notes: "Calore analogico sui bassi profondi, ricchezza organica su archi e percussioni acustiche, dettaglio delicato sulle medie e aria naturale in alto.",
+                  bands: [
+                    { freq: 46, gain: 1.9, q: 0.8 },
+                    { freq: 125, gain: 1.2, q: 1.1 },
+                    { freq: 260, gain: -0.9, q: 1.2 },
+                    { freq: 680, gain: 0.7, q: 1.0 },
+                    { freq: 1650, gain: 1.1, q: 1.2 },
+                    { freq: 3600, gain: 0.8, q: 1.4 },
+                    { freq: 9800, gain: 1.5, q: 1.0 },
+                    { freq: 14500, gain: 1.9, q: 0.8 }
+                  ]
+                }
               }
             }
           },
@@ -66584,6 +66771,23 @@ const MUSIC_DATABASE = {
                     { freq: 3600, gain: 2, q: 1.2 },
                     { freq: 9500, gain: 1.5, q: 1.3 },
                     { freq: 14000, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              amelie_aura_2026: {
+                label: "AURA (2026)",
+                eq: {
+                  name: "Amelie AURA",
+                  notes: "Rumble sub-basso controllato, colpo di cassa deciso a 110 Hz, taglio sulle code fangose a 250 Hz e spinta nitida sulle risonanze acide.",
+                  bands: [
+                    { freq: 42, gain: 2.8, q: 0.9 },
+                    { freq: 110, gain: 2.1, q: 1.3 },
+                    { freq: 250, gain: -2, q: 1.5 },
+                    { freq: 750, gain: 0.5, q: 1.1 },
+                    { freq: 1550, gain: 1.7, q: 1.4 },
+                    { freq: 3500, gain: 1.2, q: 1.6 },
+                    { freq: 8500, gain: -0.8, q: 1.5 },
+                    { freq: 13500, gain: 1.6, q: 0.9 }
                   ]
                 }
               }
