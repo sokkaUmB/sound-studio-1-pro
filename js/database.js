@@ -1,6 +1,6 @@
 ﻿// js/database.js - Surgically Calibrated PEQ Database for Nothing X
 // Catalogo ampliato: Superstelle Mondiali & Leggende Eterne + Musica Italiana + Elettronica, Jazz, Metal, Pop, Rock, Rap, Soul, Reggae
-// Totale Artisti: 599 | Totale Album in Studio: 3541 | Profili PEQ Calibrati: 4140
+// Totale Artisti: 599 | Totale Album in Studio: 3572 | Profili PEQ Calibrati: 4171
 const MUSIC_DATABASE = {
   metal: {
     label: "Metal",
@@ -11177,6 +11177,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 1, q: 1.0 }
                   ]
                 }
+              },
+              ab_self_2026: {
+                label: "Alter Bridge (2026)",
+                eq: {
+                  name: "AlterBridge 26",
+                  notes: "Pugno rock sui 75 Hz, doppie chitarre dense nei medi e voce nitida con piatti smussati.",
+                  bands: [
+                    { freq: 74, gain: 1.8, q: 1.1 },
+                    { freq: 150, gain: -1.1, q: 1.5 },
+                    { freq: 300, gain: -0.8, q: 1.3 },
+                    { freq: 760, gain: 1.1, q: 1.2 },
+                    { freq: 2100, gain: 1.5, q: 1.3 },
+                    { freq: 4400, gain: -1.4, q: 2.0 },
+                    { freq: 8500, gain: 1, q: 1.2 },
+                    { freq: 14000, gain: 1.1, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -17880,6 +17897,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 1.5, q: 0.8 }
                   ]
                 }
+              },
+              ec_tanzneid_2026: {
+                label: "Tanzneid (2026)",
+                eq: {
+                  name: "Tanzneid 2026",
+                  notes: "Impatto ibrido eurodance-metalcore: sub compatto, synth brillanti e taglio mirato sui 4 kHz.",
+                  bands: [
+                    { freq: 58, gain: 2.3, q: 1.1 },
+                    { freq: 140, gain: -1.3, q: 1.5 },
+                    { freq: 280, gain: -1, q: 1.4 },
+                    { freq: 700, gain: 0.7, q: 1.2 },
+                    { freq: 2050, gain: 1.5, q: 1.3 },
+                    { freq: 4000, gain: -1.5, q: 2.1 },
+                    { freq: 8600, gain: 1.4, q: 1.2 },
+                    { freq: 15000, gain: 1.6, q: 0.8 }
+                  ]
+                }
               }
             }
           },
@@ -18122,6 +18156,23 @@ const MUSIC_DATABASE = {
                     { freq: 4000, gain: -0.5, q: 1.8 },
                     { freq: 8200, gain: -1.5, q: 2.1 },
                     { freq: 14000, gain: 1.2, q: 0.9 }
+                  ]
+                }
+              },
+              iprevail_violent_2025: {
+                label: "Violent Nature (2025)",
+                eq: {
+                  name: "ViolentNat 25",
+                  notes: "Sub-kick metalcore potente, chitarre drop-tuned definite e controllo dell'asprezza sulle voci.",
+                  bands: [
+                    { freq: 55, gain: 2.4, q: 1.1 },
+                    { freq: 135, gain: -1.5, q: 1.6 },
+                    { freq: 265, gain: -1.2, q: 1.4 },
+                    { freq: 740, gain: 0.8, q: 1.2 },
+                    { freq: 2250, gain: 1.6, q: 1.4 },
+                    { freq: 4200, gain: -1.7, q: 2.2 },
+                    { freq: 8400, gain: 1.2, q: 1.2 },
+                    { freq: 14500, gain: 1.3, q: 0.8 }
                   ]
                 }
               }
@@ -19079,6 +19130,23 @@ const MUSIC_DATABASE = {
                     { freq: 3600, gain: 0.5, q: 1.6 },
                     { freq: 8000, gain: -1.2, q: 2.0 },
                     { freq: 14500, gain: 1.5, q: 0.8 }
+                  ]
+                }
+              },
+              stp_grizzly_2025: {
+                label: "Grizzly (2025)",
+                eq: {
+                  name: "Grizzly 2025",
+                  notes: "Sub deathcore massiccio e definito nei blast beat, gutturali leggibili e zero frizzantezza acida.",
+                  bands: [
+                    { freq: 52, gain: 2.6, q: 1.1 },
+                    { freq: 130, gain: -1.6, q: 1.6 },
+                    { freq: 245, gain: -1.4, q: 1.5 },
+                    { freq: 680, gain: 1.1, q: 1.3 },
+                    { freq: 1950, gain: 1.3, q: 1.4 },
+                    { freq: 4300, gain: -2.1, q: 2.3 },
+                    { freq: 8200, gain: 0.9, q: 1.2 },
+                    { freq: 13800, gain: 1, q: 0.9 }
                   ]
                 }
               }
@@ -34208,6 +34276,23 @@ const MUSIC_DATABASE = {
                     { freq: 14500, gain: 1, q: 1.0 }
                   ]
                 }
+              },
+              laufey_matter_2025: {
+                label: "A Matter of Time (2025)",
+                eq: {
+                  name: "MatterTime 25",
+                  notes: "Contrabbasso caldo e naturale, voce intima e vellutata con archi setosi privi di sibilanza.",
+                  bands: [
+                    { freq: 60, gain: 1.1, q: 0.9 },
+                    { freq: 155, gain: 0.8, q: 1.2 },
+                    { freq: 310, gain: -0.7, q: 1.4 },
+                    { freq: 620, gain: 0.6, q: 1.1 },
+                    { freq: 1650, gain: 1.3, q: 1.1 },
+                    { freq: 3900, gain: -0.8, q: 1.8 },
+                    { freq: 7600, gain: 0.9, q: 1.1 },
+                    { freq: 13500, gain: 1.4, q: 0.7 }
+                  ]
+                }
               }
             }
           },
@@ -38657,6 +38742,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 2.5, q: 1.1 }
                   ]
                 }
+              },
+              hiromi_outthere_2025: {
+                label: "Out There (2025)",
+                eq: {
+                  name: "Out There 2025",
+                  notes: "Dinamica jazz fusion cristallina: corpo del pianoforte, attacco dei martelletti e dettaglio sui piatti.",
+                  bands: [
+                    { freq: 56, gain: 1.2, q: 0.9 },
+                    { freq: 145, gain: -0.6, q: 1.3 },
+                    { freq: 295, gain: -0.8, q: 1.4 },
+                    { freq: 700, gain: 0.9, q: 1.1 },
+                    { freq: 2200, gain: 1.4, q: 1.2 },
+                    { freq: 4500, gain: 0.7, q: 1.5 },
+                    { freq: 9000, gain: 1.5, q: 1.1 },
+                    { freq: 15000, gain: 1.7, q: 0.8 }
+                  ]
+                }
               }
             }
           }
@@ -39321,6 +39423,23 @@ const MUSIC_DATABASE = {
                     { freq: 4400, gain: 2, q: 1.2 },
                     { freq: 9000, gain: 2.5, q: 1.2 },
                     { freq: 14500, gain: 2.5, q: 1.1 }
+                  ]
+                }
+              },
+              snarky_somni_2025: {
+                label: "Somni (2025)",
+                eq: {
+                  name: "Somni 2025",
+                  notes: "Separazione nitida tra fiati, tastiere e chitarre, groove cassa-basso asciutto e ambienza naturale.",
+                  bands: [
+                    { freq: 54, gain: 1.5, q: 1.0 },
+                    { freq: 135, gain: -0.8, q: 1.4 },
+                    { freq: 275, gain: -0.9, q: 1.3 },
+                    { freq: 660, gain: 0.8, q: 1.2 },
+                    { freq: 1800, gain: 1.2, q: 1.2 },
+                    { freq: 4000, gain: -0.6, q: 1.7 },
+                    { freq: 8400, gain: 1.3, q: 1.1 },
+                    { freq: 14800, gain: 1.5, q: 0.8 }
                   ]
                 }
               }
@@ -41894,6 +42013,23 @@ const MUSIC_DATABASE = {
                     { freq: 4800, gain: 1, q: 1.3 },
                     { freq: 9200, gain: 1, q: 1.1 },
                     { freq: 15000, gain: 2, q: 0.9 }
+                  ]
+                }
+              },
+              jova_corpoumano_2025: {
+                label: "Il corpo umano vol. 1 (2025)",
+                eq: {
+                  name: "Jova CorpoUmano",
+                  notes: "Groove pop-funk elastico su basso e percussioni, dizione vocale italiana ben definita e brillantezza solare senza affaticamento.",
+                  bands: [
+                    { freq: 56, gain: 1.4, q: 0.8 },
+                    { freq: 135, gain: 1.1, q: 1.0 },
+                    { freq: 275, gain: -1.1, q: 1.4 },
+                    { freq: 850, gain: 0.7, q: 1.0 },
+                    { freq: 2300, gain: 1.5, q: 1.2 },
+                    { freq: 5000, gain: -0.7, q: 1.6 },
+                    { freq: 8200, gain: -0.3, q: 1.7 },
+                    { freq: 14000, gain: 1.2, q: 0.7 }
                   ]
                 }
               }
@@ -48700,6 +48836,40 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 2, q: 1.0 }
                   ]
                 }
+              },
+              charli_wuthering_2026: {
+                label: "Wuthering Heights (2026)",
+                eq: {
+                  name: "Charli Wuther",
+                  notes: "Sub-bassi distorti e profondi, medio-bassi puliti per i layer cinematografici, controllo delle asprezze synth-pop e aria tagliente.",
+                  bands: [
+                    { freq: 42, gain: 2, q: 0.7 },
+                    { freq: 120, gain: 0.7, q: 1.1 },
+                    { freq: 270, gain: -1.3, q: 1.5 },
+                    { freq: 680, gain: -0.4, q: 1.0 },
+                    { freq: 2400, gain: 1.4, q: 1.2 },
+                    { freq: 4200, gain: -1.2, q: 1.8 },
+                    { freq: 7600, gain: -1, q: 2.0 },
+                    { freq: 15000, gain: 1.3, q: 0.7 }
+                  ]
+                }
+              },
+              charli_mff_2026: {
+                label: "Music, Fashion, Film (2026)",
+                eq: {
+                  name: "Charli MFF",
+                  notes: "Punch da club su cassa e basso electro, medio-bassi scavati per la massima pulizia e attenuazione del master brillante sui 4.5-8 kHz.",
+                  bands: [
+                    { freq: 48, gain: 1.9, q: 0.8 },
+                    { freq: 115, gain: 1, q: 1.1 },
+                    { freq: 250, gain: -1.4, q: 1.5 },
+                    { freq: 600, gain: -0.6, q: 1.1 },
+                    { freq: 2500, gain: 1.3, q: 1.2 },
+                    { freq: 4500, gain: -1.1, q: 1.8 },
+                    { freq: 8000, gain: -0.9, q: 1.9 },
+                    { freq: 14500, gain: 1.2, q: 0.7 }
+                  ]
+                }
               }
             }
           },
@@ -52165,6 +52335,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 2.5, q: 0.9 }
                   ]
                 }
+              },
+              raye_hope_2026: {
+                label: "This Music May Contain Hope (2026)",
+                eq: {
+                  name: "RAYE Hope",
+                  notes: "Sub soul profondo, separazione orchestrale nei medio-bassi, presenza vocale autorevole con controllo di fiati e sibilanti.",
+                  bands: [
+                    { freq: 46, gain: 1.7, q: 0.8 },
+                    { freq: 120, gain: 0.8, q: 1.0 },
+                    { freq: 260, gain: -1.1, q: 1.4 },
+                    { freq: 700, gain: 0.7, q: 1.0 },
+                    { freq: 2400, gain: 1.5, q: 1.2 },
+                    { freq: 4600, gain: -0.9, q: 1.7 },
+                    { freq: 7800, gain: -0.8, q: 2.0 },
+                    { freq: 15000, gain: 1.4, q: 0.7 }
+                  ]
+                }
               }
             }
           },
@@ -52320,6 +52507,23 @@ const MUSIC_DATABASE = {
                     { freq: 4500, gain: 1.5, q: 1.2 },
                     { freq: 8000, gain: 1.5, q: 1.1 },
                     { freq: 13500, gain: 1.5, q: 1.0 }
+                  ]
+                }
+              },
+              boone_heart_2025: {
+                label: "American Heart (2025)",
+                eq: {
+                  name: "Boone Heart",
+                  notes: "Impatto pop-rock da stadio su cassa e piano, attenuazione della fatica d'ascolto negli acuti vocali e sui piatti brillanti.",
+                  bands: [
+                    { freq: 58, gain: 1.4, q: 0.8 },
+                    { freq: 135, gain: 0.9, q: 1.0 },
+                    { freq: 280, gain: -1.1, q: 1.4 },
+                    { freq: 820, gain: 0.4, q: 1.0 },
+                    { freq: 1600, gain: 1, q: 1.2 },
+                    { freq: 3800, gain: -1.1, q: 1.7 },
+                    { freq: 7400, gain: -1, q: 1.9 },
+                    { freq: 14000, gain: 0.9, q: 0.7 }
                   ]
                 }
               }
@@ -52494,6 +52698,23 @@ const MUSIC_DATABASE = {
                     { freq: 4500, gain: 1.5, q: 1.2 },
                     { freq: 8400, gain: 1.5, q: 1.1 },
                     { freq: 15000, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              noah_divide_2026: {
+                label: "The Great Divide (2026)",
+                eq: {
+                  name: "Noah Divide",
+                  notes: "Calore folk-rock con taglio delle risonanze di cassa acustica sui 290 Hz, voce intima e brillantezza naturale su banjo e corde.",
+                  bands: [
+                    { freq: 62, gain: 1.2, q: 0.8 },
+                    { freq: 140, gain: 1, q: 1.0 },
+                    { freq: 290, gain: -1.3, q: 1.4 },
+                    { freq: 800, gain: 0.7, q: 1.0 },
+                    { freq: 2300, gain: 1.5, q: 1.2 },
+                    { freq: 4800, gain: -0.8, q: 1.6 },
+                    { freq: 8000, gain: 0.3, q: 1.5 },
+                    { freq: 13500, gain: 1.2, q: 0.7 }
                   ]
                 }
               }
@@ -53169,6 +53390,23 @@ const MUSIC_DATABASE = {
                     { freq: 4800, gain: 1.5, q: 1.2 },
                     { freq: 8800, gain: 2, q: 1.2 },
                     { freq: 14500, gain: 2.5, q: 0.9 }
+                  ]
+                }
+              },
+              smith_hazel_2026: {
+                label: "Hazel Eyes (2026)",
+                eq: {
+                  name: "Sam Smith Hazel",
+                  notes: "Sub avvolgente, corpo morbido per le armonie soul-pop, chiarezza vellutata sul falsetto con de-essing mirato a 7.2 kHz.",
+                  bands: [
+                    { freq: 48, gain: 1.6, q: 0.8 },
+                    { freq: 125, gain: 0.7, q: 1.0 },
+                    { freq: 250, gain: -1, q: 1.4 },
+                    { freq: 900, gain: 0.8, q: 1.1 },
+                    { freq: 2600, gain: 1.3, q: 1.2 },
+                    { freq: 4500, gain: -0.4, q: 1.5 },
+                    { freq: 7200, gain: -1, q: 2.1 },
+                    { freq: 14500, gain: 1.3, q: 0.7 }
                   ]
                 }
               }
@@ -61875,6 +62113,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 2, q: 1.1 }
                   ]
                 }
+              },
+              pendulum_inertia_2025: {
+                label: "Inertia (2025)",
+                eq: {
+                  name: "Inertia 2025",
+                  notes: "Sub-bass incisivo per drop DnB, medi puliti su chitarre/synth e transienti brillanti controllati.",
+                  bands: [
+                    { freq: 52, gain: 2.4, q: 1.1 },
+                    { freq: 135, gain: -1.2, q: 1.5 },
+                    { freq: 280, gain: -1, q: 1.4 },
+                    { freq: 680, gain: 0.6, q: 1.2 },
+                    { freq: 1850, gain: 1.5, q: 1.3 },
+                    { freq: 4100, gain: -1.1, q: 2.0 },
+                    { freq: 8200, gain: 1.4, q: 1.2 },
+                    { freq: 14500, gain: 1.8, q: 0.8 }
+                  ]
+                }
               }
             }
           },
@@ -61979,6 +62234,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 2, q: 1.1 }
                   ]
                 }
+              },
+              cs_generic_2026: {
+                label: "Generic Everything (2026)",
+                eq: {
+                  name: "Generic 2026",
+                  notes: "Peso sub-basso UK bass/jungle a 48 Hz, snap del rullante definito e alte senza asprezza.",
+                  bands: [
+                    { freq: 48, gain: 2.8, q: 1.0 },
+                    { freq: 125, gain: -1.4, q: 1.6 },
+                    { freq: 260, gain: -0.8, q: 1.3 },
+                    { freq: 750, gain: 0.5, q: 1.1 },
+                    { freq: 2100, gain: 1.6, q: 1.4 },
+                    { freq: 3800, gain: -1.3, q: 2.2 },
+                    { freq: 7800, gain: 1.1, q: 1.3 },
+                    { freq: 14000, gain: 1.2, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -62064,6 +62336,23 @@ const MUSIC_DATABASE = {
                     { freq: 4800, gain: 2.4, q: 1.4 },
                     { freq: 9200, gain: 2, q: 1.2 },
                     { freq: 15500, gain: 2.4, q: 1.1 }
+                  ]
+                }
+              },
+              subfocus_contact_2025: {
+                label: "Contact (2025)",
+                eq: {
+                  name: "Contact 2025",
+                  notes: "Sub lineare per dancefloor DnB, apertura melodica sui supersaw e aria cristallina in alto.",
+                  bands: [
+                    { freq: 55, gain: 2.2, q: 1.0 },
+                    { freq: 140, gain: -1.1, q: 1.5 },
+                    { freq: 300, gain: -0.9, q: 1.4 },
+                    { freq: 720, gain: 0.7, q: 1.2 },
+                    { freq: 1950, gain: 1.4, q: 1.2 },
+                    { freq: 4400, gain: -0.8, q: 1.8 },
+                    { freq: 8800, gain: 1.6, q: 1.1 },
+                    { freq: 15200, gain: 2, q: 0.8 }
                   ]
                 }
               }
@@ -62923,6 +63212,23 @@ const MUSIC_DATABASE = {
                     { freq: 14500, gain: 2, q: 0.9 }
                   ]
                 }
+              },
+              midnight_syndicate_2025: {
+                label: "Syndicate (2025)",
+                eq: {
+                  name: "Syndicate 2025",
+                  notes: "Calore analogico sui bassi synthwave, corpo sul gated snare e brillantezza morbida su sax e pad.",
+                  bands: [
+                    { freq: 58, gain: 1.8, q: 0.9 },
+                    { freq: 150, gain: 1, q: 1.2 },
+                    { freq: 290, gain: -1.1, q: 1.5 },
+                    { freq: 640, gain: 0.8, q: 1.1 },
+                    { freq: 1700, gain: 1.2, q: 1.2 },
+                    { freq: 3600, gain: -0.9, q: 1.9 },
+                    { freq: 7500, gain: 1.3, q: 1.1 },
+                    { freq: 13800, gain: 1.5, q: 0.8 }
+                  ]
+                }
               }
             }
           },
@@ -63061,6 +63367,23 @@ const MUSIC_DATABASE = {
                     { freq: 3500, gain: 1.5, q: 1.0 },
                     { freq: 7000, gain: 1, q: 1.0 },
                     { freq: 12500, gain: 1, q: 0.8 }
+                  ]
+                }
+              },
+              perturbator_aquarius_2025: {
+                label: "Age of Aquarius (2025)",
+                eq: {
+                  name: "Aquarius 2025",
+                  notes: "Basso darksynth aggressivo e compatto, grinta nei medi industriali e smussatura sui 4 kHz.",
+                  bands: [
+                    { freq: 50, gain: 2.5, q: 1.1 },
+                    { freq: 130, gain: -0.9, q: 1.4 },
+                    { freq: 250, gain: -1.3, q: 1.5 },
+                    { freq: 780, gain: 1, q: 1.3 },
+                    { freq: 1900, gain: 1.3, q: 1.4 },
+                    { freq: 4200, gain: -1.8, q: 2.1 },
+                    { freq: 8000, gain: 0.9, q: 1.2 },
+                    { freq: 14200, gain: 1.2, q: 0.9 }
                   ]
                 }
               }
@@ -67625,6 +67948,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 1, q: 1.0 }
                   ]
                 }
+              },
+              peso_dinastia_2025: {
+                label: "DINASTÍA (2025)",
+                eq: {
+                  name: "Peso Dinastia",
+                  notes: "Corpo caldo per tololoche e chitarre requinto, controllo della nasalità su fiati e corde acute, timbro naturale e aperto.",
+                  bands: [
+                    { freq: 65, gain: 1.6, q: 0.8 },
+                    { freq: 140, gain: 1.2, q: 1.0 },
+                    { freq: 320, gain: -1.2, q: 1.4 },
+                    { freq: 800, gain: 0.5, q: 1.1 },
+                    { freq: 2100, gain: 1.5, q: 1.3 },
+                    { freq: 4200, gain: -1.3, q: 1.8 },
+                    { freq: 7200, gain: -0.9, q: 2.0 },
+                    { freq: 13500, gain: 1, q: 0.7 }
+                  ]
+                }
               }
             }
           },
@@ -68005,6 +68345,40 @@ const MUSIC_DATABASE = {
                     { freq: 14500, gain: 1, q: 1.0 }
                   ]
                 }
+              },
+              feid_sagrado_2025: {
+                label: "FERXXO VOL X: Sagrado (2025)",
+                eq: {
+                  name: "Feid Sagrado",
+                  notes: "Sub-bassi pieni per il dembow, medio-bassi asciutti, voce melodica in primo piano e alte ariose senza sibilanza.",
+                  bands: [
+                    { freq: 50, gain: 1.8, q: 0.8 },
+                    { freq: 125, gain: 0.7, q: 1.1 },
+                    { freq: 250, gain: -1.2, q: 1.4 },
+                    { freq: 700, gain: -0.4, q: 1.0 },
+                    { freq: 2400, gain: 1.4, q: 1.2 },
+                    { freq: 4600, gain: -0.5, q: 1.6 },
+                    { freq: 7500, gain: -0.8, q: 2.0 },
+                    { freq: 14000, gain: 1, q: 0.7 }
+                  ]
+                }
+              },
+              feid_greenprint_2026: {
+                label: "EL GREEN PRINT: La Saga (Disc 1) — FEID VS FERXXO (2026)",
+                eq: {
+                  name: "Feid GreenPrint",
+                  notes: "Impronta club con 808 profondi, taglio sulle risonanze dei 310 Hz, presenza vocale incisiva e controllo delle asprezze synth.",
+                  bands: [
+                    { freq: 45, gain: 2.2, q: 0.7 },
+                    { freq: 125, gain: 0.8, q: 1.0 },
+                    { freq: 310, gain: -1.5, q: 1.5 },
+                    { freq: 650, gain: -0.5, q: 1.1 },
+                    { freq: 2200, gain: 1.6, q: 1.3 },
+                    { freq: 4500, gain: -0.7, q: 1.7 },
+                    { freq: 7800, gain: -0.6, q: 1.8 },
+                    { freq: 13500, gain: 1.2, q: 0.7 }
+                  ]
+                }
               }
             }
           },
@@ -68124,6 +68498,23 @@ const MUSIC_DATABASE = {
                     { freq: 4600, gain: 2, q: 1.2 },
                     { freq: 9000, gain: 2, q: 1.1 },
                     { freq: 14800, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              myke_island_2025: {
+                label: "ISLAND BOYZ (2025)",
+                eq: {
+                  name: "Myke IslandBoyz",
+                  notes: "Calore caraibico su sub e mediobassi, pulizia sui 280 Hz per il groove dancehall, voce baritonale chiara e brillantezza morbida.",
+                  bands: [
+                    { freq: 55, gain: 1.5, q: 0.8 },
+                    { freq: 130, gain: 1, q: 1.0 },
+                    { freq: 280, gain: -1, q: 1.4 },
+                    { freq: 750, gain: 0.4, q: 1.0 },
+                    { freq: 1800, gain: 1.3, q: 1.2 },
+                    { freq: 3600, gain: 0.7, q: 1.3 },
+                    { freq: 8000, gain: -0.5, q: 1.8 },
+                    { freq: 13000, gain: 1.1, q: 0.7 }
                   ]
                 }
               }
@@ -68366,6 +68757,23 @@ const MUSIC_DATABASE = {
                     { freq: 4800, gain: 2, q: 1.2 },
                     { freq: 9400, gain: 2, q: 1.2 },
                     { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              balvin_omerta_2026: {
+                label: "OMERTA (2026)",
+                eq: {
+                  name: "Balvin OMERTA",
+                  notes: "Bassi profondi e tesi, medio-bassi scolpiti, leggero scoop moderno sui medi con articolazione vocale nitida e aria estesa.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 0.8 },
+                    { freq: 115, gain: 0.6, q: 1.1 },
+                    { freq: 260, gain: -1.4, q: 1.5 },
+                    { freq: 650, gain: -0.6, q: 1.1 },
+                    { freq: 2600, gain: 1.5, q: 1.2 },
+                    { freq: 4400, gain: 0.4, q: 1.4 },
+                    { freq: 7000, gain: -0.6, q: 1.9 },
+                    { freq: 15000, gain: 1.4, q: 0.7 }
                   ]
                 }
               }
@@ -68839,6 +69247,23 @@ const MUSIC_DATABASE = {
                     { freq: 13500, gain: 0, q: 1.0 }
                   ]
                 }
+              },
+              combs_wayiam_2026: {
+                label: "The Way I Am (2026)",
+                eq: {
+                  name: "Combs Way I Am",
+                  notes: "Base ritmica solida da arena country-rock, pienezza sui medi per la voce graffiante, attacco su rullante e controllo chitarre.",
+                  bands: [
+                    { freq: 60, gain: 1.2, q: 0.8 },
+                    { freq: 130, gain: 0.9, q: 1.0 },
+                    { freq: 290, gain: -1, q: 1.4 },
+                    { freq: 850, gain: 0.8, q: 1.1 },
+                    { freq: 2500, gain: 1.6, q: 1.2 },
+                    { freq: 4400, gain: -1, q: 1.7 },
+                    { freq: 7600, gain: -0.4, q: 1.8 },
+                    { freq: 14000, gain: 1.1, q: 0.7 }
+                  ]
+                }
               }
             }
           },
@@ -69064,6 +69489,23 @@ const MUSIC_DATABASE = {
                     { freq: 14500, gain: 1, q: 1.0 }
                   ]
                 }
+              },
+              childers_snipe_2025: {
+                label: "Snipe Hunter (2025)",
+                eq: {
+                  name: "Childers Snipe",
+                  notes: "Calore organico Americana, pulizia sulle risonanze legnose, chiarezza su violino e voce con smussatura delle punte acute.",
+                  bands: [
+                    { freq: 68, gain: 1.1, q: 0.8 },
+                    { freq: 145, gain: 1, q: 1.0 },
+                    { freq: 340, gain: -0.8, q: 1.3 },
+                    { freq: 750, gain: 0.9, q: 1.0 },
+                    { freq: 2200, gain: 1.3, q: 1.2 },
+                    { freq: 5200, gain: -1.2, q: 1.8 },
+                    { freq: 8200, gain: -0.7, q: 1.9 },
+                    { freq: 13000, gain: 0.9, q: 0.7 }
+                  ]
+                }
               }
             }
           },
@@ -69183,6 +69625,23 @@ const MUSIC_DATABASE = {
                     { freq: 4200, gain: 1, q: 1.1 },
                     { freq: 8800, gain: 2, q: 1.1 },
                     { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              kacey_middle_2026: {
+                label: "Middle of Nowhere (2026)",
+                eq: {
+                  name: "Kacey Middle",
+                  notes: "Morbidezza analogica su bassi e chitarre acustiche, intimità vocale cristallina e aria setosa sulle altissime frequenze.",
+                  bands: [
+                    { freq: 55, gain: 0.8, q: 0.7 },
+                    { freq: 135, gain: 0.7, q: 1.0 },
+                    { freq: 270, gain: -0.9, q: 1.4 },
+                    { freq: 780, gain: 0.5, q: 1.0 },
+                    { freq: 2700, gain: 1.4, q: 1.1 },
+                    { freq: 4800, gain: -0.6, q: 1.6 },
+                    { freq: 8500, gain: 0.4, q: 1.5 },
+                    { freq: 14500, gain: 1.5, q: 0.7 }
                   ]
                 }
               }
@@ -70793,6 +71252,23 @@ const MUSIC_DATABASE = {
                     { freq: 15000, gain: 2, q: 1.0 }
                   ]
                 }
+              },
+              tyla_apop_2026: {
+                label: "A*Pop (2026)",
+                eq: {
+                  name: "A*Pop 2026",
+                  notes: "Rimbalzo log-drum Amapiano sui 70 Hz, voce pop-R&B vicina e percussioni/shaker brillanti.",
+                  bands: [
+                    { freq: 68, gain: 2.3, q: 1.1 },
+                    { freq: 145, gain: -1, q: 1.4 },
+                    { freq: 290, gain: -0.8, q: 1.3 },
+                    { freq: 720, gain: 0.6, q: 1.2 },
+                    { freq: 2000, gain: 1.5, q: 1.2 },
+                    { freq: 4300, gain: -0.9, q: 1.9 },
+                    { freq: 8600, gain: 1.4, q: 1.2 },
+                    { freq: 14500, gain: 1.6, q: 0.8 }
+                  ]
+                }
               }
             }
           },
@@ -71213,6 +71689,23 @@ const MUSIC_DATABASE = {
                     { freq: 15200, gain: 2, q: 1.0 }
                   ]
                 }
+              },
+              davido_oriade_2026: {
+                label: "Oriadé (2026)",
+                eq: {
+                  name: "Oriade 2026",
+                  notes: "Basso Afrobeats rotondo e pulsante, presenza vocale diretta e groove percussivo bilanciato.",
+                  bands: [
+                    { freq: 62, gain: 2.1, q: 1.0 },
+                    { freq: 140, gain: -0.7, q: 1.3 },
+                    { freq: 270, gain: -0.9, q: 1.4 },
+                    { freq: 690, gain: 0.7, q: 1.1 },
+                    { freq: 1900, gain: 1.6, q: 1.2 },
+                    { freq: 4100, gain: -1, q: 1.8 },
+                    { freq: 8200, gain: 1.2, q: 1.1 },
+                    { freq: 14200, gain: 1.4, q: 0.8 }
+                  ]
+                }
               }
             }
           }
@@ -71336,6 +71829,23 @@ const MUSIC_DATABASE = {
                     { freq: 3500, gain: 1, q: 2.0 },
                     { freq: 6500, gain: 1, q: 1.0 },
                     { freq: 13000, gain: 0, q: 1.0 }
+                  ]
+                }
+              },
+              einaudi_summer_2025: {
+                label: "The Summer Portraits (2025)",
+                eq: {
+                  name: "SummerPort 25",
+                  notes: "Calore avvolgente su pianoforte e archi da camera, medio-bassi puliti e alte setose senza fatica.",
+                  bands: [
+                    { freq: 62, gain: 1, q: 0.8 },
+                    { freq: 160, gain: 0.7, q: 1.1 },
+                    { freq: 320, gain: -0.9, q: 1.4 },
+                    { freq: 580, gain: 0.6, q: 1.0 },
+                    { freq: 1550, gain: 0.9, q: 1.1 },
+                    { freq: 3700, gain: -0.7, q: 1.6 },
+                    { freq: 7400, gain: 0.8, q: 1.0 },
+                    { freq: 13600, gain: 1.3, q: 0.7 }
                   ]
                 }
               }
@@ -71680,6 +72190,23 @@ const MUSIC_DATABASE = {
                     { freq: 3800, gain: 1, q: 1.1 },
                     { freq: 9000, gain: 2, q: 1.2 },
                     { freq: 15000, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              olafur_dawning_2025: {
+                label: "A Dawning (2025)",
+                eq: {
+                  name: "A Dawning 2025",
+                  notes: "Profondità sub atmosferica, felt piano intimo e respiro spaziale sulle frequenze più alte.",
+                  bands: [
+                    { freq: 46, gain: 1.8, q: 0.9 },
+                    { freq: 140, gain: 0.6, q: 1.2 },
+                    { freq: 285, gain: -1.1, q: 1.4 },
+                    { freq: 610, gain: 0.5, q: 1.1 },
+                    { freq: 1500, gain: 0.8, q: 1.2 },
+                    { freq: 3500, gain: -1, q: 1.7 },
+                    { freq: 7800, gain: 1, q: 1.1 },
+                    { freq: 15500, gain: 1.9, q: 0.7 }
                   ]
                 }
               }
