@@ -1,6 +1,6 @@
 ﻿// js/database.js - Surgically Calibrated PEQ Database for Nothing X
 // Catalogo ampliato: Superstelle Mondiali & Leggende Eterne + Musica Italiana + Elettronica, Jazz, Metal, Pop, Rock, Rap, Soul, Reggae
-// Totale Artisti: 599 | Totale Album in Studio: 3610 | Profili PEQ Calibrati: 4209
+// Totale Artisti: 599 | Totale Album in Studio: 3617 | Profili PEQ Calibrati: 4216
 const MUSIC_DATABASE = {
   metal: {
     label: "Metal",
@@ -1224,6 +1224,23 @@ const MUSIC_DATABASE = {
                     { freq: 4100, gain: 1, q: 1.2 },
                     { freq: 7800, gain: 2, q: 1.2 },
                     { freq: 14500, gain: 2, q: 1.0 }
+                  ]
+                }
+              },
+              myrath_wilderness_2026: {
+                label: "Wilderness of Mirrors (2026)",
+                eq: {
+                  name: "Myrath Mirrors",
+                  notes: "Progressive oriental metal sinfonico: percussioni mediorientali scolpite a 135Hz, riff djent definiti a 2.2kHz e apertura orchestrale su fiati e archi.",
+                  bands: [
+                    { freq: 52, gain: 2, q: 1.2 },
+                    { freq: 135, gain: 2, q: 1.1 },
+                    { freq: 280, gain: -1, q: 1.2 },
+                    { freq: 750, gain: 0.5, q: 1.1 },
+                    { freq: 2200, gain: 2, q: 1.3 },
+                    { freq: 4400, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 1.0 }
                   ]
                 }
               }
@@ -12256,6 +12273,23 @@ const MUSIC_DATABASE = {
                     { freq: 4350, gain: 1, q: 1.3 },
                     { freq: 8300, gain: 2, q: 1.2 },
                     { freq: 14800, gain: 1, q: 1.0 }
+                  ]
+                }
+              },
+              tot_ghosted_2025: {
+                label: "Ghosted (2025)",
+                eq: {
+                  name: "Ghosted 2025",
+                  notes: "Power metal melodico veloce e teatrale: doppia cassa netta a 55Hz, taglio sulle medie-basse a 260Hz e brillantezza vocale e chitarristica a 4.2kHz.",
+                  bands: [
+                    { freq: 55, gain: 2, q: 1.2 },
+                    { freq: 130, gain: 1.5, q: 1.1 },
+                    { freq: 260, gain: -1.5, q: 1.3 },
+                    { freq: 800, gain: 0.5, q: 1.1 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 2, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 1.0 }
                   ]
                 }
               }
@@ -39366,6 +39400,23 @@ const MUSIC_DATABASE = {
                     { freq: 14500, gain: 2, q: 1.0 }
                   ]
                 }
+              },
+              shabaka_earth_2026: {
+                label: "Of The Earth (2026)",
+                eq: {
+                  name: "Of The Earth",
+                  notes: "Jazz spirituale, flauti tradizionali, elettronica e spoken word: calore legnoso a 150Hz, intimità vocale e sassofono a 2.2kHz, aria naturale a 14kHz.",
+                  bands: [
+                    { freq: 48, gain: 2, q: 1.1 },
+                    { freq: 150, gain: 2, q: 1.2 },
+                    { freq: 320, gain: 0, q: 1.1 },
+                    { freq: 750, gain: 1, q: 1.2 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4200, gain: 1, q: 1.2 },
+                    { freq: 8000, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1.5, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -46733,6 +46784,23 @@ const MUSIC_DATABASE = {
                     { freq: 13500, gain: 2, q: 0.9 }
                   ]
                 }
+              },
+              franco_futuri_2025: {
+                label: "Futuri possibili (2025)",
+                eq: {
+                  name: "Futuri Possibili",
+                  notes: "Cantautorato indie-urban romano dal gusto analogico: basso rotondo a 135Hz, calore vocale malinconico a 1.9kHz e brillantezza morbida sugli archi.",
+                  bands: [
+                    { freq: 45, gain: 2, q: 1.1 },
+                    { freq: 135, gain: 2, q: 1.2 },
+                    { freq: 280, gain: -0.5, q: 1.2 },
+                    { freq: 700, gain: 1, q: 1.1 },
+                    { freq: 1900, gain: 2, q: 1.2 },
+                    { freq: 4000, gain: 1, q: 1.1 },
+                    { freq: 7800, gain: 1.5, q: 1.1 },
+                    { freq: 14000, gain: 1, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -46856,6 +46924,23 @@ const MUSIC_DATABASE = {
                     { freq: 14500, gain: 3, q: 0.8 }
                   ]
                 }
+              },
+              rondo_mattia_2025: {
+                label: "Mattia (2025)",
+                eq: {
+                  name: "Mattia 2025",
+                  notes: "Drill e trap milanese introspettiva: sub 808 profondo e controllato a 40Hz, pulizia sulle medie a 300Hz e presenza nitida del flow a 2.4kHz.",
+                  bands: [
+                    { freq: 40, gain: 3.5, q: 1.1 },
+                    { freq: 115, gain: 1.5, q: 1.2 },
+                    { freq: 300, gain: -1.5, q: 1.3 },
+                    { freq: 750, gain: 0.5, q: 1.1 },
+                    { freq: 2400, gain: 2, q: 1.2 },
+                    { freq: 4500, gain: 1.5, q: 1.2 },
+                    { freq: 8500, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 1, q: 0.9 }
+                  ]
+                }
               }
             }
           },
@@ -46958,6 +47043,23 @@ const MUSIC_DATABASE = {
                     { freq: 4700, gain: 1.5, q: 1.4 },
                     { freq: 9200, gain: 2, q: 1.1 },
                     { freq: 14500, gain: 3, q: 0.9 }
+                  ]
+                }
+              },
+              villa_quantomanca2_2025: {
+                label: "Quanto manca 2 (2025)",
+                eq: {
+                  name: "Quanto Manca 2",
+                  notes: "Urban-pop e latin-trap ad alta rotazione: basso caldo a 45Hz, groove ritmico a 125Hz e brillantezza cristallina sulle linee vocali a 8kHz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 270, gain: -1, q: 1.2 },
+                    { freq: 720, gain: 0.5, q: 1.1 },
+                    { freq: 2200, gain: 2, q: 1.2 },
+                    { freq: 4400, gain: 1.5, q: 1.2 },
+                    { freq: 8000, gain: 2, q: 1.1 },
+                    { freq: 14500, gain: 1.5, q: 0.9 }
                   ]
                 }
               }
@@ -64123,6 +64225,23 @@ const MUSIC_DATABASE = {
                     { freq: 4500, gain: 2, q: 1.1 },
                     { freq: 8800, gain: 2, q: 1.0 },
                     { freq: 15000, gain: 2.5, q: 0.8 }
+                  ]
+                }
+              },
+              dwtd_malombra_2026: {
+                label: "Malombra (2026)",
+                eq: {
+                  name: "Malombra 2026",
+                  notes: "Darksynth e synth-rock horror anni '80: sub analogico potente a 45Hz, basso synth saturo a 125Hz e tagliente attacco delle chitarre heavy a 3.8kHz.",
+                  bands: [
+                    { freq: 45, gain: 3, q: 1.1 },
+                    { freq: 125, gain: 2, q: 1.2 },
+                    { freq: 290, gain: -1, q: 1.2 },
+                    { freq: 700, gain: 0.5, q: 1.1 },
+                    { freq: 2100, gain: 1.5, q: 1.2 },
+                    { freq: 3800, gain: 2, q: 1.2 },
+                    { freq: 8200, gain: 2, q: 1.1 },
+                    { freq: 15000, gain: 1.5, q: 0.9 }
                   ]
                 }
               }
